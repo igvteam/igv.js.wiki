@@ -1,5 +1,32 @@
-The singleton Browser object implements the API to the igv application.  The object is created by calling the function igv.createBrowser with 2 arguments
+The singleton Browser object implements the API to the igv application.  The object is created by calling the function igv.createBrowser with 2 arguments, an element to insert the browser in (usually a div), and a json-like object defining the browser's initial state
 
+    browser = igv.createBrowser(div, options);
+
+The options object may specifiy initial configuration options, a reference genome,  track defaults, and an initial genome locus.  Most fields are optional or have defaults.   For example
+
+    options = {
+            reference: {
+                fastaURL: "//dn7ywbm9isq8j.cloudfront.net/genomes/seq/1kg_v37/human_g1k_v37_decoy.fasta",
+                cytobandURL: "//dn7ywbm9isq8j.cloudfront.net/genomes/seq/b37/b37_cytoband.txt"
+            },
+
+            trackDefaults: {
+                palette: ["#00A0B0", "#6A4A3C", "#CC333F", "#EB6841"],
+                bam: {
+                    coverageThreshold: 0.2,
+                    coverageQualityWeight: true
+                }
+            },
+
+            tracks: [
+                {
+                    name: "Genes",
+                    url: "//igv.broadinstitute.org/annotations/hg19/genes/gencode.v18.collapsed.bed",
+                    index: "//igv.broadinstitute.org/annotations/hg19/genes/gencode.v18.collapsed.bed.idx",
+                    displayMode: "EXPANDED"
+                }
+            ]
+        };
 
 
 option  | description | default
@@ -39,4 +66,3 @@ coords | Indicates genomic coordinate convention used, possible values are 0 and
 chrField | json field name for the chromosome property | chromosome
 startField | json field name for the start position property | start
 endField | json field name for the end position property | end
-
