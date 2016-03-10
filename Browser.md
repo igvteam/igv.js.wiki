@@ -2,7 +2,7 @@ The singleton Browser object implements the API to the igv application.  The obj
 
     browser = igv.createBrowser(div, options);
 
-The options object may specifiy initial configuration options, a reference genome,  track defaults, and an initial genome locus.  Most fields are optional or have defaults.   An example:
+The options object can be used to set a reference genome,  track defaults, and an initial genome locus, as well as control some aspects of the user interface.  Most fields are optional or have defaults.   An example:
 
     options = {
             reference: {
@@ -31,7 +31,7 @@ The options object may specifiy initial configuration options, a reference genom
 
 
 
-
+## Browser config object
 
 option  | description | default
 ------ | ------- | ------------
@@ -43,6 +43,7 @@ trackDefaults |  Embedded object defining default settings for specific track ty
 locus | Initial genomic location |
 flanking  | Distance (in bp) to pad sides of gene when navigating. | 1000
 search | Object defining a web service for supporting search by gene or other annotation.  See table below.  Optional |
+apiKey | Google API key.  Optional |
 
 ### Reference
 option  | description | default
@@ -53,6 +54,10 @@ indexURL | URL to a fasta index (.fai file).  Optional | <fastaURL>.fai
 cytobandURL | URL to a cytoband ideogram file in UCSC format.  Optional  |
 indexed | flag indicating if the fasta is indexed.  Optional | true
 
+Hosted genomes.   Fasta, index, and cytoband urls can be ommitted for genomes in this list.
+
+* hg19
+* hg18
 
 ### Search
 
