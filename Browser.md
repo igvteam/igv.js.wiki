@@ -2,7 +2,7 @@ The singleton Browser object implements the API to the igv application.  The obj
 
     browser = igv.createBrowser(div, options);
 
-The options object may specifiy initial configuration options, a reference genome,  track defaults, and an initial genome locus.  Most fields are optional or have defaults.   For example
+The options object may specifiy initial configuration options, a reference genome,  track defaults, and an initial genome locus.  Most fields are optional or have defaults.   An example:
 
     options = {
             reference: {
@@ -28,6 +28,9 @@ The options object may specifiy initial configuration options, a reference genom
                 }
             ]
         };
+
+
+
 
 
 option  | description | default
