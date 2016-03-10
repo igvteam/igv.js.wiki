@@ -15,8 +15,9 @@ annotation track:
             showKaryo: false,
             showNavigation: true,
             reference: {
-              fastaURL: "//dn7ywbm9isq8j.cloudfront.net/genomes/seq/hg19/hg19.fasta",
-              cytobandURL: "//dn7ywbm9isq8j.cloudfront.net/genomes/seq/hg19/cytoBand.txt"
+              id: "hg19",
+              fastaURL: "//igv.broadinstitute.org/genomes/seq/hg19/hg19.fasta",
+              cytobandURL: "//igv.broadinstitute.org/genomes/seq/hg19/cytoBand.txt"
             }
             tracks: [
                 {
