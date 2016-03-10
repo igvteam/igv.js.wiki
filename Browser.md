@@ -1,3 +1,5 @@
+The singleton Browser object implements the API to the igv application.  The object is created by calling the function igv.createBrowser with 2 arguments
+
 
 
 option  | description | default
