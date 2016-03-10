@@ -31,7 +31,7 @@ annotation track:
 
 The complete set of configuration options is documented [here](Browser).
 
-Example web pages illustrating embedding are available [here](//igv.org/web/examples).
+Example web pages illustrating embedding are available [here](http://igv.org/web/examples).
 
 After creation, client pages interact with the browser through the singleton "igv.browser" object.  Typical interactions include
 creating of new tracks and navigation.  The complete api is documented [here](Browser-Control-API).
