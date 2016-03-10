@@ -1,6 +1,3 @@
-<!-- Note: This document is written in "markdown".  Please respect the markdown conventions (http://daringfireball.net/projects/markdown/) when editig. -->
-
-
 # Browser Initialization #
 
 The IGV.js browser is a javascript object designd to be embedded in web pages.  The object is created and initialized with the function
@@ -21,7 +18,7 @@ annotation track:
             }
             tracks: [
                 {
-                    url: "//dn7ywbm9isq8j.cloudfront.net/annotations/hg19/genes/gencode.v18.collapsed.bed",
+                    url: "//igv.broadinstitute.org/annotations/hg19/genes/gencode.v18.collapsed.bed",
                     label: "Genes",
                     order: 10000
                 }
