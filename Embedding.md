@@ -33,8 +33,7 @@ The complete set of configuration options is documented [here](Browser).
 
 Example web pages illustrating embedding are available [here](http://igv.org/web/examples).
 
-After creation, client pages interact with the browser through the singleton "igv.browser" object.  Typical interactions include
-creating of new tracks and navigation.  The complete api is documented [here](Browser-Control-API).
+After creation, client pages interact with the browser through the singleton "igv.browser" object.  Typical interactions include creating of new tracks and navigation.  The browser api is documented [here](API).
 
 
 ## Dependencies ##
