@@ -1,4 +1,4 @@
-The singleton Browser object implements the API to the igv application.  The object is created by calling the function igv.createBrowser with 2 arguments, an element to insert the browser in (usually a div), and a json-like object defining the browser's initial state.  Once created, the browser object is accessible via the global object _igv.browser_.
+The singleton Browser object implements the API to the igv application.  The object is created by calling the function igv.createBrowser with 2 arguments, an element in which to insert the browser (usually a div), and a json-like object defining the browser's initial state.  Once created, the browser object is accessible via the global object _igv.browser_.
 
     browser = igv.createBrowser(div, options);
 
