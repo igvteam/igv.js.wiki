@@ -7,8 +7,8 @@ The options object may specifiy initial configuration options, a reference genom
     options = {
             reference: {
                 id: "hg19",
-                fastaURL: "//dn7ywbm9isq8j.cloudfront.net/genomes/seq/1kg_v37/human_g1k_v37_decoy.fasta",
-                cytobandURL: "//dn7ywbm9isq8j.cloudfront.net/genomes/seq/b37/b37_cytoband.txt"
+                fastaURL: "//igv.broadinstitute.org/genomes/seq/1kg_v37/human_g1k_v37_decoy.fasta",
+                cytobandURL: "//igv.broadinstitute.org/genomes/seq/b37/b37_cytoband.txt"
             },
 
             trackDefaults: {
@@ -32,8 +32,7 @@ The options object may specifiy initial configuration options, a reference genom
 
 option  | description | default
 ------ | ------- | ------------
-genome  | UCSC genome identifier.  Either genome or reference must be defined |
-reference | Object defining reference sequence.  See table below.  Required if genome property is not specified. |
+reference | Object defining reference sequence.  See below. |
 showKaryo | If true, whole-genome karyotype view is displayed. | false
 showNavigation | If true, show basic navigation controls (search, zoom in, zoom out). | true
 tracks | Array of configuration objects defining tracks initially displayed when app launches. |
@@ -42,20 +41,14 @@ locus | Initial genomic location |
 flanking  | Distance (in bp) to pad sides of gene when navigating. | 1000
 search | Object defining a web service for supporting search by gene or other annotation.  See table below.  Optional |
 
-
-Predefined genomes
-* hg18
-* hg19
-
-
-
 ### Reference
 option  | description | default
 ------ | ------- | ------------
-fastaURL | URL to an indexed fasta file. Required|
+id | UCSC or other id string.  Optional but recommended.
+fastaURL | URL to an indexed fasta file. Required if id is not in the hosted list below |
+indexURL | URL to a fasta index (.fai file).  Optional | <fastaURL>.fai
 cytobandURL | URL to a cytoband ideogram file in UCSC format.  Optional  |
 indexed | flag indicating if the fasta is indexed.  Optional | true
-id | UCSD or other identifier. Optional |
 
 
 ### Search
