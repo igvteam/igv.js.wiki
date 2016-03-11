@@ -21,6 +21,61 @@ Webservices
   custom
 
 
+Source attributes
+
+type   -- file, enumerated webservice, custom webservice     
+protocol  ??   local, http, gcs   or is just local, url enough?
+format
+url
+indexURL
+headURL | headPATH
+withCredentials
+headers
+tokens
+localFile
+indexed
+visibilityWindow   ?  <= try to make property of track
+
+ga4gh
+ datasetId
+ readGroupSetIds
+ authKey
+ variantSetId
+ callSetIds
+
+bam
+  samplingWindowSize
+  samplingDepth
+  sortOption ???   (source or track property?)
+  filterOption ???   
+
+encode
+ filePath
+
+biquery
+  cohort
+
+immvar
+  cellConditionId
+  valueThreshold
+
+
+gwas
+  proxy XXXX get ride of this
+  variantURL
+  traitURL
+
+t2dVariantSource
+  trait
+  dataset
+  pvalue
+  valueThreshold
+  queryJson
+  jsonToVariants
+  
+
+
+
 
 
 
