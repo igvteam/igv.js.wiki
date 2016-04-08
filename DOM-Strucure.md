@@ -1,4 +1,4 @@
-div #container-name
+ div #container-name
 	div *igv-root-div*
 		div *igv-content-div*
 			div *igv-track-container-div*
