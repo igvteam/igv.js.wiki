@@ -13,4 +13,3 @@ div #container-name
 						div *igv-right-hand-gutter*
 						div *igv-spinner-container*
 						div *igv-track-manipulation-handle*
-
