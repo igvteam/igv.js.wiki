@@ -1,5 +1,5 @@
-div #container-name
-	div *igv-root-div*
+=div #container-name
+==div *igv-root-div*
 		div *igv-content-div*
 			div *igv-track-container-div*
 				div *igv-track-div*
