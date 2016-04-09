@@ -38,7 +38,7 @@
                 </div>
             </div>
 
-            <!-- track container -->
+            <!-- track container wraps all tracks -->
             <div class="igv-track-container-div">
 
                 <!--  ruler track -->
