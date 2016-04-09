@@ -1,5 +1,5 @@
-> <!-- outermost div passed to igv.createBrowser(outermost-div, configuration-object)-->
-<div id="myDiv">
+    <!-- outermost div passed to igv.createBrowser(outermost-div, configuration-object)-->
+    <div id="myDiv"> 
 
     <!--  container div of igv.js application DOM -->
     <div class="igv-root-div">
@@ -75,9 +75,6 @@
                     </div>
                     <div class="igv-track-manipulation-handle"></div>
                 </div>
-
-
-
 
                 <!--  gene track -->
                 <div class="igv-track-div">
