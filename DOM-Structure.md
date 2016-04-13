@@ -88,11 +88,11 @@
 
                     // Right-hand Gutter - track menu                    
                     div class igv-right-hand-gutter
-                        i class="fa fa-gear fa-20px
+                        i class fa fa-gear fa-20px
 
                     // Spinner - track data loading progress spinner                         
                     div class igv-spinner-container
-                        i class="fa fa-spinner fa-spin
+                        i class fa fa-spinner fa-spin
 
                     // Right-hand Track Manipulation Handle - drag to re-order track                         
                     div class igv-track-manipulation-handle
