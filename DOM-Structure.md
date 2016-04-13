@@ -44,35 +44,31 @@
                             canvas class igv-content-canvas
                             div class igv-ruler-sweeper-div
                        
-                        <div class="igv-scrollbar-outer-div">
-                            <div class="igv-scrollbar-inner-div"></div>
-                        </div>
-                        <div class="igv-track-drag-scrim"></div>
-                    </div>
-                    <div class="igv-spinner-container">
-                        <i class="fa fa-spinner fa-spin"></i>
-                    </div>
-                    <div class="igv-track-manipulation-handle"></div>
-                </div>
+                        div class igv-scrollbar-outer-div
+                            div class igv-scrollbar-inner-div
+                        
+                        div class igv-track-drag-scrim
+                    
+                    div class igv-spinner-container
+                        i class fa fa-spinner fa-spin
+                
+                    div class igv-track-manipulation-handle
 
-                <!--  reference sequence track -->
-                <div class="igv-track-div">
-                    <div class="igv-viewport-div">
-                        <div class="igv-content-div">
-                            <canvas class="igv-content-canvas"></canvas>
-                        </div>
-                        <div class="igv-scrollbar-outer-div">
-                            <div class="igv-scrollbar-inner-div"></div>
-                        </div>
-                        <div class="igv-track-drag-scrim"></div>
-                    </div>
-                    <div class="igv-spinner-container">
-                        <i class="fa fa-spinner fa-spin"></i>
-                    </div>
-                    <div class="igv-track-manipulation-handle"></div>
-                </div>
+                // reference sequence track
+                div class igv-track-div
+                    div class igv-viewport-div
+                        div class igv-content-div
+                            canvas class igv-content-canvas
+                        div class igv-scrollbar-outer-div
+                            div class igv-scrollbar-inner-div                     
+                        div class igv-track-drag-scrim
+                  
+                    div class igv-spinner-container
+                        i class="fa fa-spinner fa-spin
+                 
+                    div class igv-track-manipulation-handle
 
-                <!--  gene track -->
+                // gene track
                 <div class="igv-track-div">
 
                     <!-- left hand gutter - render axes here -->
