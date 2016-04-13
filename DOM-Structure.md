@@ -69,42 +69,30 @@
                     div class igv-track-manipulation-handle
 
                 // gene track
-                <div class="igv-track-div">
+                div class igv-track-div
 
-                    <!-- left hand gutter - render axes here -->
-                    <div class="igv-left-hand-gutter">
-                        <canvas class="igv-track-control-canvas"></canvas>
-                    </div>
+                    // left hand gutter - render axes here
+                    div class igv-left-hand-gutter
+                        canvas class igv-track-control-canvas
+              
+                    // viewport - vertical scroll bar, track label
+                    div class igv-viewport-div
+                        div class igv-content-div
+                            canvas class igv-content-canvas
+                       
+                        div class igv-scrollbar-outer-div
+                            div class igv-scrollbar-inner-div
+                      
+                        div class igv-track-label
+                        div class igv-track-drag-scrim
 
-                    <!-- viewport - vertical scroll bar, track label,  -->
-                    <div class="igv-viewport-div">
-                        <div class="igv-content-div">
-                            <canvas class="igv-content-canvas"></canvas>
-                        </div>
-                        <div class="igv-scrollbar-outer-div">
-                            <div class="igv-scrollbar-inner-div"></div>
-                        </div>
-                        <div class="igv-track-label">Genes</div>
-                        <div class="igv-track-drag-scrim"></div>
-                    </div>
+                    // right hand gutter - track menu                    
+                    div class igv-right-hand-gutter
+                        i class="fa fa-gear fa-20px
 
-                    <!-- right hand gutter - track menu is here -->                    
-                    <div class="igv-right-hand-gutter">
-                        <i class="fa fa-gear fa-20px igv-track-menu-gear igv-app-icon"></i>
-                    </div>
+                    // spinner - track data loading progress spinner                         
+                    div class igv-spinner-container
+                        i class="fa fa-spinner fa-spin
 
-                    <!-- spinner - track data loading progress spinner -->                          
-                    <div class="igv-spinner-container">
-                        <i class="fa fa-spinner fa-spin"></i>
-                    </div>
-
-                    <!-- track manipulation handle - drag the track to vertically reposition -->                          
-                    <div class="igv-track-manipulation-handle"></div>
-                </div>
-
-            </div>
-            
-        </div>
-    </div>
-
-</div>
+                    // track manipulation handle - drag the track to vertically reposition                         
+                    div class igv-track-manipulation-handle
