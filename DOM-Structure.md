@@ -3,7 +3,7 @@
     <div id="myDiv"> 
 
     <!--  container div of igv.js application DOM -->
-    <div class="igv-root-div">
+    div class igv-root-div__
     
         <!-- navigation bar: search, zoom in/out, track labels show/hide -->
         <div id="igvControlDiv">
