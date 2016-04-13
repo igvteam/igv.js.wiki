@@ -26,26 +26,24 @@
                 div class igv-toggle-track-labels
                     hide labels
             
-        <!--  div containing track related content -->
-        <div class="igv-content-div">
+        // div containing track related content
+        div class igv-content-div
 
-            <!-- ideogram -->
-            <div>
-                <div class="igv-ideogram-content-div">
-                    <canvas class="igv-ideogram-canvas" width="1125" height="32"></canvas>
-                </div>
-            </div>
+            // ideogram
+            div
+                div class igv-ideogram-content-div
+                    canvas class igv-ideogram-canvas
 
-            <!-- track container -->
-            <div class="igv-track-container-div">
+            // track container
+            div class igv-track-container-div
 
-                <!--  ruler track -->
-                <div class="igv-track-div" data-ruler-track="rulerTrack">
-                    <div class="igv-viewport-div">
-                        <div class="igv-content-div">
-                            <canvas class="igv-content-canvas"></canvas>
-                            <div class="igv-ruler-sweeper-div"></div>
-                        </div>
+                // ruler track
+                div class igv-track-div
+                    div class igv-viewport-div
+                        div class igv-content-div
+                            canvas class igv-content-canvas
+                            div class igv-ruler-sweeper-div
+                       
                         <div class="igv-scrollbar-outer-div">
                             <div class="igv-scrollbar-inner-div"></div>
                         </div>
