@@ -1,5 +1,5 @@
-    <!-- outermost div passed to igv.createBrowser()-->
-    <!-- function call: igv.createBrowser(document.getElementById("myDiv"), configuration)-->
+    <!-- outermost div is passed to igv.createBrowser() -->
+    <!-- igv.createBrowser(document.getElementById("myDiv"), config) -->
     <div id="myDiv"> 
 
     <!--  container div of igv.js application DOM -->
