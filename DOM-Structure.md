@@ -7,26 +7,25 @@
     
         // navigation bar: search, zoom in/out, track labels show/hide
         div id igvControlDiv
-            <div class="igvNavigation">
-                <div class="igv-logo"></div>
-                <div class="igvNavigationSearch">
-                    <input class="igvNavigationSearchInput" type="text" placeholder="Locus Search">
-                    <i class="igv-app-icon fa fa-search fa-18px shim-left-6"></i>
-                    <div class="igvNavigationSearchResults">
-                        <table class="igvNavigationSearchResultsTable"></table>
-                    </div>
-                </div>
-                <div class="igv-windowsizepanel-content-div">237 mb</div>
-                <div class="igvNavigationZoom">
-                    <i class="fa fa-minus-circle igv-app-icon fa-24px"></i>
-                    <i class="fa fa-plus-circle  igv-app-icon fa-24px"></i>
-                </div>
-                <div class="igv-toggle-track-labels">
-                    hide labels
-                </div>
-            </div>
-        </div>
+            div class igvNavigation
 
+                div class igv-logo
+
+                div class igvNavigationSearch
+                    input class igvNavigationSearchInput
+                    i class igv-app-icon fa fa-search
+                    div class igvNavigationSearchResults
+                        table class igvNavigationSearchResultsTable
+            
+                div class igv-windowsizepanel-content-div
+
+                div class igvNavigationZoom
+                    i class fa fa-minus-circle
+                    i class fa fa-plus-circle
+
+                div class igv-toggle-track-labels
+                    hide labels
+            
         <!--  div containing track related content -->
         <div class="igv-content-div">
 
