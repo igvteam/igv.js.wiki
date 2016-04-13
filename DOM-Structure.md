@@ -1,4 +1,5 @@
-    <!-- outermost div passed to igv.createBrowser(document.getElementById("myDiv"), configuration-object)-->
+    <!-- outermost div passed to igv.createBrowser()-->
+    <!-- function call: igv.createBrowser(document.getElementById("myDiv"), configuration)-->
     <div id="myDiv"> 
 
     <!--  container div of igv.js application DOM -->
@@ -7,9 +8,7 @@
         <!-- navigation bar: search, length, zoom-in/zoom-out, hide/show track labels -->
         <div id="igvControlDiv">
             <div class="igvNavigation">
-                <div class="igv-logo">
-
-                </div>
+                <div class="igv-logo"></div>
                 <div class="igvNavigationSearch">
                     <input class="igvNavigationSearchInput" type="text" placeholder="Locus Search">
                     <i class="igv-app-icon fa fa-search fa-18px shim-left-6"></i>
@@ -81,7 +80,7 @@
 
                     <!-- left hand gutter - render axes here -->
                     <div class="igv-left-hand-gutter">
-                        <canvas class="igv-track-control-canvas" width="50" height="100"></canvas>
+                        <canvas class="igv-track-control-canvas"></canvas>
                     </div>
 
                     <!-- viewport - vertical scroll bar, track label,  -->
