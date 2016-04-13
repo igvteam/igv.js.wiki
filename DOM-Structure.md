@@ -94,5 +94,5 @@
                     div class igv-spinner-container
                         i class="fa fa-spinner fa-spin
 
-                    // track manipulation handle - drag the track to vertically reposition                         
+                    // track manipulation handle - drag to vertically reposition                         
                     div class igv-track-manipulation-handle
