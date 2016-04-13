@@ -26,7 +26,7 @@
                 div class igv-toggle-track-labels
                     hide labels
             
-        // Div containing track related content
+        // Div containing all track related content
         div class igv-content-div
 
             // Ideogram
@@ -37,7 +37,7 @@
             // Track Container
             div class igv-track-container-div
 
-                // Genomic Ruler Track
+                // Genomic Ruler
                 div class igv-track-div
                     div class igv-viewport-div
                         div class igv-content-div
@@ -54,7 +54,7 @@
                 
                     div class igv-track-manipulation-handle
 
-                // Reference Sequence Track
+                // Reference Sequence
                 div class igv-track-div
                     div class igv-viewport-div
                         div class igv-content-div
@@ -75,7 +75,7 @@
                     div class igv-left-hand-gutter
                         canvas class igv-track-control-canvas
               
-                    // Viewport - vertical scroll bar, track label
+                    // Viewport - overlaid track label, vertical scroll bar
                     div class igv-viewport-div
                         div class igv-content-div
                             canvas class igv-content-canvas
