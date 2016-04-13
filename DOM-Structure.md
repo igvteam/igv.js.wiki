@@ -1,11 +1,11 @@
-    // outermost div is passed to igv.createBrowser()
+    // Outermost Div is passed to igv.createBrowser()
     // igv.createBrowser(document.getElementById('my-div'), config)
     div id my-div 
 
-    // container div of igv.js application DOM
+    // Container Div of igv.js application DOM
     div class igv-root-div
     
-        // navigation bar: search, zoom in/out, track labels show/hide
+        // Navigation Bar: search, zoom in/out, track labels show/hide
         div id igvControlDiv
             div class igvNavigation
 
@@ -26,18 +26,18 @@
                 div class igv-toggle-track-labels
                     hide labels
             
-        // div containing track related content
+        // Div containing track related content
         div class igv-content-div
 
-            // ideogram
+            // Ideogram
             div
                 div class igv-ideogram-content-div
                     canvas class igv-ideogram-canvas
 
-            // track container
+            // Track Container
             div class igv-track-container-div
 
-                // ruler track
+                // Genomic Ruler Track
                 div class igv-track-div
                     div class igv-viewport-div
                         div class igv-content-div
@@ -54,7 +54,7 @@
                 
                     div class igv-track-manipulation-handle
 
-                // reference sequence track
+                // Reference Sequence Track
                 div class igv-track-div
                     div class igv-viewport-div
                         div class igv-content-div
@@ -68,14 +68,14 @@
                  
                     div class igv-track-manipulation-handle
 
-                // gene track
+                // Any Data Track
                 div class igv-track-div
 
-                    // left hand gutter - render axes here
+                    // Left-hand Gutter - render axes here
                     div class igv-left-hand-gutter
                         canvas class igv-track-control-canvas
               
-                    // viewport - vertical scroll bar, track label
+                    // Viewport - vertical scroll bar, track label
                     div class igv-viewport-div
                         div class igv-content-div
                             canvas class igv-content-canvas
@@ -86,13 +86,13 @@
                         div class igv-track-label
                         div class igv-track-drag-scrim
 
-                    // right hand gutter - track menu                    
+                    // Right-hand Gutter - track menu                    
                     div class igv-right-hand-gutter
                         i class="fa fa-gear fa-20px
 
-                    // spinner - track data loading progress spinner                         
+                    // Spinner - track data loading progress spinner                         
                     div class igv-spinner-container
                         i class="fa fa-spinner fa-spin
 
-                    // track manipulation handle - drag to re-order track                         
+                    // Right-hand Track Manipulation Handle - drag to re-order track                         
                     div class igv-track-manipulation-handle
