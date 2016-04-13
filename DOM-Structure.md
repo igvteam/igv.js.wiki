@@ -5,7 +5,7 @@
     <!--  container div of igv.js application DOM -->
     <div class="igv-root-div">
     
-        <!-- navigation bar: search, length, zoom-in/zoom-out, hide/show track labels -->
+        <!-- navigation bar: search, zoom in/out, track labels show/hide -->
         <div id="igvControlDiv">
             <div class="igvNavigation">
                 <div class="igv-logo"></div>
