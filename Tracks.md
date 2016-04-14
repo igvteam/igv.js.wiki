@@ -29,7 +29,7 @@ url | url to the track data resource, such as a file or webservice.  **required*
 name | display name (label).  **required** |
 indexURL | url to a file index, such as a bam .bai, tabix .tbi, or tribble .idx file. |
 order | integer specifying relative order of track position on the screen.  To pin a track to the bottom use Number.MAX_VALUE.  If no order is specified tracks appear in order of their addition.
-color | color for track features as an r,g,b string.  For example, 0,0,255.  |
+color | css color value for track features, e.g. "#ff0000" or "rgb(100,0,100)"  |
 height | initial height of track viewport in pixels | 50
 autoheight | if true track height is adjusted dynamically, within the bounds set by minHeight and maxHeight, to accomdodate features in view | true
 minHeight | minimum height of track in pixels | 25
