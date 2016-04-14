@@ -25,6 +25,8 @@ Common configuration options
 
 Property | Description | Default
 ---------|-------------|----------
+type | track type | No default, can be inferred from file format
+format | file format | No default, if not specified it is inferred from file extension
 url | url to the track data resource, such as a file or webservice.  **required** | 
 name | display name (label).  **required** |
 indexURL | url to a file index, such as a bam .bai, tabix .tbi, or tribble .idx file. |
