@@ -65,7 +65,10 @@ Alignment track options (type = "alignment")
 option  | description | default
 ------ | ------- | ------------
 viewAsPairs | If true paired reads are drawn as a single alignment.  | false
-
-
+deletionColor | Color of line representing a deletion | "black";
+skippedColor | Color of line representing a skipped region (e.g. splice junction) | "rgb(150, 170, 170)";
+insertionColor | Color of marker for insertions |  "rgb(138, 94, 161)";
+negStrandColor | Color of alignment on negative strand.  Applicable if colorBy = strand | "rgba(150, 150, 230, 0.75)";
+posStrandColor  | Color of alignment or position strand.  Application of colorBy = strand | "rgba(230, 150, 150, 0.75)";
 
 
