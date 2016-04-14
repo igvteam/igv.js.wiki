@@ -1,84 +1,14 @@
-The igv genome browser is a container for a list of Tracks.  
+Configuring Tracks
 
-Tracks are typed.  Each track type supports visualization of a class of annotation or data features with common properties and methods required by the track.
+Tracks can be added during initial browser configuration, or via the browser api with the loadTrack function.  In both cases a track is configured with a json-like object.  For example,  the following object creates a gene annotation track from an indexed bed file.  The track will open initially in "expanded" mode.
 
-Feature types
-
-Alignment
-Annotation
-Segmented copy number
-Wig data
-Eqtl
-Gwas
-
-Sources
-
-Files
-  predefined format
-  custom format
-Webservices
-  predefined
-  custom
-
-
-Source attributes
-
-type   -- file, enumerated webservice, custom webservice     
-protocol  ??   local, http, gcs   or is just local, url enough?
-format
-url
-indexURL
-headURL | headPATH
-withCredentials
-headers
-tokens
-localFile
-indexed
-visibilityWindow   ?  <= try to make property of track
-
-ga4gh
- datasetId
- readGroupSetIds
- authKey
- variantSetId
- callSetIds
-
-bam
-  samplingWindowSize
-  samplingDepth
-  sortOption ???   (source or track property?)
-  filterOption ???   
-
-encode
- filePath
-
-biquery
-  cohort
-
-immvar
-  cellConditionId
-  valueThreshold
-
-
-gwas
-  proxy XXXX get ride of this
-  variantURL
-  traitURL
-
-t2dVariantSource
-  trait
-  dataset
-  pvalue
-  valueThreshold
-  queryJson
-  jsonToVariants
-  
-
-
-
-
-
-
-
-
+    {
+      name: "Genes",
+      type: "annotation",
+      format: "bed",
+      sourceType: "file",
+      url: "//igv.broadinstitute.org/annotations/hg19/genes/gencode.v18.collapsed.bed",
+      indexURL: "//igv.broadinstitute.org/annotations/hg19/genes/gencode.v18.collapsed.bed.idx",
+      displayMode: "EXPANDED"
+    }
 
