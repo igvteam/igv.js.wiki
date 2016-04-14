@@ -12,3 +12,13 @@ Tracks can be added during initial browser configuration, or via the browser api
       displayMode: "EXPANDED"
     }
 
+Tracks in igv.js are categorized by type.  Each type is designed to display a particular class of genomic data, such as read alignments or annotations.   Current types include
+
+* annotation -- for displaying non-quantitative genome annotations such as genes.  This is the most generic track type.  Associated with bed and gff files.
+* wig -- for displaying quantitative genomic data, such as ChIP peaks and alignment coverage.  Associated with wig, bedgraph, and bigwig files.
+* alignment -- for displaying read alignments.  Associated with bam files
+* variant -- for displaying genome variants.  Associated with vcf files.
+* seg -- for displaying segmented copy number data.  Associated with seg files.
+
+
+
