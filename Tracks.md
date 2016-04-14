@@ -26,9 +26,10 @@ Common configuration options
 Property | Description | Default
 ---------|-------------|----------
 type | track type | No default, can be inferred from file format
+sourceType | type of data source.  Valid values are "file" and "ga4gh" | "file"
 format | file format | No default, if not specified it is inferred from file extension
-url | url to the track data resource, such as a file or webservice.  **required** | 
 name | display name (label).  **required** |
+url | url to the track data resource, such as a file or webservice.  **required** | 
 indexURL | url to a file index, such as a bam .bai, tabix .tbi, or tribble .idx file. |
 order | integer specifying relative order of track position on the screen.  To pin a track to the bottom use Number.MAX_VALUE.  If no order is specified tracks appear in order of their addition.
 color | css color value for track features, e.g. "#ff0000" or "rgb(100,0,100)"  |
