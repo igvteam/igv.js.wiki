@@ -60,4 +60,12 @@ homvarColor | CSS color used to represent homozygous non-reference variants.  | 
 hetvarColor | CSS color used to represent heterozygous variants. | "rgb(34,12,253)"
 
 
+Alignment track options (type = "alignment")
+
+option  | description | default
+------ | ------- | ------------
+viewAsPairs | If true paired reads are drawn as a single alignment.  | false
+
+
+
 
