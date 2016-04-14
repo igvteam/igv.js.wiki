@@ -1,6 +1,7 @@
 
 
-Configuration opetions 
+Configuration options
+ 
 option  | description | default
 ------ | ------- | ------------
 displayMode | Annotation display mode, one of "COLLAPSED", "EXPANDED", "SQUISHED" | "COLLAPSED"
