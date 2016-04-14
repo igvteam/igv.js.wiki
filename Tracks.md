@@ -35,6 +35,6 @@ autoheight | if true track height is adjusted dynamically, within the bounds set
 minHeight | minimum height of track in pixels | 25
 maxHeight | maximum height of track in pixels | 500
 maxRows | maximum number of rows of features or alignments to display | 500
-visibilityWindow | maximum window size in base pairs for which indexed annotations or variants are displayed | 1 MB for variants, whole chromosome for other track types 
+visibilityWindow | maximum window size in base pairs for which indexed annotations or variants are displayed | 1 MB for variants, 30 KB for alignments, whole chromosome for other track types 
 
 
