@@ -41,3 +41,23 @@ maxRows | maximum number of rows of features or alignments to display | 500
 visibilityWindow | maximum window size in base pairs for which indexed annotations or variants are displayed | 1 MB for variants, 30 KB for alignments, whole chromosome for other track types 
 
 
+Annotation track options (type = "annotation")
+ 
+option  | description | default
+------ | ------- | ------------
+displayMode | Annotation display mode, one of "COLLAPSED", "EXPANDED", "SQUISHED" | "COLLAPSED"
+expandedRowHeight | Height of each row of features in "EXPANDED" mode | 30
+squishedRowHeight | Height of each row of features in "SQUISHED" mode | 15
+nameField | For gff/gtf file formats.  Name of column 9 property to be used for feature label | "Name"
+
+
+
+Variant track options (type = "variant")
+
+option  | description | default
+------ | ------- | ------------
+homvarColor | CSS color used to represent homozygous non-reference variants.  | "rgb(17,248,254)"
+hetvarColor | CSS color used to represent heterozygous variants. | "rgb(34,12,253)"
+
+
+
