@@ -52,6 +52,13 @@ squishedRowHeight | Height of each row of features in "SQUISHED" mode | 15
 nameField | For gff/gtf file formats.  Name of column 9 property to be used for feature label | "Name"
 
 
+WIG track options (type = "wig")
+
+option  | description | default
+------ | ------- | ------------
+min | Sets the minimum value for the data (y-axis) scale.  Usually zero.  | 0
+max | Sets the  maximum value for the data (y-axis) scale.  No default, if this value is missing or set to undefined the track will autoscale |
+
 
 Variant track options (type = "variant")
 
