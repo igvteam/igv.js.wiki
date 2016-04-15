@@ -1,12 +1,16 @@
-Tracks in igv.js are categorized by type.  Each type is designed to display a particular class of genomic data, such as read alignments or annotations.   Current types include
+### Track Types
 
-* annotation -- for displaying non-quantitative genome annotations such as genes.  This is the most generic track type.  Associated with bed and gff files.
-* wig -- for displaying quantitative genomic data, such as ChIP peaks and alignment coverage.  Associated with wig, bedgraph, and bigwig files.
-* alignment -- for displaying read alignments.  Associated with bam files
-* variant -- for displaying genome variants.  Associated with vcf files.
-* seg -- for displaying segmented copy number data.  Associated with seg files.
+Tracks in igv.js are categorized by type.  Each type is designed to display a particular class of genomic data, such as read alignments or annotations. Current track types include:
 
-Configuring Tracks
+Type | Description | Associated Files
+---------|-------------|----------
+annotation | For displaying non-quantitative genome annotations such as genes. This is the most generic track type. | BED, GFF
+wig | For displaying quantitative genomic data, such as ChIP peaks and alignment coverage. | WIG, BIGWIG, BEDGRAPH
+alignment | For displaying read alignments. | BAM
+variant | For displaying genome variants. | VCF
+seg | For displaying segmented copy number data. | SEG
+
+### Configuring Tracks
 
 Tracks can be added during initial browser configuration, or via the browser api with the loadTrack function.  In both cases a track is configured with a json-like object.  For example,  the following object creates a gene annotation track from an indexed bed file.  The track will open initially in "expanded" mode.
 
@@ -21,7 +25,9 @@ Tracks can be added during initial browser configuration, or via the browser api
     }
 
 
-Common configuration options
+  
+
+**1. Options for all track types**
 
 Property | Description | Default
 ---------|-------------|----------
@@ -39,12 +45,13 @@ autoheight | if true track height is adjusted dynamically, within the bounds set
 minHeight | minimum height of track in pixels | 25
 maxHeight | maximum height of track in pixels | 500
 maxRows | maximum number of rows of features or alignments to display | 500
-visibilityWindow | maximum window size in base pairs for which indexed annotations or variants are displayed | 1 MB for variants, 30 KB for alignments, whole chromosome for other track types 
+visibilityWindow | maximum window size in base pairs for which indexed annotations or variants are displayed | 1 MB for variants, 30 KB for alignments, whole chromosome for other track types  
 
+  
 
-Annotation track options (type = "annotation")
+**2. Options for tracks of type = "annotation"**
  
-option  | description | default
+Property  | Description | Default
 ------ | ------- | ------------
 displayMode | Annotation display mode, one of "COLLAPSED", "EXPANDED", "SQUISHED" | "COLLAPSED"
 expandedRowHeight | Height of each row of features in "EXPANDED" mode | 30
@@ -52,26 +59,26 @@ squishedRowHeight | Height of each row of features in "SQUISHED" mode | 15
 nameField | For gff/gtf file formats.  Name of column 9 property to be used for feature label | "Name"
 
 
-WIG track options (type = "wig")
+**3. Options for tracks of type = "wig"**
 
-option  | description | default
+Property  | Description | Default
 ------ | ------- | ------------
 min | Sets the minimum value for the data (y-axis) scale.  Usually zero.  | 0
 max | Sets the  maximum value for the data (y-axis) scale.  No default, if this value is missing or set to undefined the track will autoscale |
 color | Track color. |"rgb(150,150,150)"
 
 
-Variant track options (type = "variant")
+**4. Options for tracks of type = "variant"**
 
-option  | description | default
+Property  | Description | Default
 ------ | ------- | ------------
 homvarColor | CSS color used to represent homozygous non-reference variants.  | "rgb(17,248,254)"
 hetvarColor | CSS color used to represent heterozygous variants. | "rgb(34,12,253)"
 
 
-Alignment track options (type = "alignment")
+**5. Options for tracks of type = "alignment"**
 
-option  | description | default
+Property  | Description | Default
 ------ | ------- | ------------
 viewAsPairs | If true paired reads are drawn as a single alignment.  | false
 deletionColor | Color of line representing a deletion | "black";
