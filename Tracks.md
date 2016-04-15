@@ -70,5 +70,5 @@ skippedColor | Color of line representing a skipped region (e.g. splice junction
 insertionColor | Color of marker for insertions |  "rgb(138, 94, 161)";
 negStrandColor | Color of alignment on negative strand.  Applicable if colorBy = strand | "rgba(150, 150, 230, 0.75)";
 posStrandColor  | Color of alignment or position strand.  Application of colorBy = strand | "rgba(230, 150, 150, 0.75)";
-
+colorBy | Alignment color option:  one of "none" - default track color,  "strand" - alignment read strand | "none" |
 
