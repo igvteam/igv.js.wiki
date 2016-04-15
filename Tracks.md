@@ -31,7 +31,7 @@ format | file format | No default, if not specified it is inferred from file ext
 name | display name (label).  **required** |
 url | url to the track data resource, such as a file or webservice.  **required** | 
 indexURL | url to a file index, such as a bam .bai, tabix .tbi, or tribble .idx file. |
-indexed | Flag used to indicate 
+indexed | Flag used to indicate if a file is indexed, or not.  If indexURL is provided this flag is redundant, its main purpose is to indicate that a file is not indexed.  |
 order | integer specifying relative order of track position on the screen.  To pin a track to the bottom use Number.MAX_VALUE.  If no order is specified tracks appear in order of their addition.
 color | css color value for track features, e.g. "#ff0000" or "rgb(100,0,100)"  |
 height | initial height of track viewport in pixels | 50
