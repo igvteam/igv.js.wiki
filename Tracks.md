@@ -26,7 +26,7 @@ Common configuration options
 Property | Description | Default
 ---------|-------------|----------
 type | track type | No default, can be inferred from file format
-sourceType | type of data source.  Valid values are "file" and "ga4gh" | "file"
+sourceType | type of data source.  Valid values are "file", "gcs" for google cloud storage, and "ga4gh" for the Global Alliance API | "file"
 format | file format | No default, if not specified it is inferred from file extension
 name | display name (label).  **required** |
 url | url to the track data resource, such as a file or webservice.  **required** | 
