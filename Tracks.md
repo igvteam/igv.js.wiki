@@ -1,4 +1,4 @@
-### Track Types
+### Track Types ###
 
 Tracks in igv.js are categorized by type.  Each type is designed to display a particular class of genomic data, such as read alignments or annotations. Current track types include:
 
@@ -10,9 +10,9 @@ alignment | For displaying read alignments. | BAM
 variant | For displaying genome variants. | VCF
 seg | For displaying segmented copy number data. | SEG
 
-### Configuring Tracks
+### Configuring Tracks ###
 
-Tracks can be added during initial browser configuration, or via the browser api with the loadTrack function.  In both cases a track is configured with a json-like object.  For example,  the following object creates a gene annotation track from an indexed bed file.  The track will open initially in "expanded" mode.
+Tracks can be added during initial browser configuration, or via the browser API with the loadTrack function. In both cases a track is configured with a JSON-like object.  For example, the following object creates a gene annotation track from an indexed bed file. The track will open initially in "expanded" mode.
 
     {
       name: "Genes",
@@ -27,7 +27,7 @@ Tracks can be added during initial browser configuration, or via the browser api
 
   
 
-**1. Options for all track types**
+####1) Options for all track types####
 
 Property | Description | Default
 ---------|-------------|----------
@@ -49,7 +49,7 @@ visibilityWindow | Maximum window size in base pairs for which indexed annotatio
 
   
 
-**2. Options for tracks of type = "annotation"**
+####2) Options for tracks of type = "annotation"####
  
 Property  | Description | Default
 ------ | ------- | ------------
@@ -59,7 +59,7 @@ squishedRowHeight | Height of each row of features in "SQUISHED" mode | 15
 nameField | For gff/gtf file formats.  Name of column 9 property to be used for feature label | "Name"
 
 
-**3. Options for tracks of type = "wig"**
+####3) Options for tracks of type = "wig"####
 
 Property  | Description | Default
 ------ | ------- | ------------
@@ -68,7 +68,7 @@ max | Sets the  maximum value for the data (y-axis) scale. | No default. If valu
 color | Track color. |"rgb(150,150,150)"
 
 
-**4. Options for tracks of type = "variant"**
+####4) Options for tracks of type = "variant"####
 
 Property  | Description | Default
 ------ | ------- | ------------
@@ -76,7 +76,7 @@ homvarColor | CSS color used to represent homozygous non-reference variants.  | 
 hetvarColor | CSS color used to represent heterozygous variants. | "rgb(34,12,253)"
 
 
-**5. Options for tracks of type = "alignment"**
+####5) Options for tracks of type = "alignment"####
 
 Property  | Description | Default
 ------ | ------- | ------------
