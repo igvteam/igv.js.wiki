@@ -31,21 +31,21 @@ Tracks can be added during initial browser configuration, or via the browser api
 
 Property | Description | Default
 ---------|-------------|----------
-type | track type | No default, can be inferred from file format
-sourceType | type of data source.  Valid values are "file", "gcs" for google cloud storage, and "ga4gh" for the Global Alliance API | "file"
-format | file format | No default, if not specified it is inferred from file extension
-name | display name (label).  **required** |
-url | url to the track data resource, such as a file or webservice.  **required** | 
-indexURL | url to a file index, such as a bam .bai, tabix .tbi, or tribble .idx file. |
-indexed | Flag used to indicate if a file is indexed, or not.  If indexURL is provided this flag is redundant, its main purpose is to indicate that a file is not indexed.  |
-order | integer specifying relative order of track position on the screen.  To pin a track to the bottom use Number.MAX_VALUE.  If no order is specified tracks appear in order of their addition.
-color | css color value for track features, e.g. "#ff0000" or "rgb(100,0,100)"  |
-height | initial height of track viewport in pixels | 50
-autoheight | if true track height is adjusted dynamically, within the bounds set by minHeight and maxHeight, to accomdodate features in view | true
-minHeight | minimum height of track in pixels | 25
-maxHeight | maximum height of track in pixels | 500
-maxRows | maximum number of rows of features or alignments to display | 500
-visibilityWindow | maximum window size in base pairs for which indexed annotations or variants are displayed | 1 MB for variants, 30 KB for alignments, whole chromosome for other track types  
+type | Track type | No default. If not specified, type is inferred from file format
+sourceType | Type of data source.  Valid values are "file", "gcs" for google cloud storage, and "ga4gh" for the Global Alliance API | "file"
+format | File format | No default. If not specified format is inferred from file name extension
+name | Display name (label).  **required** |
+url | URL to the track data resource, such as a file or webservice.  **required** | 
+indexURL | URL to a file index, such as a bam .bai, tabix .tbi, or tribble .idx file. |
+indexed | Flag used to indicate if a file is indexed or not.  If indexURL is provided this flag is redundant, its main purpose is to indicate that a file is not indexed.  |
+order | Integer value specifying relative order of track position on the screen.  To pin a track to the bottom use Number.MAX_VALUE.  If no order is specified, tracks appear in order of their addition.
+color | CSS color value for track features, e.g. "#ff0000" or "rgb(100,0,100)"  |
+height | Initial height of track viewport in pixels | 50
+autoheight | If true, then track height is adjusted dynamically, within the bounds set by minHeight and maxHeight, to accomdodate features in view | true
+minHeight | Minimum height of track in pixels | 25
+maxHeight | Maximum height of track in pixels | 500
+maxRows | Maximum number of rows of features or alignments to display | 500
+visibilityWindow | Maximum window size in base pairs for which indexed annotations or variants are displayed | 1 MB for variants, 30 KB for alignments, whole chromosome for other track types  
 
   
 
@@ -64,7 +64,7 @@ nameField | For gff/gtf file formats.  Name of column 9 property to be used for 
 Property  | Description | Default
 ------ | ------- | ------------
 min | Sets the minimum value for the data (y-axis) scale.  Usually zero.  | 0
-max | Sets the  maximum value for the data (y-axis) scale.  No default, if this value is missing or set to undefined the track will autoscale |
+max | Sets the  maximum value for the data (y-axis) scale. | No default. If value is missing or set to undefined, the track will autoscale |
 color | Track color. |"rgb(150,150,150)"
 
 
@@ -80,7 +80,7 @@ hetvarColor | CSS color used to represent heterozygous variants. | "rgb(34,12,25
 
 Property  | Description | Default
 ------ | ------- | ------------
-viewAsPairs | If true paired reads are drawn as a single alignment.  | false
+viewAsPairs | If true, paired reads are drawn as a single alignment.  | false
 deletionColor | Color of line representing a deletion | "black";
 skippedColor | Color of line representing a skipped region (e.g. splice junction) | "rgb(150, 170, 170)";
 insertionColor | Color of marker for insertions |  "rgb(138, 94, 161)";
