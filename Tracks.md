@@ -67,15 +67,6 @@ min | Sets the minimum value for the data (y-axis) scale.  Usually zero.  | 0
 max | Sets the  maximum value for the data (y-axis) scale. | No default. If value is missing or set to undefined, the track will autoscale |
 color | Track color. |"rgb(150,150,150)"
 
-
-####4) Options for tracks of type = "variant"####
-
-Property  | Description | Default
------- | ------- | ------------
-homvarColor | CSS color used to represent homozygous non-reference variants.  | "rgb(17,248,254)"
-hetvarColor | CSS color used to represent heterozygous variants. | "rgb(34,12,253)"
-
-
 ####5) Options for tracks of type = "alignment"####
 
 Property  | Description | Default
@@ -89,3 +80,11 @@ posStrandColor  | Color of alignment or position strand.  Application of colorBy
 colorBy | Alignment color option:  one of "none", "strand", "firstInPairStrand", or "tag". Specify tag with colorByTag | "none"
 colorByTag | Specific tag to color alignment by.  |
 bamColorTag | Specifies a special tag that explicitly encodes an r,g,b color value.  Default value is "YC".  If "YC" does not encode an r,g,b color value set bamColorTag to null.  Must also set "colorBy" to "tag" to enable this option.  | "YC"
+
+
+####4) Options for tracks of type = "variant"####
+
+Property  | Description | Default
+------ | ------- | ------------
+homvarColor | CSS color used to represent homozygous non-reference variants.  | "rgb(17,248,254)"
+hetvarColor | CSS color used to represent heterozygous variants. | "rgb(34,12,253)"
