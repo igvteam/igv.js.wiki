@@ -88,4 +88,4 @@ negStrandColor | Color of alignment on negative strand.  Applicable if colorBy =
 posStrandColor  | Color of alignment or position strand.  Application of colorBy = strand | "rgba(230, 150, 150, 0.75)";
 colorBy | Alignment color option:  one of "none", "strand", "firstInPairStrand", or "tag". Specify tag with colorByTag | "none"
 colorByTag | Specific tag to color alignment by.  |
-bamColorTag | Specifies a special tag that explicitly encodes an rgb color value.  Default value is "YC".  If "YC" does not encode an r,g,b color value set bamColorTag to null.  Must also set "colorBy" to "tag" to enable this option.  | "YC"
+bamColorTag | Specifies a special tag that explicitly encodes an r,g,b color value.  Default value is "YC".  If "YC" does not encode an r,g,b color value set bamColorTag to null.  Must also set "colorBy" to "tag" to enable this option.  | "YC"
