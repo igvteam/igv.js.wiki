@@ -81,6 +81,13 @@ colorBy | Alignment color option:  one of "none", "strand", "firstInPairStrand",
 colorByTag | Specific tag to color alignment by.  |
 bamColorTag | Specifies a special tag that explicitly encodes an r,g,b color value.  Default value is "YC".  If "YC" does not encode an r,g,b color value set bamColorTag to null.  Must also set "colorBy" to "tag" to enable this option.  | "YC"
 
+####4a) Options for GA4GH alignment tracks (type = "alignment", sourceType = "ga4gh")####
+
+Property  | Description | Default
+------ | ------- | ------------
+url | URL to the ga4gh endpoint (e.g. https://www.googleapis.com/genomics/v1beta2). **REQUIRED**  | 
+readGroupSetIds | ID (or IDs) of the read group set(s) represented by this track.  Can be a single id or an array of ids  (e.g. 'CMvnhpKTFhCjz9_25e_lCw' or ['CMvnhpKTFhCjz9_25e_lCw']). **REQUIRED** | 
+
 
 ####5) Options for tracks of type = "variant"####
 
@@ -91,7 +98,7 @@ hetvarColor | CSS color used to represent heterozygous calls. | "rgb(34,12,253)"
 homrefColor | CSS color used to represent homozygous reference calls. | "rgb(200, 200, 200)"
 
 
-####5a Options for GA4GH variant tracks (type = "variant", sourceType = "ga4gh")####
+####5a) Options for GA4GH variant tracks (type = "variant", sourceType = "ga4gh")####
 
 Property  | Description | Default
 ------ | ------- | ------------
