@@ -86,5 +86,6 @@ bamColorTag | Specifies a special tag that explicitly encodes an r,g,b color val
 
 Property  | Description | Default
 ------ | ------- | ------------
-homvarColor | CSS color used to represent homozygous non-reference variants.  | "rgb(17,248,254)"
-hetvarColor | CSS color used to represent heterozygous variants. | "rgb(34,12,253)"
+homvarColor | CSS color used to represent homozygous non-reference calls.  | "rgb(17,248,254)"
+hetvarColor | CSS color used to represent heterozygous calls. | "rgb(34,12,253)"
+homrefColor | CSS color used to represent homozygous reference . | "rgb(200, 200, 200)"
