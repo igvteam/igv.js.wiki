@@ -1,10 +1,10 @@
 # Browser Initialization #
 
-The IGV.js browser is a javascript object designd to be embedded in web pages.  The object is created and initialized with the function
+The igv.js browser is a JavaScript object designd to be embedded in web pages.  The object is created and initialized with the function
 
     igv.createBrowser(div, config)
 
-The first argument is the parent div, the browser object is inserted into the dom as a child of this object.
+The first argument is the parent div, the browser object is inserted into the DOM as a child of this object.
 The second argument is an object defining configuration options.  The example below initializes igv with a single
 annotation track:
 
@@ -31,7 +31,7 @@ The complete set of configuration options is documented [here](Browser).
 
 Example web pages illustrating embedding are available [here](http://igv.org/web/examples).
 
-After creation, client pages interact with the browser through the singleton "igv.browser" object.  Typical interactions include creating of new tracks and navigation.  The browser api is documented [here](API).
+After creation, client pages interact with the browser through the singleton _igv.browser_ object.  Typical interactions include creating of new tracks and navigation.  The browser API is documented [here](API).
 
 
 ## Dependencies ##
@@ -39,7 +39,7 @@ After creation, client pages interact with the browser through the singleton "ig
 
 #### Google Fonts ####
 
-IGV.js is designed to work well with the following Google fonts: PT Sans and Open Sans.  Inclusion of these fonts
+igv.js is designed to work well with the following Google fonts: PT Sans and Open Sans.  Inclusion of these fonts
 is recommended but not required.
 
 `<link rel="stylesheet" type="text/css" href='//fonts.googleapis.com/css?family=PT+Sans:400,700'>`
