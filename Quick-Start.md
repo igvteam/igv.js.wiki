@@ -40,20 +40,20 @@ After creation, client pages interact with the browser through the singleton _ig
 #### Google Fonts ####
 
 igv.js is designed to work well with the following Google fonts: PT Sans and Open Sans.  Inclusion of these fonts
-is recommended but not required.
+is recommended, but not required.
 
 `<link rel="stylesheet" type="text/css" href='//fonts.googleapis.com/css?family=PT+Sans:400,700'>`
 `<link rel="stylesheet" type="text/css" href='//fonts.googleapis.com/css?family=Open+Sans'>`
 
 #### jQuery UI CSS ####
 
-A jQuery UI theme is required, the example below uses the "smoothness" theme.
+A jQuery UI theme is required. The example below uses the "smoothness" theme.
 
 `<link rel="stylesheet" type="text/css" href="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/themes/smoothness/jquery-ui.css"/>`
 
 #### Font Awesome CSS ####
 
-Icons are implemented using Font Awesome
+Icons are implemented using Font Awesome.
 
  `<link rel="stylesheet" type="text/css" href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">`
 
