@@ -1,8 +1,8 @@
-The singleton Browser object implements the API to the igv application.  The object is created by calling the function igv.createBrowser with 2 arguments, an element in which to insert the browser (usually a div), and a json-like object defining the browser's initial state.  Once created, the browser object is accessible via the global object _igv.browser_.
+The singleton Browser object implements the API to the IGV application.  The object is created by calling the function `igv.createBrowser` with 2 arguments: (1) an element in which to insert the browser (usually a div), and (2) a JSON-like object defining the browser's initial state.  Once created, the browser object is accessible via the global object _igv.browser_.
 
     browser = igv.createBrowser(div, options);
 
-The options object can be used to set a reference genome,  track defaults, and an initial genome locus, as well as control some aspects of the user interface.  Most fields are optional or have defaults.   An example:
+The _options_ object can be used to set a reference genome,  track defaults, and an initial genome locus, as well as control some aspects of the user interface.  Most fields are optional or have defaults.   An example:
 
     options = {
             reference: {
@@ -33,7 +33,7 @@ The options object can be used to set a reference genome,  track defaults, and a
 
 ## Browser config object
 
-option  | description | default
+Option  | Description | Default
 ------ | ------- | ------------
 reference | Object defining reference sequence.  See below. |
 showKaryo | If true, whole-genome karyotype view is displayed. | false
@@ -45,26 +45,26 @@ flanking  | Distance (in bp) to pad sides of gene when navigating. | 1000
 search | Object defining a web service for supporting search by gene or other annotation.  See table below.  Optional |
 apiKey | Google API key.  Optional |
 
-### Reference
-option  | description | default
+### Reference Genome
+Option  | Description | Default
 ------ | ------- | ------------
 id | UCSC or other id string.  Optional but recommended.
-fastaURL | URL to an indexed fasta file. Required if id is not in the hosted list below |
-indexURL | URL to a fasta index (.fai file).  Optional | <fastaURL>.fai
+fastaURL | URL to an indexed FASTA file. Required if id is not in the hosted list below |
+indexURL | URL to a FASTA index (.fai file).  Optional | <fastaURL>.fai
 cytobandURL | URL to a cytoband ideogram file in UCSC format.  Optional  |
-indexed | flag indicating if the fasta is indexed.  Optional | true
+indexed | Flag indicating if the FASTA is indexed.  Optional | true
 
-Hosted genomes.   Fasta, index, and cytoband urls can be ommitted for genomes in this list.
+**Hosted genomes.** FASTA, index, and cytoband URLs can be ommitted for genomes in this list.
 
 * hg19
 * hg18
 
 ### Search
 
-option  | description | default
+Option  | Description | Default
 ------ | ------- | ------------
-url | url to search service.  The url should include the string $FEATURE$.  This string will be replaced by the symbol being searched for at runtime.  Required |
-coords | Indicates genomic coordinate convention used, possible values are 0 and 1 | 1
-chrField | json field name for the chromosome property | chromosome
-startField | json field name for the start position property | start
-endField | json field name for the end position property | end
+url | URL to search service.  The URL should include the string $FEATURE$.  This string will be replaced by the symbol being searched for at runtime.  Required |
+coords | Indicates genomic coordinate convention used. Possible values are 0 and 1 | 1
+chrField | JSON field name for the chromosome property | chromosome
+startField | JSON field name for the start position property | start
+endField | JSON field name for the end position property | end
