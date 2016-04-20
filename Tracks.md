@@ -34,8 +34,8 @@ Property | Description | Default
 type | Track type | No default. If not specified, type is inferred from file format
 sourceType | Type of data source.  Valid values are "file", "gcs" for google cloud storage, and "ga4gh" for the Global Alliance API | "file"
 format | File format | No default. If not specified format is inferred from file name extension
-name | Display name (label).  **required** |
-url | URL to the track data resource, such as a file or webservice.  **required** | 
+name | Display name (label).  **REQUIRED** |
+url | URL to the track data resource, such as a file or webservice.  **REQUIRED** | 
 indexURL | URL to a file index, such as a bam .bai, tabix .tbi, or tribble .idx file. |
 indexed | Flag used to indicate if a file is indexed or not.  If indexURL is provided this flag is redundant, its main purpose is to indicate that a file is not indexed.  |
 order | Integer value specifying relative order of track position on the screen.  To pin a track to the bottom use Number.MAX_VALUE.  If no order is specified, tracks appear in order of their addition.
@@ -95,6 +95,6 @@ homrefColor | CSS color used to represent homozygous reference calls. | "rgb(200
 
 Property  | Description | Default
 ------ | ------- | ------------
-url | *REQUIRED* URL to the ga4gh endpoint (e.g. https://www.googleapis.com/genomics/v1beta2)  | 
-variantSetId | *REQUIRED* ID (or IDs) of the variant set(s) represented by this track.  Can be a single id or an array of ids  (e.g. '10473108253681171589' or ['10473108253681171589']). | 
+url | URL to the ga4gh endpoint (e.g. https://www.googleapis.com/genomics/v1beta2). **REQUIRED**  | 
+variantSetId | ID (or IDs) of the variant set(s) represented by this track.  Can be a single id or an array of ids  (e.g. '10473108253681171589' or ['10473108253681171589']). **REQUIRED** | 
 callSetIds | Array of GACallSet IDs to include with track.  Optional, if omitted all call sets are included. Setting this value to false will result in no call sets for the track, only variants will be shown.| 
