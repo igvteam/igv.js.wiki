@@ -86,7 +86,7 @@ bamColorTag | Specifies a special tag that explicitly encodes an r,g,b color val
 Property  | Description | Default
 ------ | ------- | ------------
 url | URL to the ga4gh endpoint (e.g. https://www.googleapis.com/genomics/v1beta2). **REQUIRED**  | 
-readGroupSetIds | ID (or IDs) of the read group set(s) represented by this track.  Can be a single id or an array of ids  (e.g. 'CMvnhpKTFhCjz9_25e_lCw' or ['CMvnhpKTFhCjz9_25e_lCw']). **REQUIRED** | 
+readGroupSetIds | ID of the read group set represented by this track. (e.g. 'CMvnhpKTFhCjz9_25e_lCw'). **REQUIRED** | 
 
 
 ####5) Options for tracks of type = "variant"####
@@ -103,6 +103,6 @@ homrefColor | CSS color used to represent homozygous reference calls. | "rgb(200
 Property  | Description | Default
 ------ | ------- | ------------
 url | URL to the ga4gh endpoint (e.g. https://www.googleapis.com/genomics/v1beta2). **REQUIRED**  | 
-variantSetId | ID (or IDs) of the variant set(s) represented by this track.  Can be a single id or an array of ids  (e.g. '10473108253681171589' or ['10473108253681171589']). **REQUIRED** | 
+variantSetId | ID of the variant set represented by this track.  (e.g. '10473108253681171589'). **REQUIRED** | 
 callSetIds | Array of GACallSet IDs to include with track.  Optional, if omitted all call sets are included, unless includeCalls = 'false'| 
 includeCalls | Setting this value to false will result in no call sets for the track, only variants will be shown. | true
