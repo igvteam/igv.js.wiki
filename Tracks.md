@@ -32,7 +32,7 @@ Tracks can be added during initial browser configuration, or via the browser API
 Property | Description | Default
 ---------|-------------|----------
 type | Track type | No default. If not specified, type is inferred from file format
-sourceType | Type of data source.  Valid values are "file", "gcs" for google cloud storage, and "ga4gh" for the Global Alliance API | "file"
+sourceType | Type of data source.  Valid values are "file", "gcs" for [Google Cloud Storage](https://cloud.google.com/storage/?utm_source=google&utm_medium=cpc&utm_campaign=2015-q2-cloud-na-storage-bkws-freetrial-en&gclid=CLeGnM2SnswCFQcfhgod7uYIhg), and "ga4gh" for the [Global Alliance API](http://ga4gh.org/#/documentation) | "file"
 format | File format | No default. If not specified format is inferred from file name extension
 name | Display name (label).  **Required** |
 url | URL to the track data resource, such as a file or webservice.  **Required** | 
