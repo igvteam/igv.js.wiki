@@ -1,6 +1,6 @@
-#Browser Control API#
+##Browser Control API##
 
-After initialization the browser can be controlled through the object "igv.browser" using the commands described below. 
+After initialization, the browser can be controlled through the object "igv.browser" using the commands described below. 
 
 The igv.browser api  (preface commands with igv.browser.) | 
 :-------- |
@@ -9,16 +9,16 @@ The igv.browser api  (preface commands with igv.browser.) |
 `zoomIn()` |
 `zoomOut()` |
 
-###loadTrack###
+####loadTrack####
 
-Load a bam track
+Load a BAM track
 
     igv.browser.loadTrack({
       url: 'http://data.broadinstitute.org/igvdata/1KG/b37/data/HG02450/alignment/HG02450.mapped.ILLUMINA.bwa.ACB.low_coverage.20120522.bam',
       label: 'HG02450'
     }
  
-###search###
+####search####
        
 Search by gene symbol
 
@@ -28,7 +28,7 @@ Go to explicit location
 
 `igv.browser.search('chr10:1000-2000')`
 
-###zoom###
+####zoom####
 
 Zoom in by a factor of 2 
 
