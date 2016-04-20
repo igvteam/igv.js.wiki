@@ -1,10 +1,10 @@
 # Browser Initialization #
 
-The igv.js browser is a JavaScript object designd to be embedded in web pages.  The object is created and initialized with the function
+The igv.js browser is a JavaScript object designed to be embedded in web pages.  The object is created and initialized with the function
 
     igv.createBrowser(div, config)
 
-The first argument is the parent div, the browser object is inserted into the DOM as a child of this object.
+The first argument is the parent div; the browser object is inserted into the DOM as a child of this object.
 The second argument is an object defining configuration options.  The example below initializes igv with a single
 annotation track:
 
