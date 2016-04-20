@@ -76,7 +76,7 @@ Icons are implemented using Font Awesome.
  `<script type="text/javascript" src="//igv.org/web/beta/igv-beta.js"></script>`
 
 
-### The complete package -- cut and paste ###
+### The complete package: copy and paste ###
 
     <link rel="stylesheet" type="text/css" href="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/themes/smoothness/jquery-ui.css"/>
     <link rel="stylesheet" type="text/css" href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
