@@ -97,4 +97,5 @@ Property  | Description | Default
 ------ | ------- | ------------
 url | URL to the ga4gh endpoint (e.g. https://www.googleapis.com/genomics/v1beta2). **REQUIRED**  | 
 variantSetId | ID (or IDs) of the variant set(s) represented by this track.  Can be a single id or an array of ids  (e.g. '10473108253681171589' or ['10473108253681171589']). **REQUIRED** | 
-callSetIds | Array of GACallSet IDs to include with track.  Optional, if omitted all call sets are included. Setting this value to false will result in no call sets for the track, only variants will be shown.| 
+callSetIds | Array of GACallSet IDs to include with track.  Optional, if omitted all call sets are included, unless includeCalls = 'false'| 
+includeCalls | Setting this value to false will result in no call sets for the track, only variants will be shown. | true
