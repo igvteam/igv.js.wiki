@@ -1,4 +1,4 @@
-# Browser Initialization #
+## Browser Initialization ##
 
 The igv.js browser is a JavaScript object designed to be embedded in web pages.  The object is created and initialized with the function
 
