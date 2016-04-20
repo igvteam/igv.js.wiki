@@ -64,7 +64,7 @@
                         div class igv-track-drag-scrim
                   
                     div class igv-spinner-container
-                        i class="fa fa-spinner fa-spin
+                        i class=fa fa-spinner fa-spin
                  
                     div class igv-track-manipulation-handle
 
