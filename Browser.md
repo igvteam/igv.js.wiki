@@ -1,8 +1,8 @@
-The singleton Browser object implements the API to the IGV application.  The object is created by calling the function `igv.createBrowser` with 2 arguments: (1) an element in which to insert the browser (usually a div), and (2) a JSON-like object defining the browser's initial state.  Once created, the browser object is accessible via the global object _igv.browser_.
+The singleton Browser object implements the API to the IGV application.  The object is created by calling the function `igv.createBrowser` with 2 arguments: (1) the parent element (usually a div); the browser object is inserted into the DOM as a child of this object, and (2) a JSON-like configuration object that defines the browser's initial state. Once created, the browser object is accessible via the global object _igv.browser_. 
+
+The example below initializes igv with the hg19 reference genome and a single annotation track, and also sets some default values for BAM tracks and the general track color palette:
 
     browser = igv.createBrowser(div, options);
-
-The _options_ object can be used to set a reference genome,  track defaults, and an initial genome locus, as well as control some aspects of the user interface.  Most fields are optional or have defaults.   An example:
 
     options = {
             reference: {
@@ -31,21 +31,22 @@ The _options_ object can be used to set a reference genome,  track defaults, and
 
 
 
-## Browser config object
+## Initializing the browser configuration options
+The object that configures the browser's initial state includes details for the reference genome, track default settings, the initial set of loaded tracks, and the initial view locus. It also controls some aspects of the user interface.  Most fields are optional or have defaults.  
 
 Option  | Description | Default
 ------ | ------- | ------------
-reference | Object defining reference sequence.  See below. |
+reference | Object defining reference sequence.  See object details below. |
 showKaryo | If true, whole-genome karyotype view is displayed. | false
 showNavigation | If true, show basic navigation controls (search, zoom in, zoom out). | true
 tracks | Array of configuration objects defining tracks initially displayed when app launches. |
 trackDefaults |  Embedded object defining default settings for specific track types (see table below). |
 locus | Initial genomic location |
 flanking  | Distance (in bp) to pad sides of gene when navigating. | 1000
-search | Object defining a web service for supporting search by gene or other annotation.  See table below.  Optional |
+search | Object defining a web service for supporting search by gene or other annotation.  See object details below.  Optional |
 apiKey | Google API key.  Optional |
 
-### Reference Genome
+#### _reference_ object details
 Option  | Description | Default
 ------ | ------- | ------------
 id | UCSC or other id string.  Optional but recommended.
@@ -56,10 +57,10 @@ indexed | Flag indicating if the FASTA is indexed.  Optional | true
 
 **Hosted genomes.** FASTA, index, and cytoband URLs can be ommitted for genomes in this list.
 
-* hg19
-* hg18
+* id = "hg19"
+* id = "hg18"
 
-### Search
+#### _search_ object details
 
 Option  | Description | Default
 ------ | ------- | ------------
