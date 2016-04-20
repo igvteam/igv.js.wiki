@@ -2,7 +2,7 @@
 
 Tracks in igv.js are categorized by type.  Each type is designed to display a particular class of genomic data, such as read alignments or annotations. Current track types include:
 
-Type | Description | Associated Files
+Track Type | Description | Associated File Types
 ---------|-------------|----------
 annotation | For displaying non-quantitative genome annotations such as genes. This is the most generic track type. | BED, GFF
 wig | For displaying quantitative genomic data, such as ChIP peaks and alignment coverage. | WIG, bigWig, bedGraph
@@ -12,7 +12,7 @@ seg | For displaying segmented copy number data. | SEG
 
 ### Configuring Tracks ###
 
-Tracks can be added during initial browser configuration, or via the browser API with the loadTrack function. In both cases a track is configured with a JSON-like object.  For example, the following object creates a gene annotation track from an indexed bed file. The track will open initially in "expanded" mode.
+Tracks can be added during initial browser configuration, or via the browser API with the `loadTrack` function. In both cases a track is configured with a JSON-like object.  For example, the following object creates a gene annotation track from an indexed BED file. The track will open initially in "expanded" mode.
 
     {
       name: "Genes",
@@ -56,7 +56,7 @@ Property  | Description | Default
 displayMode | Annotation display mode, one of "COLLAPSED", "EXPANDED", "SQUISHED" | "COLLAPSED"
 expandedRowHeight | Height of each row of features in "EXPANDED" mode | 30
 squishedRowHeight | Height of each row of features in "SQUISHED" mode | 15
-nameField | For gff/gtf file formats.  Name of column 9 property to be used for feature label | "Name"
+nameField | For GFF/GTF file formats.  Name of column 9 property to be used for feature label | "Name"
 
 
 ####3) Options for tracks of type = "wig"####
@@ -75,8 +75,8 @@ viewAsPairs | If true, paired reads are drawn as a single alignment.  | false
 deletionColor | Color of line representing a deletion | "black";
 skippedColor | Color of line representing a skipped region (e.g. splice junction) | "rgb(150, 170, 170)";
 insertionColor | Color of marker for insertions |  "rgb(138, 94, 161)";
-negStrandColor | Color of alignment on negative strand.  Applicable if colorBy = strand | "rgba(150, 150, 230, 0.75)";
-posStrandColor  | Color of alignment or position strand.  Application of colorBy = strand | "rgba(230, 150, 150, 0.75)";
+negStrandColor | Color of alignment on negative strand.  Applicable if colorBy = "strand" | "rgba(150, 150, 230, 0.75)";
+posStrandColor  | Color of alignment or position strand.  Applicable if colorBy = "strand" | "rgba(230, 150, 150, 0.75)";
 colorBy | Alignment color option:  one of "none", "strand", "firstInPairStrand", or "tag". Specify tag with colorByTag | "none"
 colorByTag | Specific tag to color alignment by.  |
 bamColorTag | Specifies a special tag that explicitly encodes an r,g,b color value.  Default value is "YC".  If "YC" does not encode an r,g,b color value set bamColorTag to null.  Must also set "colorBy" to "tag" to enable this option.  | "YC"
