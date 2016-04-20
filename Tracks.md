@@ -5,7 +5,7 @@ Tracks in igv.js are categorized by type.  Each type is designed to display a pa
 Type | Description | Associated Files
 ---------|-------------|----------
 annotation | For displaying non-quantitative genome annotations such as genes. This is the most generic track type. | BED, GFF
-wig | For displaying quantitative genomic data, such as ChIP peaks and alignment coverage. | WIG, BIGWIG, BEDGRAPH
+wig | For displaying quantitative genomic data, such as ChIP peaks and alignment coverage. | WIG, bigWig, bedGraph
 alignment | For displaying read alignments. | BAM
 variant | For displaying genome variants. | VCF
 seg | For displaying segmented copy number data. | SEG
