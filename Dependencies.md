@@ -2,47 +2,62 @@
 
 igv.js is designed to work well with the following Google fonts: PT Sans and Open Sans.  Inclusion of these fonts
 is recommended, but not required.
-
-`<link rel="stylesheet" type="text/css" href='//fonts.googleapis.com/css?family=PT+Sans:400,700'>`
-`<link rel="stylesheet" type="text/css" href='//fonts.googleapis.com/css?family=Open+Sans'>`
+```JavaScript
+<link rel="stylesheet" type="text/css" href='//fonts.googleapis.com/css?family=PT+Sans:400,700'>
+<link rel="stylesheet" type="text/css" href='//fonts.googleapis.com/css?family=Open+Sans'>
+```
 
 #### jQuery UI CSS ####
 
 A jQuery UI theme is required. The example below uses the "smoothness" theme.
 
-`<link rel="stylesheet" type="text/css" href="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/themes/smoothness/jquery-ui.css"/>`
+```JavaScript
+<link rel="stylesheet" type="text/css" href="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/themes/smoothness/jquery-ui.css"/>
+```
 
 #### Font Awesome CSS ####
 
 Icons are implemented using [Font Awesome](https://fortawesome.github.io/Font-Awesome/).
 
- `<link rel="stylesheet" type="text/css" href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">`
+```JavaScript
+<link rel="stylesheet" type="text/css" href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
+```
 
 #### IGV CSS ####
 
- `<link rel="stylesheet" type="text/css" href="//igv.org/web/beta/igv-beta.css">`
+```JavaScript
+<link rel="stylesheet" type="text/css" href="//igv.org/web/beta/igv-beta.css">
+```
 
 
 ####jQuery JS####
 
-`<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>`
+```JavaScript
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+```
 
 ####jQuery UI JS####
 
-`<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>`
+```JavaScript
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
+```
 
 
 ####IGV JS####
 
- `<script type="text/javascript" src="//igv.org/web/beta/igv-beta.js"></script>`
+```JavaScript
+<script type="text/javascript" src="//igv.org/web/beta/igv-beta.js"></script>
+```
 
 
 ### The complete package: copy and paste ###
 
-    <link rel="stylesheet" type="text/css" href="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/themes/smoothness/jquery-ui.css"/>
-    <link rel="stylesheet" type="text/css" href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
-    <link rel="stylesheet" type="text/css" href="//igv.org/web/beta/igv-beta.css">
-    <script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
-    <script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
-    <script type="text/javascript" src="//igv.org/web/beta/igv-beta.js"></script>
+```JavaScript
+<link rel="stylesheet" type="text/css" href="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/themes/smoothness/jquery-ui.css"/>
+<link rel="stylesheet" type="text/css" href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
+<link rel="stylesheet" type="text/css" href="//igv.org/web/beta/igv-beta.css">
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
+<script type="text/javascript" src="//igv.org/web/beta/igv-beta.js"></script>
+```
     
