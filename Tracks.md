@@ -80,6 +80,8 @@ posStrandColor  | Color of alignment or position strand.  Applicable if colorBy 
 colorBy | Alignment color option:  one of "none", "strand", "firstInPairStrand", or "tag". Specify tag with colorByTag | "none"
 colorByTag | Specific tag to color alignment by.  |
 bamColorTag | Specifies a special tag that explicitly encodes an r,g,b color value.  Default value is "YC".  If "YC" does not encode an r,g,b color value set bamColorTag to null.  Must also set "colorBy" to "tag" to enable this option.  | "YC"
+samplingWindowSize | Window (bucket) size for alignment downsampling in base pairs | 100
+samplingDepth | Number of alignments to keep per bucket.  To disable downsampling set this to Number.MAX_VALUE.   This is *NOT* recommended. | 50.
 maxRows | Maximum number of rows of alignments to display | 1000
 
 ####4a) Options for GA4GH alignment tracks (sourceType = "ga4gh")####
