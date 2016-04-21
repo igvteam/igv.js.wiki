@@ -14,7 +14,8 @@ seg | For displaying segmented copy number data. | SEG
 
 Tracks can be added during initial browser configuration, or via the browser API with the `loadTrack` function. In both cases a track is configured with a JSON-like object.  For example, the following object creates a gene annotation track from an indexed BED file. The track will open initially in "expanded" mode.
 
-    {
+```JavaScript 
+{
       name: "Genes",
       type: "annotation",
       format: "bed",
@@ -23,10 +24,7 @@ Tracks can be added during initial browser configuration, or via the browser API
       indexURL: "//igv.broadinstitute.org/annotations/hg19/genes/gencode.v18.collapsed.bed.idx",
       displayMode: "EXPANDED"
     }
-
-
-  
-
+``` 
 ####1) Options for all track types####
 
 Property | Description | Default
