@@ -72,6 +72,7 @@ color | Track color. |"rgb(150,150,150)"
 Property  | Description | Default
 ------ | ------- | ------------
 viewAsPairs | If true, paired reads are drawn as a single alignment.  | false
+pairsSupported | If false, mate information in paired reads is ignored during downsampling and the 'View as Pairs' option is removed from the alignment track menu. | true
 deletionColor | Color of line representing a deletion | "black";
 skippedColor | Color of line representing a skipped region (e.g. splice junction) | "rgb(150, 170, 170)";
 insertionColor | Color of marker for insertions |  "rgb(138, 94, 161)";
