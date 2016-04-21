@@ -4,21 +4,20 @@ After initialization, the browser can be controlled through the object "igv.brow
 
 The igv.browser api  (preface commands with igv.browser.) | 
 :-------- |
-`loadTrack(config)` |
-`search(locusOrGene) ` |
-`zoomIn()` |
-`zoomOut()` |
+loadTrack(config) |
+search(locusOrGene) |
+zoomIn() |
+zoomOut() |
 
 ####loadTrack####
 
-Load a BAM track
+Load and configure a track.
+See the [Tracks page](https://github.com/igvteam/igv.js/wiki/Tracks) for more detail on configuration options.
 
-```JavaScript
     igv.browser.loadTrack({
       url: 'http://data.broadinstitute.org/igvdata/1KG/b37/data/HG02450/alignment/HG02450.mapped.ILLUMINA.bwa.ACB.low_coverage.20120522.bam',
       label: 'HG02450'
     }
-```
  
 ####search####
        
@@ -39,4 +38,3 @@ Zoom in by a factor of 2
 Zoom out by a factor of 2 
 
 `igv.browser.zoomOut()`
-
