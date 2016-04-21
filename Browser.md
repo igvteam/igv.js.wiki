@@ -1,7 +1,8 @@
 The singleton Browser object implements the API to the IGV application.  The object is created by calling the function `igv.createBrowser` with two arguments: (1) The parent element (usually a div); the browser object will be inserted into the DOM as a child of this object, and (2) A JSON-like configuration object that defines the browser's initial state. Once created, the browser object is accessible via the global object _igv.browser_. 
 
-The example below initializes igv with the hg19 reference genome and a single annotation track, and also sets some default values for BAM tracks and the general track color palette:
+The example below initializes igv with the hg19 reference genome and a single annotation track, and also sets some default values for BAM tracks and the general track color palette.
 
+```JavaScript
     browser = igv.createBrowser(div, options);
 
     options = {
@@ -28,7 +29,7 @@ The example below initializes igv with the hg19 reference genome and a single an
                 }
             ]
         };
-
+```
 
 
 ## Initializing the browser configuration options
