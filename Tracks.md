@@ -56,6 +56,7 @@ displayMode | Annotation display mode, one of "COLLAPSED", "EXPANDED", "SQUISHED
 expandedRowHeight | Height of each row of features in "EXPANDED" mode | 30
 squishedRowHeight | Height of each row of features in "SQUISHED" mode | 15
 nameField | For GFF/GTF file formats.  Name of column 9 property to be used for feature label | "Name"
+maxRows | Maximum number of rows of features to display | 500
 
 
 ####3) Options for tracks of type = "wig"####
@@ -79,6 +80,7 @@ posStrandColor  | Color of alignment or position strand.  Applicable if colorBy 
 colorBy | Alignment color option:  one of "none", "strand", "firstInPairStrand", or "tag". Specify tag with colorByTag | "none"
 colorByTag | Specific tag to color alignment by.  |
 bamColorTag | Specifies a special tag that explicitly encodes an r,g,b color value.  Default value is "YC".  If "YC" does not encode an r,g,b color value set bamColorTag to null.  Must also set "colorBy" to "tag" to enable this option.  | "YC"
+maxRows | Maximum number of rows of alignments to display | 1000
 
 ####4a) Options for GA4GH alignment tracks (sourceType = "ga4gh")####
 
