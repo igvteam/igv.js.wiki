@@ -34,7 +34,7 @@ sourceType | Type of data source.  Valid values are "file", "gcs" for [Google Cl
 format | File format | No default. If not specified format is inferred from file name extension
 name | Display name (label).  **Required** |
 url | URL to the track data resource, such as a file or webservice.  **Required** | 
-indexURL | URL to a file index, such as a bam .bai, tabix .tbi, or tribble .idx file. |
+indexURL | URL to a file index, such as a BAM .bai, Tabix .tbi, or Tribble .idx file. |
 indexed | Flag used to indicate if a file is indexed or not.  If indexURL is provided this flag is redundant, its main purpose is to indicate that a file is not indexed.  |
 order | Integer value specifying relative order of track position on the screen.  To pin a track to the bottom use Number.MAX_VALUE.  If no order is specified, tracks appear in order of their addition.
 color | CSS color value for track features, e.g. "#ff0000" or "rgb(100,0,100)"  |
