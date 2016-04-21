@@ -45,6 +45,7 @@ locus | Initial genomic location |
 flanking  | Distance (in bp) to pad sides of gene when navigating. | 1000
 search | Object defining a web service for supporting search by gene or other annotation.  See object details below.  Optional |
 apiKey | Google API key.  Optional |
+doubleClickDelay | Maximum between mouse clicks in milliseconds to trigger a double-click | 500
 
 #### _reference_ object details
 Option  | Description | Default
