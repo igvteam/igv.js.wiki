@@ -95,6 +95,7 @@ readGroupSetIds | ID of the read group set represented by this track. (e.g. 'CMv
 
 Property  | Description | Default
 ------ | ------- | ------------
+displayMode | Display option.  COLLAPSED => show variants only,  SQUISHED and EXPANDED => show calls. | EXPANDED
 homvarColor | CSS color used to represent homozygous non-reference calls.  | "rgb(17,248,254)"
 hetvarColor | CSS color used to represent heterozygous calls. | "rgb(34,12,253)"
 homrefColor | CSS color used to represent homozygous reference calls. | "rgb(200, 200, 200)"
