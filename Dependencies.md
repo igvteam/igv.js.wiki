@@ -26,7 +26,7 @@ Icons are implemented using [Font Awesome](https://fortawesome.github.io/Font-Aw
 #### IGV CSS ####
 
 ```JavaScript
-<link rel="stylesheet" type="text/css" href="//igv.org/web/beta/igv-beta.css">
+<link rel="stylesheet" type="text/css" href="//igv.org/web/release/1.0.0-rc1/igv-1.0.0-rc1.css">
 ```
 
 
@@ -46,7 +46,7 @@ Icons are implemented using [Font Awesome](https://fortawesome.github.io/Font-Aw
 ####IGV JS####
 
 ```JavaScript
-<script type="text/javascript" src="//igv.org/web/beta/igv-beta.js"></script>
+<script type="text/javascript" src="//igv.org/web/release/1.0.0-rc1/igv-1.0.0-rc1.js"></script>
 ```
 
 
@@ -55,9 +55,9 @@ Icons are implemented using [Font Awesome](https://fortawesome.github.io/Font-Aw
 ```JavaScript
 <link rel="stylesheet" type="text/css" href="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/themes/smoothness/jquery-ui.css"/>
 <link rel="stylesheet" type="text/css" href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
-<link rel="stylesheet" type="text/css" href="//igv.org/web/beta/igv-beta.css">
+<link rel="stylesheet" type="text/css" href="//igv.org/web/release/1.0.0-rc1/igv-1.0.0-rc1.css">
 <script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
 <script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
-<script type="text/javascript" src="//igv.org/web/beta/igv-beta.js"></script>
+<script type="text/javascript" src="//igv.org/web/release/1.0.0-rc1/igv-1.0.0-rc1.js"></script>
 ```
     
