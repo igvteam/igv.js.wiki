@@ -1,5 +1,5 @@
 
-igv.js is an embeddable interactive genome visualization component written in JavaScript and CSS. 
+**igv.js** is an embeddable interactive genome visualization component written in JavaScript and CSS. 
 It is based on the desktop [Integrative Genomics Viewer (IGV)](www.broadinstitute.org/igv), and developed by the same team.
 
 * [Creating the embeddable IGV browser object.](https://github.com/igvteam/igv.js/wiki/Browser)
@@ -9,3 +9,6 @@ It is based on the desktop [Integrative Genomics Viewer (IGV)](www.broadinstitut
 * [Dependencies.](https://github.com/igvteam/igv.js/wiki/Dependencies)
 
 Example web pages illustrating embedding are available [here](http://igv.org/web/examples).
+
+**Current Release:** 
+`http://igv.org/web/release/1.0.0-rc1`  
