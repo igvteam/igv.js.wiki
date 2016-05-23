@@ -55,6 +55,7 @@ expandedRowHeight | Height of each row of features in "EXPANDED" mode | 30
 squishedRowHeight | Height of each row of features in "SQUISHED" mode | 15
 nameField | For GFF/GTF file formats.  Name of column 9 property to be used for feature label | "Name"
 maxRows | Maximum number of rows of features to display | 500
+searchable | If true, feature names for this track can be searched for.  Use this option with caution, it is memory intensive.  Additionally, this option should not be used with indexed tracks as the file must be loaded into memory to be useful | false
 
 
 ####3) Options for tracks of type = "wig"####
