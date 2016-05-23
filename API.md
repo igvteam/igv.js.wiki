@@ -23,11 +23,15 @@ See the [Tracks page](https://github.com/igvteam/igv.js/wiki/Tracks) for more de
        
 Search by gene symbol
 
-`igv.browser.search('EGFR')`
+    `igv.browser.search('EGFR')`
 
-Go to explicit location
+By default the search function uses a webservice to query positions of RefSeq genes for genome "hg19".  This can be overriden during initialization by supplying a url to a custom webservice.  For details see [Browser initialization](https://github.com/igvteam/igv.js/wiki/Browser).
 
-`igv.browser.search('chr10:1000-2000')`
+The search function can also be passed an explicit location,  for example
+
+    `igv.browser.search('chr10:1000-2000')`
+
+
 
 ####zoom####
 
