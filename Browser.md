@@ -64,9 +64,16 @@ indexed | Flag indicating if the FASTA is indexed.  Optional | true
 
 #### _search_ object details
 
+The search object defines a webservice for fetching genomic location given a gene name or other symbol.  The service should return a JSON object with the following structure.
+
+{
+  <resultsField> : <array of results>
+}
+
 Option  | Description | Default
 ------ | ------- | ------------
-url | URL to search service.  The URL should include the string $FEATURE$.  This string will be replaced by the symbol being searched for at runtime.  Required |
+url | URL to search service.  The URL should include the string $FEATURE$.  This string will be replaced by the symbol being queried.  Additionally, the url may include the string $GEMOME$.  This string will be replaced by the genome id (e.g. "hg19").   **Required** |
+resultsField | JSON field name for property containing the array of results.  
 coords | Indicates genomic coordinate convention used. Possible values are 0 and 1 | 1
 chrField | JSON field name for the chromosome property | chromosome
 startField | JSON field name for the start position property | start
