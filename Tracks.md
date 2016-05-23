@@ -82,6 +82,7 @@ bamColorTag | Specifies a special tag that explicitly encodes an r,g,b color val
 samplingWindowSize | Window (bucket) size for alignment downsampling in base pairs | 100
 samplingDepth | Number of alignments to keep per bucket.  To disable downsampling set this to Number.MAX_VALUE.   This is *NOT* recommended. | 50.
 maxRows | Maximum number of rows of alignments to display | 1000
+filter | Alignment filter object.  See table 4b |
 
 ####4a) Options for GA4GH alignment tracks (sourceType = "ga4gh")####
 
@@ -89,6 +90,15 @@ Property  | Description | Default
 ------ | ------- | ------------
 url | URL to the ga4gh endpoint (e.g. https://www.googleapis.com/genomics/v1beta2). **Required**  | 
 readGroupSetIds | ID of the read group set represented by this track. (e.g. 'CMvnhpKTFhCjz9_25e_lCw'). **Required** | 
+
+####4b) Alignment filter object
+
+Property | Description | Default
+vendorFailed | filter alignments marked as failing vendor quality checks (bit 0x200) |  true
+duplicates | filter alignments marked as a duplicate (bit 0x400) | true 
+secondary | filter alignments marked secondary (bit 0x100) | false
+supplementary | filter alignments marked as supplmentary (bit 0x800) | false
+mqThreshold | filter alignments with mapping quality < supplied value (a number) | 0
 
 
 ####5) Options for tracks of type = "variant"####
