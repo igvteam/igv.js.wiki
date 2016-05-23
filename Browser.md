@@ -66,9 +66,9 @@ indexed | Flag indicating if the FASTA is indexed.  Optional | true
 
 The search object defines a webservice for fetching genomic location given a gene name or other symbol.  The service should return a JSON object with the following structure.
 
-{
-  <resultsField> : <array of results>
-}
+    {
+      <resultsField> : <array of results>
+    }
 
 Option  | Description | Default
 ------ | ------- | ------------
