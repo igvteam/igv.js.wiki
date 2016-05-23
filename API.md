@@ -21,9 +21,9 @@ See the [Tracks page](https://github.com/igvteam/igv.js/wiki/Tracks) for more de
  
 ####search####
        
-Search by gene symbol
+Search by annotation symbol
 
-    `igv.browser.search('EGFR')`
+    igv.browser.search('EGFR')
 
 By default the search function uses a webservice to query positions of RefSeq genes for genome "hg19".  This can be overriden during initialization by supplying a url to a custom webservice.  For details see [Browser initialization](https://github.com/igvteam/igv.js/wiki/Browser).
 
@@ -31,7 +31,7 @@ Additionally, one or more annotation tracks can be used to back the "search" fun
 
 The search function can also be passed an explicit location,  for example
 
-    `igv.browser.search('chr10:1000-2000')`
+    igv.browser.search('chr10:1000-2000')
 
 
 
@@ -39,8 +39,8 @@ The search function can also be passed an explicit location,  for example
 
 Zoom in by a factor of 2 
 
-`igv.browser.zoomIn()`
+    igv.browser.zoomIn()
 
 Zoom out by a factor of 2 
 
-`igv.browser.zoomOut()`
+    igv.browser.zoomOut()
