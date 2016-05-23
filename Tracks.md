@@ -94,6 +94,7 @@ readGroupSetIds | ID of the read group set represented by this track. (e.g. 'CMv
 ####4b) Alignment filter object
 
 Property | Description | Default
+------- | ------------ | --------
 vendorFailed | filter alignments marked as failing vendor quality checks (bit 0x200) |  true
 duplicates | filter alignments marked as a duplicate (bit 0x400) | true 
 secondary | filter alignments marked secondary (bit 0x100) | false
