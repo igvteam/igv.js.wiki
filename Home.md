@@ -11,4 +11,4 @@ It is based on the desktop [Integrative Genomics Viewer (IGV)](www.broadinstitut
 Example web pages illustrating embedding are available [here](http://igv.org/web/examples).
 
 **Current Release:** 
-`http://igv.org/web/release/1.0.0-rc1`  
+`http://igv.org/web/release/1.0.0`  
