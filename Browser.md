@@ -40,7 +40,7 @@ Option  | Description | Default
 reference | Object defining reference sequence.  See object details below. |
 showKaryo | If true, show a whole-genome karyotype view. | false
 showNavigation | If true, show basic navigation controls (search, zoom in, zoom out). | true
-showRule | If true, show a genomic ruler track. | true
+showRuler | If true, show a genomic ruler track. | true
 tracks | Array of configuration objects defining tracks initially displayed when app launches. |
 trackDefaults |  Embedded object defining default settings for specific track types (see table below). |
 locus | Initial genomic location |
