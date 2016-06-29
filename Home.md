@@ -12,3 +12,6 @@ Example web pages illustrating embedding are available [here](http://igv.org/web
 
 **Current Release:** 
 `http://igv.org/web/release/1.0.1`  
+
+**Current Beta Version:** 
+`http://igv.org/web/beta`  
