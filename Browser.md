@@ -73,9 +73,9 @@ The search object defines a webservice for fetching genomic location given a gen
 
 Option  | Description | Default
 ------ | ------- | ------------
-url | URL to search service.  The URL should include the string $FEATURE$.  This string will be replaced by the symbol being queried.  Additionally, the url may include the string $GEMOME$.  This string will be replaced by the genome id (e.g. "hg19").   **Required** |
+url | URL to search service.  The URL should include the string $FEATURE$.  This string will be replaced by the symbol being queried. |
 resultsField | JSON field name for property containing the array of results.  
 coords | Indicates genomic coordinate convention used. Possible values are 0 and 1 | 1
-chrField | JSON field name for the chromosome property | chromosome
+chromosomeField | JSON field name for the chromosome property | chromosome
 startField | JSON field name for the start position property | start
 endField | JSON field name for the end position property | end
