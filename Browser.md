@@ -74,8 +74,12 @@ The search object defines a webservice for fetching genomic location given a gen
 Option  | Description | Default
 ------ | ------- | ------------
 url | URL to search service.  The URL should include the string $FEATURE$.  This string will be replaced by the symbol being queried. |
-resultsField | JSON field name for property containing the array of results.  
+resultsField | JSON field name for property containing the array of results.  | Uses the result as the result.
 coords | Indicates genomic coordinate convention used. Possible values are 0 and 1 | 1
 chromosomeField | JSON field name for the chromosome property | chromosome
 startField | JSON field name for the start position property | start
 endField | JSON field name for the end position property | end
+
+E.g. a search for TP53 against hg19 using the defaults should look like this:
+
+    [{"chromosome":"chr17","start":7572927,"end":7579912}]
