@@ -8,7 +8,7 @@ It is based on the desktop [Integrative Genomics Viewer (IGV)](www.broadinstitut
 * [DOM structure details.](https://github.com/igvteam/igv.js/wiki/DOM-Structure)
 * [Dependencies.](https://github.com/igvteam/igv.js/wiki/Dependencies)
 
-Example web pages illustrating embedding are available [here](http://igv.org/web/examples).
+See [here](http://igv.org/web/examples) for **examples** that illustrate embedding igv.js in web pages. We are also developing a [Jupyter Extension](https://github.com/igvteam/igv.js-jupyter) for embedding igv.js in Jupyter Notebooks.
 
 **Releases**
 
