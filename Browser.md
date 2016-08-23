@@ -80,6 +80,8 @@ chromosomeField | JSON field name for the chromosome property | chromosome
 startField | JSON field name for the start position property | start
 endField | JSON field name for the end position property | end
 
+The results array contain objects with chromosome, start, and end fields named as specified above.  The type of the chromosome field is string, the type of start and end fields is integer.
+
 E.g. a search for TP53 against hg19 using the defaults should look like this:
 
     [{"chromosome":"chr17","start":7572927,"end":7579912}]
