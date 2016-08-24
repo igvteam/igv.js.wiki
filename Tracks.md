@@ -39,7 +39,7 @@ indexed | Flag used to indicate if a file is indexed or not.  If indexURL is pro
 order | Integer value specifying relative order of track position on the screen.  To pin a track to the bottom use Number.MAX_VALUE.  If no order is specified, tracks appear in order of their addition.
 color | CSS color value for track features, e.g. "#ff0000" or "rgb(100,0,100)"  |
 height | Initial height of track viewport in pixels | 50
-autoheight | If true, then track height is adjusted dynamically, within the bounds set by minHeight and maxHeight, to accomdodate features in view | true
+autoHeight | If true, then track height is adjusted dynamically, within the bounds set by minHeight and maxHeight, to accomdodate features in view | true
 minHeight | Minimum height of track in pixels | 50
 maxHeight | Maximum height of track in pixels | 500
 visibilityWindow | Maximum window size in base pairs for which indexed annotations or variants are displayed | 1 MB for variants, 30 KB for alignments, whole chromosome for other track types  
