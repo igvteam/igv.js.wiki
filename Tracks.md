@@ -81,7 +81,7 @@ colorBy | Alignment color option:  one of "none", "strand", "firstInPairStrand",
 colorByTag | Specific tag to color alignment by.  |
 bamColorTag | Specifies a special tag that explicitly encodes an r,g,b color value.  Default value is "YC".  If "YC" does not encode an r,g,b color value set bamColorTag to null.  Must also set "colorBy" to "tag" to enable this option.  | "YC"
 samplingWindowSize | Window (bucket) size for alignment downsampling in base pairs | 100
-samplingDepth | Number of alignments to keep per bucket.  To disable downsampling set this to Number.MAX_VALUE.   This is *NOT* recommended. | 50.
+samplingDepth | Number of alignments to keep per bucket.  WARNING:  Setting this sampling depth to a high value will likely freeze the browser when viewing areas of deep coverage. | 50.
 maxRows | Maximum number of rows of alignments to display.  Note: due to a limit on canvas height the maximum value for this parameter is ~2300 at the default row height of 14.    | 1000
 alignmentRowHeight | Height in pixels of an alignment row when in expanded mode | 14
 filter | Alignment filter object.  See table 4b |
