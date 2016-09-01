@@ -13,7 +13,7 @@ See [here](http://igv.org/web/examples) for **examples** that illustrate embeddi
 **Releases**
 
 * *Current Release:*
-`http://igv.org/web/release/1.0.1`  
+`http://igv.org/web/release/1.0.2`  
 * *Current Beta Version:* 
 `http://igv.org/web/beta`
   
