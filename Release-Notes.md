@@ -1,7 +1,9 @@
 All releases can be found at **igv.org/web/release**
 
 ## 1.0.2
-September 2016
+September 2016  
+  
+Misc bug fixes and minor improvements:
 * The *autoHeight* track property is now disabled if *height* is set. ([Issue #243](https://github.com/igvteam/igv.js/issues/243))
 * Track *height* property is no longer ignored for WIG and BED tracks. ([Issue #243](https://github.com/igvteam/igv.js/issues/243))
 * Account for coverage track height when displaying alignments. ([Issue #216](https://github.com/igvteam/igv.js/issues/216))
