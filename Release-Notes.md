@@ -1,5 +1,9 @@
 All releases can be found at **igv.org/web/release**
 
+## 1.0.3
+September 2016  
+* Fixed problem affecting small (<65kb) tabix-indexed files.
+
 ## 1.0.2
 September 2016  
   
