@@ -1,5 +1,9 @@
 All releases can be found at **igv.org/web/release**
 
+## 1.0.4
+September 2016  
+* Fixed error which could cause parsers for wig and annotation formats to be applied incorrectly (issue #266). 
+
 ## 1.0.3
 September 2016  
 * Fixed problem affecting small (<65kb) tabix-indexed files.
