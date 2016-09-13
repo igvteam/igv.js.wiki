@@ -2,7 +2,7 @@ All releases can be found at **igv.org/web/release**
 
 ## 1.0.4
 September 2016  
-* Fixed error which could cause parsers for wig and annotation formats to be applied incorrectly (issue #266). 
+* Fixed error which could cause parsers for WIG and annotation formats to be applied incorrectly ([Issue #266](https://github.com/igvteam/igv.js/issues/266)). 
 
 ## 1.0.3
 September 2016  
