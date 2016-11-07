@@ -34,3 +34,10 @@ If serving data from an Amazon S3 bucket, CORS headers can be figured as a prope
          </CORSRule>
     </CORSConfiguration>
 
+## BAM Mime Type
+
+In some cases it might be necessary to explicitly define a mime type for ".bam" files when using an Apache server. If you encounter errors such as "invalid stored block length" or "invalid block type" when accessing a .bam file check the response headers for  "Content-encoding: gzip".   If this header is present you will need to explicitly define a mime type for the .bam extension.  This can be done in httpd.conf as follows  
+
+AddType application/octet-stream .bam
+
+  
