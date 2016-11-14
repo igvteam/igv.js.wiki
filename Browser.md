@@ -44,7 +44,6 @@ showRuler | If true, show a genomic ruler track. | true
 tracks | Array of configuration objects defining tracks initially displayed when app launches. |
 trackDefaults |  Embedded object defining default settings for specific track types (see table below). |
 locus | Initial genomic location |
-loci | An array of loci. App will launch in multi-panel mode, one panel per locus |  
 flanking  | Distance (in bp) to pad sides of gene when navigating. | 1000
 search | Object defining a web service for supporting search by gene or other annotation.  See object details below.  Optional |
 apiKey | Google API key.  Optional |
