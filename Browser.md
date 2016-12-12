@@ -53,8 +53,8 @@ doubleClickDelay | Maximum between mouse clicks in milliseconds to trigger a dou
 Option  | Description | Default
 ------ | ------- | ------------
 id | UCSC or other id string.  Optional but recommended.
-fastaURL | URL to an indexed FASTA file. Required if id is not in the hosted list below |
-indexURL | URL to a FASTA index (.fai file).  Optional | <fastaURL>.fai
+fastaURL | URL to a FASTA file. Required if id is not in the hosted genomes list below |
+indexURL | URL to a FASTA index (.fai file).  Optional | \<fastaURL\>.fai
 cytobandURL | URL to a cytoband ideogram file in UCSC format.  Optional  |
 indexed | Flag indicating if the FASTA is indexed.  Optional | true
 
