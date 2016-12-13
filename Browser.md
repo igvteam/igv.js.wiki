@@ -6,6 +6,9 @@ The example below initializes igv with the hg19 reference genome and a single an
     browser = igv.createBrowser(div, options);
 
     options = {
+            palette: ["#00A0B0", "#6A4A3C", "#CC333F", "#EB6841"],
+            locus: "7:55,085,725-55,276,031",
+
             reference: {
                 id: "hg19",
                 fastaURL: "//igv.broadinstitute.org/genomes/seq/1kg_v37/human_g1k_v37_decoy.fasta",
@@ -13,7 +16,6 @@ The example below initializes igv with the hg19 reference genome and a single an
             },
 
             trackDefaults: {
-                palette: ["#00A0B0", "#6A4A3C", "#CC333F", "#EB6841"],
                 bam: {
                     coverageThreshold: 0.2,
                     coverageQualityWeight: true
@@ -45,6 +47,7 @@ tracks | Array of configuration objects defining tracks initially displayed when
 trackDefaults |  Embedded object defining default settings for specific track types (see table below). |
 locus | Initial genomic location |
 flanking  | Distance (in bp) to pad sides of gene when navigating. | 1000
+palette | Array of colors for the track color picker's default palette (e.g. ["#00A0B0", "#6A4A3C", "#CC333F", "#EB6841"]) |
 search | Object defining a web service for supporting search by gene or other annotation.  See object details below.  Optional |
 apiKey | Google API key.  Optional |
 doubleClickDelay | Maximum between mouse clicks in milliseconds to trigger a double-click | 500
