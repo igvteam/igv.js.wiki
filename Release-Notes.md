@@ -1,5 +1,9 @@
 All releases can be found at **igv.org/web/release**
 
+## 1.0.6
+December 2016  
+* Fixed bug causing IGV to freeze on small BAM files containing unmapped alignments. 
+
 ## 1.0.5
 September 2016  
 * Expand support for Google Cloud Storage urls (gs://) to all track types.
