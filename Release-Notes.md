@@ -1,6 +1,6 @@
 All releases can be found at **igv.org/web/release**
 
-## 1.0.6
+## 1.0.7
 February 2017  
 * Fixed bugs affecting large bam, tabix, and bigwig files. 
 
