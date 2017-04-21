@@ -62,8 +62,9 @@ searchable | If true, feature names for this track can be searched for.  Use thi
 
 Property  | Description | Default
 ------ | ------- | ------------
+autoscale | Autoscale track to maximum value in view
 min | Sets the minimum value for the data (y-axis) scale.  Usually zero.  | 0
-max | Sets the  maximum value for the data (y-axis) scale. | No default. If value is missing or set to undefined, the track will autoscale |
+max | Sets the  maximum value for the data (y-axis) scale. This value is ignored if autoscale = true | No default |
 color | Track color. |"rgb(150,150,150)"
 
 ####4) Options for tracks of type = "alignment"####
