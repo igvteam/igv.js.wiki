@@ -25,7 +25,7 @@ Tracks can be added during initial browser configuration, or via the browser API
       displayMode: "EXPANDED"
     }
 ``` 
-####1) Options for all track types####
+#### 1) Options for all track types# ###
 
 Property | Description | Default
 ---------|-------------|----------
@@ -58,7 +58,7 @@ maxRows | Maximum number of rows of features to display | 500
 searchable | If true, feature names for this track can be searched for.  Use this option with caution, it is memory intensive.  This option should **will not work** with indexed tracks. | false
 
 
-####3) Options for tracks of type = "wig"####
+#### 3) Options for tracks of type = "wig" ####
 
 Property  | Description | Default
 ------ | ------- | ------------
@@ -67,7 +67,7 @@ min | Sets the minimum value for the data (y-axis) scale.  Usually zero.  | 0
 max | Sets the  maximum value for the data (y-axis) scale. This value is ignored if autoscale = true | No default |
 color | Track color. |"rgb(150,150,150)"
 
-####4) Options for tracks of type = "alignment"####
+#### 4) Options for tracks of type = "alignment" ####
 
 Property  | Description | Default
 ------ | ------- | ------------
@@ -87,14 +87,14 @@ maxRows | Maximum number of rows of alignments to display.  Note: due to a limit
 alignmentRowHeight | Height in pixels of an alignment row when in expanded mode | 14
 filter | Alignment filter object.  See table 4b |
 
-####4a) Options for GA4GH alignment tracks (sourceType = "ga4gh")####
+#### 4a) Options for GA4GH alignment tracks (sourceType = "ga4gh") ####
 
 Property  | Description | Default
 ------ | ------- | ------------
 url | URL to the ga4gh endpoint (e.g. https://www.googleapis.com/genomics/v1beta2). **Required**  | 
 readGroupSetIds | ID of the read group set represented by this track. (e.g. 'CMvnhpKTFhCjz9_25e_lCw'). **Required** | 
 
-####4b) Alignment filter object
+#### 4b) Alignment filter object ####
 
 Property | Description | Default
 ------- | ------------ | --------
