@@ -30,20 +30,20 @@ Icons are implemented using [Font Awesome](https://fortawesome.github.io/Font-Aw
 ```
 
 
-####jQuery JS####
+#### jQuery JS ####
 
 ```JavaScript
 <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
 ```
 
-####jQuery UI JS####
+#### jQuery UI JS ####
 
 ```JavaScript
 <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
 ```
 
 
-####IGV JS####
+#### IGV JS ####
 
 ```JavaScript
 <script type="text/javascript" src="https://igv.org/web/release/1.0.1/igv-1.0.1.js"></script>
