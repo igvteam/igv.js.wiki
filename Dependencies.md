@@ -37,22 +37,21 @@ Icons are implemented using [Font Awesome](https://fortawesome.github.io/Font-Aw
 #### jQuery JS ####
 
 ```JavaScript
-<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
 ```
 
 #### jQuery UI JS ####
 
 ```JavaScript
-<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
 ```
 
 
 #### IGV JS ####
 
 ```JavaScript
-<script type="text/javascript" src="https://igv.org/web/release/1.0.1/igv-1.0.1.js"></script>
+<script src="https://igv.org/web/release/1.0.1/igv-1.0.1.js"></script>
 ```
-
 
 ### The complete package: copy and paste ###
 
@@ -60,9 +59,10 @@ Icons are implemented using [Font Awesome](https://fortawesome.github.io/Font-Aw
 <link rel="stylesheet" type="text/css" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/themes/smoothness/jquery-ui.css"/>
 <link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
 <link rel="stylesheet" type="text/css" href="https://igv.org/web/release/1.0.1/igv-1.0.1.css">
+
 <script src="https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.8.3/underscore-min.js"></script>
-<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
-<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
-<script type="text/javascript" src="https://igv.org/web/release/1.0.1/igv-1.0.1.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
+<script src="https://igv.org/web/release/1.0.1/igv-1.0.1.js"></script>
 ```
     
