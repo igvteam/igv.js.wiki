@@ -51,7 +51,16 @@ Icons are implemented using [Font Awesome](https://fortawesome.github.io/Font-Aw
 
 ```JavaScript
 <script src="https://igv.org/web/release/1.0.1/igv-1.0.1.js"></script>
-```
+
+
+#### Legacy Browser support ####
+
+igv.js requires support for ECMAScript 6.  Most browsers support this, including current versions of Chrome, Firefox, and Safari, see https://kangax.github.io/compat-table/es6/.  To support older browsers or IE you will need to include shims for ECMA 6 and, depending on the target browser, ECMA 5.  
+
+```JavaScript
+<script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.7/es5-shim.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.35.3/es6-shim.js"></script>
+
 
 ### The complete package: copy and paste ###
 
@@ -59,6 +68,9 @@ Icons are implemented using [Font Awesome](https://fortawesome.github.io/Font-Aw
 <link rel="stylesheet" type="text/css" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/themes/smoothness/jquery-ui.css"/>
 <link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
 <link rel="stylesheet" type="text/css" href="https://igv.org/web/release/1.0.1/igv-1.0.1.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.7/es5-shim.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.35.3/es6-shim.js"></script>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.8.3/underscore-min.js"></script>
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
