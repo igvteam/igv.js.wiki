@@ -1,4 +1,4 @@
-##Browser Control API##
+## Browser Control API ##
 
 After initialization, the browser can be controlled through the object "igv.browser" using the commands described below. 
 
@@ -9,7 +9,7 @@ search(locusOrGene) |
 zoomIn() |
 zoomOut() |
 
-####loadTrack####
+#### loadTrack ####
 
 Load and configure a track.
 See the [Tracks page](https://github.com/igvteam/igv.js/wiki/Tracks) for more detail on configuration options.
@@ -35,7 +35,7 @@ The search function can also be passed an explicit location,  for example
 
 
 
-####zoom####
+#### zoom ####
 
 Zoom in by a factor of 2 
 
