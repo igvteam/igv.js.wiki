@@ -19,7 +19,7 @@ See the [Tracks page](https://github.com/igvteam/igv.js/wiki/Tracks) for more de
       label: 'HG02450'
     }
  
-####search####
+#### search ####
        
 Search by annotation symbol
 
