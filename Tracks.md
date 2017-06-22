@@ -46,7 +46,7 @@ visibilityWindow | Maximum window size in base pairs for which indexed annotatio
 
   
 
-####2) Options for tracks of type = "annotation"####
+#### 2) Options for tracks of type = "annotation" ####
  
 Property  | Description | Default
 ------ | ------- | ------------
@@ -105,7 +105,7 @@ supplementary | filter alignments marked as supplmentary (bit 0x800) | false
 mqThreshold | filter alignments with mapping quality < supplied value (a number) | 0
 
 
-####5) Options for tracks of type = "variant"####
+#### 5) Options for tracks of type = "variant" ####
 
 Property  | Description | Default
 ------ | ------- | ------------
@@ -115,7 +115,7 @@ hetvarColor | CSS color used to represent heterozygous calls. | "rgb(34,12,253)"
 homrefColor | CSS color used to represent homozygous reference calls. | "rgb(200, 200, 200)"
 
 
-####5a) Options for GA4GH variant tracks (sourceType = "ga4gh")####
+#### 5a) Options for GA4GH variant tracks (sourceType = "ga4gh") ####
 
 Property  | Description | Default
 ------ | ------- | ------------
