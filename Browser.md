@@ -62,8 +62,8 @@ indexURL | URL to a FASTA index (.fai file).  Optional | \<fastaURL\>.fai
 cytobandURL | URL to a cytoband ideogram file in UCSC format.  Optional  |
 indexed | Flag indicating if the FASTA is indexed.  Optional | true
 
-**Hosted genomes.** FASTA, index, and cytoband URLs can be ommitted for genomes in this list.
-
+**Hosted genomes.** FASTA, index, and cytoband URLs can be omitted for genomes in this list.
+* id = "hg38"
 * id = "hg19"
 * id = "hg18"
 
