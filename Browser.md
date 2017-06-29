@@ -66,6 +66,7 @@ indexed | Flag indicating if the FASTA is indexed.  Optional | true
 * id = "hg38"
 * id = "hg19"
 * id = "hg18"
+* id = "mm10"
 
 #### _search_ object details
 
