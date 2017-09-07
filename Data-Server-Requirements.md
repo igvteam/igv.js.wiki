@@ -1,5 +1,4 @@
-In general, servers hosting data for use by igv.js must support HTTP Range headers and Cross-Origin Resource Sharing (CORS).  
-
+In general, servers hosting data for use by igv.js must support HTTP Range headers and Cross-Origin Resource Sharing (CORS).  We use Apache servers as well as Amazon S3 buckets, but most popular servers can be configured to support these requirements.  See https://github.com/igvteam/igv.js-flask for a ready-to-use Flask server supporting the required features.
 
 ## Range requests
 
