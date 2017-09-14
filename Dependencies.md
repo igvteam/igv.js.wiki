@@ -28,12 +28,6 @@ Icons are implemented using [Font Awesome](https://fortawesome.github.io/Font-Aw
 ```JavaScript
 <link rel="stylesheet" type="text/css" href="https://igv.org/web/release/1.0.1/igv-1.0.1.css">
 ```
-#### Underscore (Beta Only) ####
-
-```JavaScript
-<script src="https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.8.3/underscore-min.js"></script>
-```
-
 #### jQuery JS ####
 
 ```JavaScript
