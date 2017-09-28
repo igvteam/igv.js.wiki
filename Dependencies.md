@@ -45,7 +45,7 @@ Icons are implemented using [Font Awesome](https://fortawesome.github.io/Font-Aw
 
 ```JavaScript
 <script src="https://igv.org/web/release/1.0.1/igv-1.0.1.js"></script>
-
+```
 
 #### Legacy Browser support ####
 
@@ -54,7 +54,7 @@ igv.js requires support for ECMAScript 6.  Most browsers support this, including
 ```JavaScript
 <script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.7/es5-shim.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.35.3/es6-shim.js"></script>
-
+```
 
 ### The complete package: copy and paste ###
 
