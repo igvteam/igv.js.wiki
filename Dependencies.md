@@ -80,25 +80,6 @@ igv.js requires support for ECMAScript 6.  Most browsers support this, including
 
 ## Beta (Version 1.1) ##
 
-
-#### Font Awesome CSS ####
-
-Icons are implemented using [Font Awesome](https://fortawesome.github.io/Font-Awesome/).
-
-```JavaScript
-<link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
-```
-
-#### IGV CSS ####
-
-```JavaScript
-<link rel="stylesheet" type="text/css" href="https://igv.org/web/release/1.0.1/igv-1.0.1.css">
-```
-#### IGV JS ####
-
-```JavaScript
-<script src="https://igv.org/web/release/1.0.1/igv-1.0.1.js"></script>
-```
 ### The complete package: copy and paste for beta version / version 1.1 ###
 
 ```JavaScript
