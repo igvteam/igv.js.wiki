@@ -1,0 +1,27 @@
+### Tracks
+
+#### required methods
+
+* getFeatures(chr, bpStart, bpEnd)
+* draw (options)
+* computePixelHeight (features)
+
+#### optional methods
+
+* menuItemList(popover)
+* popupDataWithConfiguration (config)
+* popupMenuItemList (config)
+* altClick (genomicLocation, referenceFrame, event)
+
+### Feature Source
+
+FeatureTracks use a "FeatureSource" object to fetch features as required.  
+
+#### required methods
+
+* getFeatures (chr, bpStart, bpEnd, bpPerPixel)
+
+#### optional methods
+
+* getFileHeader()
+
