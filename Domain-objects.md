@@ -19,7 +19,7 @@ FeatureTracks use a "FeatureSource" object to fetch features as required.
 
 #### required methods
 
-* getFeatures (chr, bpStart, bpEnd, bpPerPixel)
+* getFeatures (chr, bpStart, bpEnd, bpPerPixel, windowFunction)
 
 #### optional methods
 
