@@ -141,6 +141,6 @@
                                         
                             ...
                                                                             
-                    div class igv-color-swatch">
+                    div class igv-color-swatch
                         i class fa fa-square fa-lg
                         
