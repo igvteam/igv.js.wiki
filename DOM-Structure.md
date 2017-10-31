@@ -31,68 +31,116 @@
 
             // Ideogram
             div
+                div class igv-ideogram-left-shim
                 div class igv-ideogram-content-div
-                    canvas class igv-ideogram-canvas
+                    canvas
 
             // Track Container
             div class igv-track-container-div
 
+                // Cursor tracking guide
+                div class igv-cursor-tracking-guide
+                
+                // Center guide
+                div igv-center-guide
+                
                 // Genomic Ruler
                 div class igv-track-div
-                    div class igv-viewport-div
-                        div class igv-content-div
-                            canvas class igv-content-canvas
-                            div class igv-ruler-sweeper-div
-                       
+                    div igv-viewport-container
+                        div class igv-viewport-div
+                            div class igv-viewport-content-div
+                            
+                                // Whole genome ruler
+                                div class igv-whole-genome-container
+                                    div
+                                        span                                      
+                                        ...                                        
+                                    div
+                                        span                                   
+                                                                    
+                                // Chromosome ruler
+                                canvas
+                                div class igv-ruler-sweeper-div
+                           
                         div class igv-scrollbar-outer-div
-                            div class igv-scrollbar-inner-div
-                        
+                            
                         div class igv-track-drag-scrim
-                    
-                    div class igv-spinner-container
-                        i class fa fa-spinner fa-spin
-                
+                                          
                     div class igv-track-manipulation-handle
 
                 // Reference Sequence
                 div class igv-track-div
-                    div class igv-viewport-div
-                        div class igv-content-div
-                            canvas class igv-content-canvas
+                    div igv-viewport-container
+                        div class igv-viewport-div igv-viewport-sequence
+                            div class igv-viewport-content-div
+                                canvas
+                                div zoom-in-notice-container
+                                div igv-viewport-spinner
+                                
                         div class igv-scrollbar-outer-div
                             div class igv-scrollbar-inner-div                     
-                        div class igv-track-drag-scrim
-                  
-                    div class igv-spinner-container
-                        i class=fa fa-spinner fa-spin
-                 
+                            div class igv-track-drag-scrim
+                                   
                     div class igv-track-manipulation-handle
+                    
 
-                // Any Data Track
-                div class igv-track-div
 
-                    // Left-hand Gutter - render axes here
-                    div class igv-left-hand-gutter
-                        canvas class igv-track-control-canvas
-              
-                    // Viewport - overlaid track label, vertical scroll bar
+
+	            // Any Data Track
+	            div class gv-track-div
+	            
+
+                // Left-hand Gutter - Render axes here
+                div class igv-left-hand-gutter
+                    canvas
+                    
+                // Track viewport container
+                div class igv-viewport-container igv-viewport-container-shim
+        
+                    // Track viewport
                     div class igv-viewport-div
-                        div class igv-content-div
-                            canvas class igv-content-canvas
-                       
-                        div class igv-scrollbar-outer-div
-                            div class igv-scrollbar-inner-div
-                      
+                        div class igv-viewport-content-div
+        
+                            // Data is rendered on canvas
+                            canvas
+        
+                            // Notify user to zoom in to see data features
+                            div class zoom-in-notice-container
+        
+                        // Track label
                         div class igv-track-label
-                        div class igv-track-drag-scrim
-
-                    // Right-hand Gutter - track menu                    
-                    div class igv-right-hand-gutter
-                        i class fa fa-gear
-
-                    // Spinner - track data loading progress spinner                         
-                    div class igv-spinner-container
-                        i class fa fa-spinner fa-spin
-
-                    // Right-hand Track Manipulation Handle - drag to re-order track                         
-                    div class igv-track-manipulation-handle
+        
+                        // Data loading progress spinner
+                        div class igv-viewport-spinner
+                            i class fa fa-spinner fa-fw
+        
+                    // Track scrollbar
+                    div class igv-scrollbar-outer-div
+        
+                    // Track drag overlay
+                    div class igv-track-drag-scrim
+                
+                // Righthand gutter. Track menu is positioned here
+                div class igv-right-hand-gutter
+                    i class fa fa-gear
+        
+                // Track drag handle
+                div class igv-track-manipulation-handle
+        
+                // Track color picker
+                div class igv-colorpicker-container
+                    
+                    // close button
+                    div
+                        div class igv-colorpicker-menu-close-button
+                            i class fa fa-times
+                                           
+                    // color tiles
+                    div class igv-color-swatch
+                        i class fa fa-square fa-lg   
+                                        
+                            ...
+                                                                            
+                    div class igv-color-swatch">
+                        i class fa fa-square fa-lg
+                        
