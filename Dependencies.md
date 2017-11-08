@@ -8,7 +8,8 @@
 #### Google Fonts ####
 
 igv.js is designed to work well with the following Google fonts: PT Sans and Open Sans.  Inclusion of these fonts
-is recommended, but not required.
+is recommended, but not required.  If you use bootstrap you do not need to include these.
+
 ```JavaScript
 <link rel="stylesheet" type="text/css" href='https://fonts.googleapis.com/css?family=PT+Sans:400,700'>
 <link rel="stylesheet" type="text/css" href='https://fonts.googleapis.com/css?family=Open+Sans'>
