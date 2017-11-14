@@ -1,4 +1,4 @@
-`igv.js` from version 1.1 supports multi-panel view. Here is a screenshot:
+`igv.js` from version 1.1 supports multi-panel display. Here is a screenshot:
 
 [[/img/igvjs-multi-panel.png|multi-panel]]
 
