@@ -3,7 +3,7 @@
 [[/img/igvjs-multi-panel.png|multi-panel]]
 
 
-In support of multi-panel display the `browser` object creates a property that is a list of objects called `genomicState`.
+In support of multi-panel display the `browser` object creates a property that is a list of objects called `genomicState`. Below is a schematic layout of genomic state object corresponding to the above screenshot:
 
     browser.genomeStateList = 
     [
