@@ -41,8 +41,8 @@ Please be aware the token definition is shared between all the files within a si
 
 # Google Authentication
 
-For Google resources  (google cloud storage, google drive, ga4gh, htsget on google servers) the oAuth access token can be set globally as shown below. 
+For Google resources  (google cloud storage, google drive, ga4gh, htsget on google servers) the oAuth access token can alternatively be set globally as shown below.  The token will be added as an Authorization header to all requests to google servers.
 
-```js
+``` js
 igv.setGoogleOauthToken(userAccessToken)
-```js
+```
