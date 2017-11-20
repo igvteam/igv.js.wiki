@@ -1,5 +1,7 @@
 # OAuth support
 
+## **NOTE: igv.js beta only**
+
 This section describes general OAuth support.  For Google applications see below.    Thanks to @vrockai for contributing this functionality.
 
 Files provided behind an OAuth secured endpoint need a bearer access token to be accessed. The bearer access token can be provided within the track definition in several ways:
