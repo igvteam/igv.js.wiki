@@ -1,6 +1,6 @@
 # OAuth support
 
-This page describes general OAuth support.  For Google applications see the Google page.    Thanks to @vrockai for contributing this functionality.
+This section describes general OAuth support.  For Google applications see below.    Thanks to @vrockai for contributing this functionality.
 
 Files provided behind an OAuth secured endpoint need a bearer access token to be accessed. The bearer access token can be provided within the track definition in several ways:
 1. As a function returning the token string itself or a promise:
@@ -38,3 +38,11 @@ function myOauthTokenFn() {
 ```
 
 Please be aware the token definition is shared between all the files within a single track. If the main files and index files are hosted in different locations, this approach may not work.
+
+# Google Authentication
+
+For Google resources  (google cloud storage, google drive, ga4gh, htsget on google servers) the oAuth access token can be set globally as shown below. 
+
+```js
+igv.setGoogleOauthToken(userAccessToken)
+```js
