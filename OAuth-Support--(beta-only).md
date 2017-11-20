@@ -14,7 +14,7 @@ Files provided behind an OAuth secured endpoint need a bearer access token to be
   "oauthToken": myOauthTokenFn
 }
 ```
-2. As a string or a promise:
+2. As a string:
 ```js
 {
   "name": "Phase 3 WGS variants",
