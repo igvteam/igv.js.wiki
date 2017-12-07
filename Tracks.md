@@ -25,7 +25,7 @@ Tracks can be added during initial browser configuration, or via the browser API
       displayMode: "EXPANDED"
     }
 ``` 
-#### 1) Options for all track types# ###
+#### 1) Options for all track types
 
 Property | Description | Default
 ---------|-------------|----------
@@ -46,7 +46,7 @@ visibilityWindow | Maximum window size in base pairs for which indexed annotatio
 
   
 
-#### 2) Options for tracks of type = "annotation" ####
+#### 2) Options for tracks of type = "annotation" 
  
 Property  | Description | Default
 ------ | ------- | ------------
@@ -58,7 +58,7 @@ maxRows | Maximum number of rows of features to display | 500
 searchable | If true, feature names for this track can be searched for.  Use this option with caution, it is memory intensive.  This option should **will not work** with indexed tracks. | false
 
 
-#### 3) Options for tracks of type = "wig" ####
+#### 3) Options for tracks of type = "wig" 
 
 Property  | Description | Default
 ------ | ------- | ------------
@@ -66,6 +66,8 @@ autoscale | Autoscale track to maximum value in view
 min | Sets the minimum value for the data (y-axis) scale.  Usually zero.  | 0
 max | Sets the  maximum value for the data (y-axis) scale. This value is ignored if autoscale = true | No default |
 color | Track color. |"rgb(150,150,150)"
+
+**_Note:_  As of release 1.1 color for wig tracks can be specified as a function.  The function will be called with a track value, and should return a number string as an "rgb(,,,)", hex string, or css color name.**
 
 #### 4) Options for tracks of type = "alignment" ####
 
