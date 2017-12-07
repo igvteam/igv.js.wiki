@@ -25,3 +25,13 @@ FeatureTracks use a "FeatureSource" object to fetch features as required.
 
 * getFileHeader()
 
+
+### Bam Reader
+
+Used by a "BamSource".
+
+#### required methods
+
+* readAlignments(chr, start, end)
+
+
