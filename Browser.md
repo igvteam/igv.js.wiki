@@ -59,6 +59,7 @@ id | UCSC or other id string.  Optional but recommended.
 fastaURL | URL to a FASTA file. Required if id is not in the hosted genomes list below |
 indexURL | URL to a FASTA index (.fai file).  Optional | \<fastaURL\>.fai
 cytobandURL | URL to a cytoband ideogram file in UCSC format.  Optional  |
+aliasURL | URL to a tab-delimited file defining aliases for chromosome names  (e.g. "1" <-> "chr1",  "MT" <-> "chrM", etc).  File should have 1 line per chromosome with all names for the chromosome listed, in arbitrary order.   Optional |
 indexed | Flag indicating if the FASTA is indexed.  Optional | true
 
 **Hosted genomes.** FASTA, index, and cytoband URLs can be omitted for genomes in this list.
