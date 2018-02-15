@@ -5,7 +5,6 @@ It is based on the desktop [Integrative Genomics Viewer (IGV)](www.broadinstitut
 * [Creating the embeddable IGV browser object.](https://github.com/igvteam/igv.js/wiki/Browser)
 * [Controlling the browser object.](https://github.com/igvteam/igv.js/wiki/API)
 * [Track types and configuration options.](https://github.com/igvteam/igv.js/wiki/Tracks)
-* [DOM structure details.](https://github.com/igvteam/igv.js/wiki/DOM-Structure)
 * [Dependencies.](https://github.com/igvteam/igv.js/wiki/Dependencies)
 
 See [here](http://igv.org/web/examples) for **examples** that illustrate embedding igv.js in web pages. We are also developing a [Jupyter Extension](https://github.com/igvteam/igv.js-jupyter) for embedding igv.js in Jupyter Notebooks.
