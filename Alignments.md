@@ -38,4 +38,5 @@ Properties
 * insertions
 * mate = {chr, position, strand};
 * info
+* pairOrientation
 
