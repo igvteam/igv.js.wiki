@@ -89,12 +89,22 @@ maxRows | Maximum number of rows of alignments to display.  Note: due to a limit
 alignmentRowHeight | Height in pixels of an alignment row when in expanded mode | 14
 filter | Alignment filter object.  See table 4b |
 
+#### Paired-end and mate-pair coloring options.  Snapshot and version 1.1 only
+
+Property | Description | Default
+-------- | ----------- | -------
+pairOrientation | Expected orientation of pairs, one of ff, fr, or rf.  | Computed from data
+minFragmentLength | Minimum expected fragment size.  Pairs below this size are optionally color-coded | Computed (fragment length - 3 * standard deviation)
+maxFragmentLength | Maximum expected fragment size.   Pairs with fragment length > this value are optionally color-coded | Computed (mean fragment length + 3 * standard devation)
+
+
 #### 4a) Options for GA4GH alignment tracks (sourceType = "ga4gh") ####
 
 Property  | Description | Default
 ------ | ------- | ------------
 url | URL to the ga4gh endpoint (e.g. https://www.googleapis.com/genomics/v1beta2). **Required**  | 
 readGroupSetIds | ID of the read group set represented by this track. (e.g. 'CMvnhpKTFhCjz9_25e_lCw'). **Required** | 
+
 
 #### 4b) Alignment filter object ####
 
