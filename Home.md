@@ -13,7 +13,11 @@ See [here](http://igv.org/web/examples) for **examples** that illustrate embeddi
 
 * *Current Release:*
 `https://igv.org/web/release/1.0.9`  
+
+* *Beta Release (built periodically with next release features):*
+http://igv.org/web/beta/
+
 * *Nightly Build (caution advised):* 
-`https://igv.org/web/beta`
+`http://igv.org/web/test/dist`
   
 See also the [Release Notes](https://github.com/igvteam/igv.js/wiki/Release-Notes)
