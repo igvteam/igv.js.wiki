@@ -4,10 +4,12 @@
 
 #### Items
 
+Notes: 
+* either name or object most be specified, but not both
+
 ```
 {
-   name:  string
-   object: html element
+   label:  string or html element
    clickHandler:  function
    init:  function
 }
