@@ -1,7 +1,7 @@
 
 
 
-
+## _See below for beta and nightly snapshot versions_
 
 ## Version 1.09 ##
 
