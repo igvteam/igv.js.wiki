@@ -33,7 +33,7 @@ The example below initializes igv with the hg19 reference genome and a single an
 ```
 
 
-## Browser configuration options
+## Browser configuration options ##
 The object that configures the browser's initial state includes details for the reference genome, track default settings, the initial set of loaded tracks, and the initial view locus. It also controls some aspects of the user interface.  Most fields are optional or have defaults.  
 
 Option  | Description | Default
