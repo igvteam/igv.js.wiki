@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Dependencies]]
 * [[Data-Server-Requirements]]
-* API
+* [[API]]
     * [[Browser-Configuration]]
     * [[Browser-Control]]
     * [[Tracks]]
