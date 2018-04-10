@@ -6,7 +6,6 @@
     * [[Browser-Control]]
     * [[Tracks]]
     * [[OAuth-Support]]
-        * [[Google-Authentication]]
 * Developer Notes
     * [[DOM-Structure]]
     * [[Domain-Objects]]
@@ -14,3 +13,4 @@
     * [[htsget]]
     * [[Track-Menu]]
     * [[Track-menus-(v-1.1)]]
+    * [[Google-Authentication]]
