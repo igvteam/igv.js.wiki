@@ -15,13 +15,15 @@ See [here](http://igv.org/web/examples) for **examples** that illustrate embeddi
 * *Current Release:*
 https://igv.org/web/release/1.0.9 
 
-* *Beta Release (built periodically with next release features):*
-https://igv.org/web/beta
+* *Current Beta Release (built periodically with next release features):*
+https://igv.org/web/release/2.0.0-beta1
 
 * *Nightly Build (caution advised):* 
 https://igv.org/web/test/dist
 
 **Building from Source**
-To build igv.js and igv.min.js run "grunt" from the repository root directory.  See https://gruntjs.com/  for information for installing grunt.
+To build the distribution files run "grunt" from the repository root directory.  This will create a "dist" directory with igv.js, igv.min.js, and igv-all.css.  See the examples folder for pages that use the resulting "dist" directory. 
+
+ee https://gruntjs.com/  for information for installing grunt. 
   
 See also the [Release Notes](https://github.com/igvteam/igv.js/wiki/Release-Notes)
