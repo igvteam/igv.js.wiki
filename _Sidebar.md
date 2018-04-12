@@ -2,7 +2,7 @@
 * [[Dependencies]]
 * [[Data-Server-Requirements]]
 * API
-    * [[Browser-Configuration]]
+    * [Browser Configuration](Browser-Configuration)
     * [[Browser-Control]]
     * [[Tracks]]
     * [[OAuth-Support]]
