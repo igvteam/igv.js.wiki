@@ -1,11 +1,16 @@
 * [[Home]]
 * [[Dependencies]]
 * [[Data-Server-Requirements]]
-* API
-    * [Browser Configuration](Browser-Configuration)
-    * [[Browser-Control]]
-    * [[Tracks]]
+* API 1.0
+    * [Browser Configuration](Browser-Configuration-1.0)
+    * [Browser Control](Browser-Control-1.0)
+    * [Tracks](Tracks-1.0)
     * [[OAuth-Support]]
+* API 2.0
+    * [Browser Configuration](Browser-Configuration-2.0)
+    * [Browser Control](Browser-Control-1.0)
+    * [Tracks](Tracks-1.0)
+    * [Oauth Support](OAuth-Support-2.0)
 * Developer Notes
     * [[DOM-Structure]]
     * [[Domain-Objects]]
