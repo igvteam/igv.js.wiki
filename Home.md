@@ -3,10 +3,10 @@
 It is based on the desktop [Integrative Genomics Viewer (IGV)](www.broadinstitute.org/igv), and developed by the same team.
 
 #### Quick links for developers
-* [Creating the embeddable IGV browser object.](https://github.com/igvteam/igv.js/wiki/Browser)
-* [Controlling the browser object.](https://github.com/igvteam/igv.js/wiki/API)
-* [Track types and configuration options.](https://github.com/igvteam/igv.js/wiki/Tracks)
-* [Dependencies.](https://github.com/igvteam/igv.js/wiki/Dependencies)
+* [Creating the embeddable IGV browser object.](Browser-Configuration-1.0)
+* [Controlling the browser object.](Browser-Control-1.0)
+* [Track types and configuration options.](Tracks-1.0)
+* [Dependencies.](Dependencies)
 
 See [here](http://igv.org/web/examples) for **examples** that illustrate embedding igv.js in web pages.
 
