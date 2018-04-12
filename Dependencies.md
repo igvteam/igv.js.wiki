@@ -79,22 +79,6 @@ igv.js requires support for ECMAScript 6.  Most browsers support this, including
 <script src="https://igv.org/web/release/1.0.9/igv-1.0.9.js"></script>
 ```
 
-## Beta ##
-
-### The complete package: copy and paste for beta version ###
-
-```html
-
-<link rel="stylesheet" type="text/css"  href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
-
-<link rel="stylesheet" type="text/css" href="https://igv.org/web/beta/igv.css">
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.7/es5-shim.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.35.3/es6-shim.js"></script>
-
-<script type="text/javascript" src="https://igv.org/web/beta/igv-beta.min.js"></script>
-```
-
 ## Nightly test build as of 3/28/2018 ##
 
 ### The complete package: copy and paste for beta version ###
