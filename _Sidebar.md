@@ -5,7 +5,7 @@
     * [Browser Configuration](Browser-Configuration-1.0)
     * [Browser Control](Browser-Control-1.0)
     * [Tracks](Tracks-1.0)
-* API 2.0
+* API 2.0 (beta)
     * [Browser Configuration](Browser-Configuration-2.0)
     * [Browser Control](Browser-Control-1.0)
     * [Tracks](Tracks-1.0)
