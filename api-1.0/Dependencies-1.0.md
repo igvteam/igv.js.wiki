@@ -78,17 +78,3 @@ igv.js requires support for ECMAScript 6.  Most browsers support this, including
 <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
 <script src="https://igv.org/web/release/1.0.9/igv-1.0.9.js"></script>
 ```
-
-## Nightly test build as of 3/28/2018 ##
-
-### The complete package: copy and paste for beta version ###
-
-```html
-
-<link rel="stylesheet" type="text/css" href="https://igv.org/web/test/dist/igv-all.css">
-<script type="text/javascript" src="https://igv.org/web/test/dist/igv.min.js"></script>
-
-```
-
-
-

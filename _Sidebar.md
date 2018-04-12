@@ -1,16 +1,17 @@
 * [[Home]]
-* [[Dependencies]]
 * [[Data-Server-Requirements]]
 * API 1.0
     * [Browser Configuration](Browser-Configuration-1.0)
     * [Browser Control](Browser-Control-1.0)
     * [Tracks](Tracks-1.0)
+    * [Dependencies 1.0](Dependencies-1.0)
 * API 2.0 (beta)
     * [Browser Configuration](Browser-Configuration-2.0)
     * [Browser Control](Browser-Control-1.0)
     * [Tracks](Tracks-1.0)
     * [Oauth Support](OAuth-Support)
     * [Query Parameters](Query-Parameters)
+    * [Dependencies 2.0](Dependencies-2.0)
 * Developer Notes
     * [[Domain-Objects]]
     * [[htsget]]
