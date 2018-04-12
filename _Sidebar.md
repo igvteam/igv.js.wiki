@@ -12,10 +12,7 @@
     * [Oauth Support](OAuth-Support)
     * [Query Parameters](Query-Parameters)
 * Developer Notes
-    * [[DOM-Structure]]
     * [[Domain-Objects]]
-    * [[Genomic-State-Object]]
     * [[htsget]]
     * [[Track-Menu]]
-    * [[Track-menus-(v-1.1)]]
-    * [[Google-Authentication]]
+    * [[Track-menus (2.0)]]
