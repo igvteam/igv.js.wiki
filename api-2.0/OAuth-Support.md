@@ -1,6 +1,3 @@
-# OAuth support
-
-## **NOTE: igv.js beta only**
 
 This section describes general OAuth support.  For Google applications see below.    Thanks to @vrockai for contributing this functionality.
 
