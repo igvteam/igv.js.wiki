@@ -10,6 +10,7 @@
     * [Browser Control](Browser-Control-1.0)
     * [Tracks](Tracks-1.0)
     * [Oauth Support](OAuth-Support)
+    * [Query Parameters](Query-Parameters)
 * Developer Notes
     * [[DOM-Structure]]
     * [[Domain-Objects]]
