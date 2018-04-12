@@ -1,5 +1,3 @@
-# Query Parameters
-
 URL query parameters are supported if enabled in teh browser configuration (supportQueryParameters == true).   In addition to the explict parameters below, any simple valued configuration option may be specified via query parameter.   All query parameter values must be URI Encoded.
 
 Parameter | Description
