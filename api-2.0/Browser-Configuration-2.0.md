@@ -33,7 +33,6 @@ Option  | Description | Default
 ------ | ------- | ------------
 minimumBases | Zoom-in is clamped to this value. | 40
 reference | Object defining reference sequence.  See object details below. |
-showKaryo | If true, show a whole-genome karyotype view. | false
 showNavigation | If true, show basic navigation controls (search, zoom in, zoom out). | true
 showRuler | If true, show a genomic ruler track. | true
 tracks | Array of configuration objects defining tracks initially displayed when app launches. |
