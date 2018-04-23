@@ -16,7 +16,7 @@ See [here](http://igv.org/web/examples) for **examples** that illustrate embeddi
 https://igv.org/web/release/1.0.9 
 
 * *Current Beta Release (built periodically with next release features):*
-https://igv.org/web/release/2.0.0-beta1
+https://igv.org/web/release/2.0.0-beta2
 
 * *Nightly Build (caution advised):* 
 https://igv.org/web/test/dist
