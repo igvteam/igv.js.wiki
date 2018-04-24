@@ -8,7 +8,7 @@
 * API 2.0 (beta)
     * [Browser Configuration](Browser-Configuration-2.0)
     * [Browser Control](Browser-Control-1.0)
-    * [Tracks](Tracks-1.0)
+    * [Tracks](Tracks-2.0)
     * [Oauth Support](OAuth-Support)
     * [Query Parameters](Query-Parameters)
     * [Dependencies 2.0](Dependencies-2.0)
