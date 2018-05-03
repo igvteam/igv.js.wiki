@@ -32,7 +32,8 @@ The object that configures the browser's initial state includes details for the 
 Option  | Description | Default
 ------ | ------- | ------------
 minimumBases | Zoom-in is clamped to this value. | 40
-reference | Object defining reference genome.  See [Reference](../Reference-Object-2.0) below. |
+genome | String identifier defining genome (e.g. "hg19").  See [Reference Genome](../Reference-Genome-2.0) for details and list of supported identifiers.  **Note: one (but only one) of either _genome_ or _reference_ properties must be set.**
+reference | Object defining reference genome.  See [Reference Genome](../Reference-Genome-2.0) for details. |
 showNavigation | If true, show basic navigation controls (search, zoom in, zoom out). | true
 showRuler | If true, show a genomic ruler track. | true
 tracks | Array of configuration objects defining tracks initially displayed when app launches. |
