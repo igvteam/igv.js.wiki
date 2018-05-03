@@ -9,7 +9,7 @@ indexURL | URL to a FASTA index (.fai file).  Optional | \<fastaURL\>.fai
 cytobandURL | URL to a cytoband ideogram file in UCSC format.  Optional  |
 aliasURL | URL to a tab-delimited file defining aliases for chromosome names  (e.g. "1" <-> "chr1",  "MT" <-> "chrM", etc).  File should have 1 line per chromosome with all names for the chromosome listed, in arbitrary order.   Optional |
 indexed | Flag indicating if the FASTA is indexed.  Optional | true
-annotations | A list of track objects.  See the [tracks](Tracks-2.0) description for details.  
+tracks | A list of tracks to be loaded with the genome.  See the [tracks](Tracks-2.0) description for details.  
 
 #### _genome_ property
 
