@@ -32,7 +32,7 @@ The object that configures the browser's initial state includes details for the 
 Option  | Description | Default
 ------ | ------- | ------------
 minimumBases | Zoom-in is clamped to this value. | 40
-reference | Object defining reference sequence.  See object details below. |
+reference | Object defining reference genome.  See [Reference](../Reference-Object-2.0) below. |
 showNavigation | If true, show basic navigation controls (search, zoom in, zoom out). | true
 showRuler | If true, show a genomic ruler track. | true
 tracks | Array of configuration objects defining tracks initially displayed when app launches. |
@@ -44,22 +44,6 @@ search | Object defining a web service for supporting search by gene or other an
 apiKey | Google API key.  Optional |
 doubleClickDelay | Maximum between mouse clicks in milliseconds to trigger a double-click | 500
 supportQueryParameters | If true support initialization by query parameters | false
-
-#### _reference_ object details
-Option  | Description | Default
------- | ------- | ------------
-id | UCSC or other id string.  Optional but recommended.
-fastaURL | URL to a FASTA file. Required if id is not in the hosted genomes list below |
-indexURL | URL to a FASTA index (.fai file).  Optional | \<fastaURL\>.fai
-cytobandURL | URL to a cytoband ideogram file in UCSC format.  Optional  |
-aliasURL | URL to a tab-delimited file defining aliases for chromosome names  (e.g. "1" <-> "chr1",  "MT" <-> "chrM", etc).  File should have 1 line per chromosome with all names for the chromosome listed, in arbitrary order.   Optional |
-indexed | Flag indicating if the FASTA is indexed.  Optional | true
-
-**Hosted genomes.** FASTA, index, and cytoband URLs can be omitted for genomes in this list.
-* id = "hg38"
-* id = "hg19"
-* id = "hg18"
-* id = "mm10"
 
 #### _search_ object details
 
