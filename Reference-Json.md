@@ -11,8 +11,8 @@ Genome json example
       {
         "name": "Refseq Genes",
         "url": "https://s3.amazonaws.com/igv.org.genomes/hg38/refGene.txt.gz",
-        "order": "1000000",
-        "indexed": "false"
+        "order": 1000000,
+        "indexed": false
       }
     ]
   }
