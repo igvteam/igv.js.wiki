@@ -1,6 +1,6 @@
 The reference genome must be defined by specifying either the _reference_ object or _genome_ identifier for hosted genomes. 
 
-### _reference_ object
+### _reference_ object  (json)
 #### example
 
 ```javascript
