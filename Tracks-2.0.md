@@ -90,6 +90,7 @@ samplingDepth | Number of alignments to keep per bucket.  WARNING:  Setting this
 maxRows | Maximum number of rows of alignments to display.  Note: due to a limit on canvas height the maximum value for this parameter is ~2300 at the default row height of 14.    | 1000
 alignmentRowHeight | Height in pixels of an alignment row when in expanded mode | 14
 filter | Alignment filter object.  See table 4b |
+readgroup | Readgroup ID value (tag 'RG').  If specified only alignments with matching RG tags are shown. |
 
 #### Paired-end and mate-pair coloring options.  Snapshot and version 1.1 only
 
