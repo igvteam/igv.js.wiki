@@ -11,14 +11,22 @@ zoomOut() |
 
 #### loadTrack ####
 
-Load and configure a track.
+Returns a promise to load and configure a track.
 See the [Tracks page](https://github.com/igvteam/igv.js/wiki/Tracks) for more detail on configuration options.
 
-    igv.browser.loadTrack({
-      url: 'http://data.broadinstitute.org/igvdata/1KG/b37/data/HG02450/alignment/HG02450.mapped.ILLUMINA.bwa.ACB.low_coverage.20120522.bam',
-      label: 'HG02450'
-    }
- 
+```
+igv.browser.loadTrack({
+  url: 'http://data.broadinstitute.org/igvdata/1KG/b37/data/HG02450/alignment/HG02450.mapped.ILLUMINA.bwa.ACB.low_coverage.20120522.bam',
+  label: 'HG02450'
+    })
+.then(function (newTrack) {
+  alert("Track loaded: " + newTrack.name;
+})
+.catch(function (error)  {
+   // Handle error
+})
+ ```
+
 #### search ####
        
 Search by annotation symbol
