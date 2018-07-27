@@ -12,6 +12,7 @@
 * popupDataWithConfiguration (config)
 * popupMenuItemList (config)
 * altClick (genomicLocation, referenceFrame, event)
+* postInit()  -- return a promise resolved to self 
 
 ### Feature Source
 
