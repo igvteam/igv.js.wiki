@@ -8,7 +8,7 @@
    "end":   number,
    "value": number,
    "sampleId": string,
-   "sampleName": string
+   "uniqueSampleKey": string
 }
   
 
