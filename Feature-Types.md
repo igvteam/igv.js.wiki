@@ -1,4 +1,3 @@
-# Notes on feature json
 
 ## Track type = 'seg'  (segmented copy number)
 
@@ -8,7 +7,8 @@
    "start": number,
    "end":   number,
    "value": number,
-   "sample": string
+   "sampleId": string,
+   "sampleName": string
 }
   
 
