@@ -6,5 +6,14 @@ igv.js 2.0 has no dependencies, simply include igv.min.js
 
 ```
 
+To load igv as an AMD module using require.js
+
+```javascript
+requirejs(['igv'], function (igv) {
+...
+}
+```
+See http://igv.org/web/test/examples/igv-require.html for an example using this approach.
+
 
 
