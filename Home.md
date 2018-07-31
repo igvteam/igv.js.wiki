@@ -22,7 +22,7 @@ https://igv.org/web/release/2.0.0-rc3
 https://igv.org/web/test/dist
 
 **Building from Source**
-To build the distribution files run "grunt" from the repository root directory.  This will create a "dist" directory with igv.js, igv.min.js, and igv-all.css.  See the examples folder for pages that use the resulting "dist" directory. 
+To build the distribution files run "grunt" from the repository root directory.  This will create a "dist" directory with igv.js and igv.min.js.  See the examples folder for pages that use the resulting "dist" directory. 
 
 See https://gruntjs.com/  for information for installing grunt. 
   
