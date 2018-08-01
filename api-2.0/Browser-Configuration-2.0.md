@@ -1,28 +1,20 @@
-The singleton Browser object implements the API to the IGV application.  The object is created by calling the function `igv.createBrowser` with two arguments: (1) The parent element (usually a div); the browser object will be inserted into the DOM as a child of this object, and (2) A JSON-like configuration object that defines the browser's initial state. Once created, the browser object is accessible via the global object _igv.browser_. 
+The Browser object implements the API to the IGV application.  The object is created by calling the function `igv.createBrowser` with two arguments: (1) The parent element (usually a div); the browser object will be inserted into the DOM as a child of this object, and (2) A JSON-like configuration object that defines the browser's initial state. 'igv.createBrowser' returns a promise which resolves with the browser upon completion.  This object should be saved by the client program for future calls to the API.  
 
-The example below initializes igv with the hg19 reference genome and a single annotation track.
+**Use of the global object _igv.browser_ is deprecated and will be disabled in a future release.** 
+
+The example below creates an igv browser initialized with the hg19 reference genome.  
 
 ```JavaScript
-    browser = igv.createBrowser(div, options);
 
-    options = {
-            locus: "7:55,085,725-55,276,031",
-
-            reference: {
-                id: "hg19",
-                fastaURL: "//igv.broadinstitute.org/genomes/seq/1kg_v37/human_g1k_v37_decoy.fasta",
-                cytobandURL: "//igv.broadinstitute.org/genomes/seq/b37/b37_cytoband.txt"
-            },
-
-            tracks: [
-                {
-                    name: "Genes",
-                    url: "//igv.broadinstitute.org/annotations/hg19/genes/gencode.v18.collapsed.bed",
-                    index: "//igv.broadinstitute.org/annotations/hg19/genes/gencode.v18.collapsed.bed.idx",
-                    displayMode: "EXPANDED"
-                }
-            ]
+    const options = {
+            genome: "hg19";
         };
+
+         igv.createBrowser(div, options) 
+              .then(function (browser) {
+                   // browser is initialized and can now be used
+               });
+
 ```
 
 
@@ -31,7 +23,6 @@ The object that configures the browser's initial state includes details for the 
 
 Option  | Description | Default
 ------ | ------- | ------------
-minimumBases | Zoom-in is clamped to this value. | 40
 genome | String identifier defining genome (e.g. "hg19").  See [Reference Genome](Reference-Genome-2.0) for details and list of supported identifiers.  **Note: one (but only one) of either _genome_ or _reference_ properties must be set.**
 reference | Object defining reference genome.  See [Reference Genome](Reference-Genome-2.0) for details. |
 showNavigation | If true, show basic navigation controls (search, zoom in, zoom out). | true
@@ -44,6 +35,7 @@ search | Object defining a web service for supporting search by gene or other an
 apiKey | Google API key.  Optional |
 doubleClickDelay | Maximum between mouse clicks in milliseconds to trigger a double-click | 500
 supportQueryParameters | If true support initialization by query parameters | false
+minimumBases | Minimum window size in base pairs when zooming in | 40
 
 #### _search_ object details
 
