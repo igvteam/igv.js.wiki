@@ -33,7 +33,7 @@ type | Track type | No default. If not specified, type is inferred from file for
 sourceType | Type of data source.  Valid values are "file", "gcs" for [Google Cloud Storage](https://cloud.google.com/storage/?utm_source=google&utm_medium=cpc&utm_campaign=2015-q2-cloud-na-storage-bkws-freetrial-en&gclid=CLeGnM2SnswCFQcfhgod7uYIhg), and "ga4gh" for the [Global Alliance API](http://ga4gh.org/#/documentation) | "file"
 format | File format | No default. If not specified format is inferred from file name extension
 name | Display name (label).  **Required** |
-url | URL to the track data resource, such as a file or webservice.  **Required** | 
+url | URL to the track data resource, such as a file or webservice, or a data URI.    **Required** | 
 indexURL | URL to a file index, such as a BAM .bai, Tabix .tbi, or Tribble .idx file. |
 indexed | Flag used to indicate if a file is indexed or not.  If indexURL is provided this flag is redundant.  If the indexURL is not provided and this flag is true index files will be searched by file name convention. **NOTE: This is a change from previous igv releases.**  |
 order | Integer value specifying relative order of track position on the screen.  To pin a track to the bottom use Number.MAX_VALUE.  If no order is specified, tracks appear in order of their addition.
