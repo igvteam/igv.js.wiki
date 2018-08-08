@@ -15,7 +15,7 @@
 
 ### Index file formats
 
-Index files are required for bam files, and strongly recommended for any text file over 2MB in size.   
+Index files are required for bam files, and strongly recommended for any text file over 2MB in size.  
 
 * bam:  "bai" index files  (reference samtools, igvtools)
 * fasta: "fai" index files  (reference samtools, igvtools)
