@@ -10,7 +10,23 @@
    "sampleId": string,
    "sampleKey": string
 }
-  
-
-
 ```
+## Track type = 'annotation'
+```json
+{
+   "chr": string,
+   "start": number,
+   "end":   number,
+   "name": string,
+   "color": string
+}
+```
+## Track type = 'wig'
+```json
+{
+   "chr": string,
+   "start": number,
+   "end":   number,
+   "value": number,
+   "color": string
+}
