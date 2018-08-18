@@ -6,6 +6,8 @@ igv.js 2.0 has no dependencies, simply include igv.js or igv.min.js.   For examp
 
 ```
 
+***
+
 To load igv as a module using require.js
 
 ```javascript
@@ -14,6 +16,8 @@ requirejs(['igv'], function (igv) {
 }
 ```
 See https://igv.org/web/test/examples/igv-require.html for an example.
+
+***
 
 To load igv as an ES6 module
 
