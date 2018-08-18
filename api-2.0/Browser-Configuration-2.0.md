@@ -1,6 +1,6 @@
-The `igv.createBrowser` function is used to create an igv Browser object and insert it into your dom.  The function takes two arguments: (1) The parent element (usually a div); the browser object will be inserted into the DOM as a child of this element, and (2) A configuration object that defines the browser's initial state. 'igv.createBrowser' returns a promise which resolves with the browser upon completion.  This object should be saved by the client program for future calls to the API.  
+The `igv.createBrowser` function is used to create an igv Browser object and insert it into your dom.  The function takes two arguments: (1) The parent element (usually a div); the browser object will be inserted into the DOM as a child of this element, and (2) A configuration object that defines the browser's initial state. 'igv.createBrowser' returns a promise which resolves with the browser upon completion.  The browser object should be saved by the client program for future calls to the API.  
 
-**NOTE: Use of the global object _igv.browser_ is deprecated and will be disabled in a future release.** 
+The configuration object can be JSON, or a literal object.   In most cases these are equivalent, however configuration options which accept a function can only be specified with an object.
 
 The example below creates an igv browser initialized with the hg19 reference genome.  
 
@@ -16,7 +16,7 @@ The example below creates an igv browser initialized with the hg19 reference gen
                });
 
 ```
-
+**NOTE: Use of the global object _igv.browser_ is deprecated and will be disabled in a future release.** 
 
 ## Browser configuration options ##
 The object that configures the browser's initial state includes details for the reference genome, track default settings, the initial set of loaded tracks, and the initial view locus. It also controls some aspects of the user interface.  All fields are optional except one of either **genome** or **reference**.
