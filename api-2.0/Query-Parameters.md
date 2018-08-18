@@ -1,4 +1,4 @@
-URL query parameters are supported if enabled in teh browser configuration (supportQueryParameters == true).   In addition to the explict parameters below, any simple valued configuration option may be specified via query parameter.   All query parameter values must be URI Encoded.
+URL query parameters are supported if enabled in the browser configuration (supportQueryParameters == true).   In addition to the explict parameters below, any simple valued configuration option may be specified via query parameter.   All query parameter values must be URI Encoded.
 
 Parameter | Description
 --------- | -----------
