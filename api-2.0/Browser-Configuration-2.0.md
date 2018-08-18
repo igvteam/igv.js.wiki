@@ -1,4 +1,4 @@
-The Browser object implements the API to the IGV application.  The object is created by calling the function `igv.createBrowser` with two arguments: (1) The parent element (usually a div); the browser object will be inserted into the DOM as a child of this object, and (2) A JSON-like configuration object that defines the browser's initial state. 'igv.createBrowser' returns a promise which resolves with the browser upon completion.  This object should be saved by the client program for future calls to the API.  
+The `igv.createBrowser` function is used to create an igv Browser object and insert it into your dom.  The function takes two arguments: (1) The parent element (usually a div); the browser object will be inserted into the DOM as a child of this element, and (2) A configuration object that defines the browser's initial state. 'igv.createBrowser' returns a promise which resolves with the browser upon completion.  This object should be saved by the client program for future calls to the API.  
 
 **NOTE: Use of the global object _igv.browser_ is deprecated and will be disabled in a future release.** 
 
