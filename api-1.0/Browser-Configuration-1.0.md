@@ -1,4 +1,4 @@
-The singleton Browser object implements the API to the IGV application.  The object is created by calling the function `igv.createBrowser` with two arguments: (1) The parent element (usually a div); the browser object will be inserted into the DOM as a child of this object, and (2) A configuration object that defines the browser's initial state.   The configuration object can be JSON, or a literal object.   In most cases these are equivalent, however configuration options which accept a function can only be specified with an object.
+The singleton Browser object implements the API to the IGV application.  The object is created by calling the function `igv.createBrowser` with two arguments: (1) The parent element (usually a div); the browser object will be inserted into the DOM as a child of this object, and (2) A configuration object that defines the browser's initial state.   
 
 igv.createBrowser returns a promise which resolves to a Browser object.
 
