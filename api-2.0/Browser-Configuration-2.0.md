@@ -30,11 +30,11 @@ showRuler | If true, show a genomic ruler track. | true
 tracks | Array of configuration objects defining tracks initially displayed when app launches. |
 trackDefaults |  Embedded object defining default settings for specific track types (see table below). |
 locus | Initial genomic location(s).  Either a string or an array of strings.  If an array a viewport is created for each location. |
-flanking  | Distance (in bp) to pad sides of gene when navigating. | 1000
-search | Object defining a web service for supporting search by gene or other annotation.  See object details below.  Optional |
+flanking  | Distance (in bp) to pad sides of gene  on successful search by gene or other annotation. | 1000
+search | Object defining a web service for supporting search by gene or other annotation.  See object details below.  Optional.   Current a default service is provided for human (hg19, hg38) and mouse (mm10 assemblies. |
 apiKey | Google API key.  Optional |
 doubleClickDelay | Maximum between mouse clicks in milliseconds to trigger a double-click | 500
-supportQueryParameters | If true support initialization by query parameters | false
+supportQueryParameters | If true support initialization by query parameters. | false
 minimumBases | Minimum window size in base pairs when zooming in | 40
 
 #### _search_ object details
