@@ -1,29 +1,20 @@
-The singleton Browser object implements the API to the IGV application.  The object is created by calling the function `igv.createBrowser` with two arguments: (1) The parent element (usually a div); the browser object will be inserted into the DOM as a child of this object, and (2) A JSON-like configuration object that defines the browser's initial state. Once created, the browser object is accessible via the global object _igv.browser_. 
+The singleton Browser object implements the API to the IGV application.  The object is created by calling the function `igv.createBrowser` with two arguments: (1) The parent element (usually a div); the browser object will be inserted into the DOM as a child of this object, and (2) A configuration object that defines the browser's initial state.   The configuration object can be JSON, or a literal object.   In most cases these are equivalent, however configuration options which accept a function can only be specified with an object.
 
-The example below initializes igv with the hg19 reference genome and a single annotation track.
+igv.createBrowser returns a promise which resolves to a Browser object.
+
+The example below creates a browser with the hg19 reference genome opened at a specific locus.
 
 ```JavaScript
-    browser = igv.createBrowser(div, options);
-
-    options = {
+    const options = {
             locus: "7:55,085,725-55,276,031",
-
-            reference: {
-                id: "hg19",
-                fastaURL: "//igv.broadinstitute.org/genomes/seq/1kg_v37/human_g1k_v37_decoy.fasta",
-                cytobandURL: "//igv.broadinstitute.org/genomes/seq/b37/b37_cytoband.txt"
-            },
-
-
-            tracks: [
-                {
-                    name: "Genes",
-                    url: "//igv.broadinstitute.org/annotations/hg19/genes/gencode.v18.collapsed.bed",
-                    index: "//igv.broadinstitute.org/annotations/hg19/genes/gencode.v18.collapsed.bed.idx",
-                    displayMode: "EXPANDED"
-                }
-            ]
+            genome: "hg19"
         };
+
+    igv.createBrowser(div, options)
+       .then(function (browser) {
+
+        }
+
 ```
 
 
