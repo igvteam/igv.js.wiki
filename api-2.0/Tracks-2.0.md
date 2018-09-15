@@ -68,7 +68,7 @@ min | Sets the minimum value for the data (y-axis) scale.  Usually zero.  | 0
 max | Sets the  maximum value for the data (y-axis) scale. This value is ignored if autoscale = true | No default |
 color | Track color. |"rgb(150,150,150)"
 
-**_Note:_  As of release 1.1 color for wig tracks can be specified as a function.  The function will be called with a track value, and should return a number string as an "rgb(,,,)", hex string, or css color name.**
+**_Note:_  As of release 2.0 color for wig tracks can be specified as a function.  The function will be called with a track value, and should return a number string as an "rgb(,,,)", hex string, or css color name.**
 
 #### 4) Options for tracks of type = "alignment" ####
 
@@ -90,7 +90,6 @@ samplingWindowSize | Window (bucket) size for alignment downsampling in base pai
 samplingDepth | Number of alignments to keep per bucket.  WARNING:  Setting this sampling depth to a high value will likely freeze the browser when viewing areas of deep coverage. | 50.
 maxRows | Maximum number of rows of alignments to display.  Note: due to a limit on canvas height the maximum value for this parameter is ~2300 at the default row height of 14.    | 1000
 alignmentRowHeight | Height in pixels of an alignment row when in expanded mode | 14
-filter | Alignment filter object.  See table 4b |
 readgroup | Readgroup ID value (tag 'RG').  If specified only alignments with matching RG tags are shown.  This is equivalent to  ```filter: {readgroups: [readgroup]} ``` |
 
 #### Paired-end and mate-pair coloring options.  Snapshot and version 1.1 only
@@ -108,18 +107,6 @@ Property  | Description | Default
 ------ | ------- | ------------
 url | URL to the ga4gh endpoint (e.g. https://www.googleapis.com/genomics/v1beta2). **Required**  | 
 readGroupSetIds | ID of the read group set represented by this track. (e.g. 'CMvnhpKTFhCjz9_25e_lCw'). **Required** | 
-
-
-#### 4b) Alignment filter object ####
-
-Property | Description | Default
-------- | ------------ | --------
-vendorFailed | filter alignments marked as failing vendor quality checks (bit 0x200) |  true
-duplicates | filter alignments marked as a duplicate (bit 0x400) | true 
-secondary | filter alignments marked secondary (bit 0x100) | false
-supplementary | filter alignments marked as supplmentary (bit 0x800) | false
-mqThreshold | filter alignments with mapping quality < supplied value (a number) | 0
-readgroups | array of read group names ('RG' tag).  If present filter alignments not matching this set |
 
 
 #### 5) Options for tracks of type = "variant" ####
