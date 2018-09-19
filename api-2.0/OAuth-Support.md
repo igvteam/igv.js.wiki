@@ -1,9 +1,16 @@
 
-This section describes general OAuth support.  For Google applications see below.    Thanks to @vrockai for contributing this functionality.
+This section describes general OAuth support.  For Google applications see below.    Thanks to @vrockai for his 
+contributions. 
 
-Files provided behind an OAuth secured endpoint need a bearer access token to be accessed. The bearer access token can be provided within the track definition in several ways:
+Files provided behind an OAuth secured endpoint need a bearer access token to be accessed. The  access token can 
+be provided as a string, a function, or a promise, within the track definition, or globally per host.
+
+## Setting the token in the track configuration
+
+
+
 1. As a function returning the token string itself or a promise:
-```js
+```json
 {
   "name": "Phase 3 WGS variants",
   "format": "vcf",
@@ -14,7 +21,7 @@ Files provided behind an OAuth secured endpoint need a bearer access token to be
 }
 ```
 2. As a string:
-```js
+```json
 {
   "name": "Phase 3 WGS variants",
   "format": "vcf",
@@ -25,22 +32,41 @@ Files provided behind an OAuth secured endpoint need a bearer access token to be
 }
 ```
 
-If the token is provided it's sent in the "Authorization" header as a "Bearer" token for each request.
+The function approach (1.) is preferred because it's a safe way how to provide up-to-date token to the igv.js browser 
+all the time. The value approach (2.) will work only for a life of the token and the browser would need to be refreshed 
+after the token is expired. The function approach works out of the box with promises. The `myOauthTokenFn` could look 
+like this:
 
-The function approach (1.) is preferred because it's a safe way how to provide up-to-date token to the igv.js browser all the time. The value approach (2.) will work only for a life of the token and the browser would need to be refreshed after the token is expired.
-
-The function approach works out of the box with promises. The `myOauthTokenFn` could look like this:
 ```js
 function myOauthTokenFn() {
   return $http.get(myOauthEndpointURL).then(parseAccessToken);      
 }
 ```
 
-Please be aware the token definition is shared between all the files within a single track. If the main files and index files are hosted in different locations, this approach may not work.
+Please be aware the token definition is shared between all the files within a single track. If the main files and index 
+files are hosted in different locations, this approach may not work.   In that situation its is better to use the
+per-host global setting described below.
 
-# Google Authentication
+## Setting the token globally
 
-For Google resources  (google cloud storage, google drive, ga4gh, htsget on google servers) the oAuth access token can alternatively be set globally as shown below.  The token will be added as an Authorization header to all requests to google servers.
+To set a token for all requests to a particular host or hosts 
+
+```javascript
+
+igv.oauth.setToken(accessToken, "*foobar*");
+
+```
+
+The above example will include the supplied bearer access token with every request to hosts matching the 
+string "*foobar*",  for example  "foobar.data.org".
+
+As in the track example accessToken can be a string, function, or promise.
+
+## Setting a Google access token
+
+For Google resources  (google cloud storage, google drive, ga4gh, htsget on google servers) the oAuth access token can 
+alternatively be set globally as shown below.  The token will be added as an Authorization header to all requests to 
+google servers.
 
 ``` js
 igv.setGoogleOauthToken(userAccessToken)

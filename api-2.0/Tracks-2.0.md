@@ -45,7 +45,7 @@ maxHeight | Maximum height of track in pixels | 500
 visibilityWindow | Maximum window size in base pairs for which indexed annotations or variants are displayed | 1 MB for variants, 30 KB for alignments, whole chromosome for other track types  
 removable | If true a "remove" item is included in the track menu. | true
 headers | http headers to include with each request as an array of key-value pairs.  For example [{"foo": "bar"}] |
-oauthToken  | OAuth token, or function returning an OAuth token.  The value will be included as a Bearer token with each request |
+oauthToken  | OAuth token, or function returning an OAuth token.  The value will be included as a Bearer token with each request.  See [Oauth Support](Oauth-Support) |
   
 
 #### 2) Options for tracks of type = "annotation" 
