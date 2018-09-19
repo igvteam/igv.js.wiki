@@ -1,6 +1,6 @@
 
-This section describes general OAuth support.  For Google applications see below.    Thanks to @vrockai for his 
-contributions. 
+This section describes support for OAuth access tokens.  Special thanks to @vrockai for his 
+significant contributions here. 
 
 Files provided behind an OAuth secured endpoint need a bearer access token to be accessed. The  access token can 
 be provided as a string, a function, or a promise, within the track definition, or globally per host.
@@ -60,7 +60,7 @@ igv.oauth.setToken(accessToken, "*foobar*");
 The above example will include the supplied bearer access token with every request to hosts matching the 
 string "*foobar*",  for example  "foobar.data.org".
 
-As in the track example accessToken can be a string, function, or promise.
+As illustrated in the track configuration examples accessToken can be a string, function, or promise.
 
 ## Setting a Google access token
 
@@ -69,5 +69,5 @@ alternatively be set globally as shown below.  The token will be added as an Aut
 google servers.
 
 ``` js
-igv.setGoogleOauthToken(userAccessToken)
+igv.setGoogleOauthToken(accessToken)
 ```
