@@ -2,28 +2,9 @@
 **igv.js** is an embeddable interactive genome visualization component written in JavaScript and CSS. 
 It is based on the desktop [Integrative Genomics Viewer (IGV)](www.broadinstitute.org/igv), and developed by the same team.
 
-#### Quick links for developers
-* [Dependencies.](Dependencies-2.0)
-* [Creating the embeddable IGV browser object.](Browser-Configuration-1.0)
-* [Controlling the browser object.](Browser-Control-1.0)
-* [Track types and configuration options.](Tracks-1.0)
+**See the [readme](https://github.com/igvteam/igv.js#igvjs) for install and build instructions.**
 
-See [here](http://igv.org/web/test/examples) for **examples** that illustrate embedding igv.js in web pages.
+**See [here](http://igv.org/web/current/examples) for **examples** that illustrate embedding igv.js in web pages.**
 
-**Releases**
+**See the sidebar for detailed documentation.**
 
-* *Current Release:*
-https://igv.org/web/release/1.0.9 
-
-* *Current Beta Release (built periodically with next release features):*
-https://igv.org/web/release/2.0.0-rc3
-
-* *Nightly Build (caution advised):* 
-https://igv.org/web/test/dist
-
-**Building from Source**
-To build the distribution files run "grunt" from the repository root directory.  This will create a "dist" directory with igv.js and igv.min.js.  See the examples folder for pages that use the resulting "dist" directory. 
-
-See https://gruntjs.com/  for information for installing grunt. 
-  
-See also the [Release Notes](https://github.com/igvteam/igv.js/wiki/Release-Notes)
