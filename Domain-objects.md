@@ -14,6 +14,10 @@
 * altClick (genomicLocation, referenceFrame, event)
 * postInit()  -- return a promise resolved to self 
 
+#### new track pattern (if you want to inherit from TrackBase)
+
+
+
 ### Feature Source
 
 FeatureTracks use a "FeatureSource" object to fetch features as required.  
