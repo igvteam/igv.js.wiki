@@ -1,0 +1,63 @@
+# Alignment Track
+
+type = 'alignment'
+
+### Options
+
+Property  | Description | Default
+------ | ------- | ------------
+viewAsPairs | If true, paired reads are drawn as a single alignment.  | false
+pairsSupported | If false, mate information in paired reads is ignored during downsampling and the 'View as Pairs' option is removed from the alignment track menu. | true
+coverageColor | Color of coverage track | rgb(150, 150, 150)
+color | Default color of alignment blocks | rgb(170, 170, 170)
+deletionColor | Color of line representing a deletion | black
+skippedColor | Color of line representing a skipped region (e.g. splice junction) | rgb(150, 170, 170)
+insertionColor | Color of marker for insertions |  rgb(138, 94, 161)
+negStrandColor | Color of alignment on negative strand.  Applicable if colorBy = "strand" | rgba(150, 150, 230, 0.75)
+posStrandColor  | Color of alignment or position strand.  Applicable if colorBy = "strand" | rgba(230, 150, 150, 0.75)
+colorBy | Alignment color option:  one of "none", "strand", "firstInPairStrand", or "tag". Specify tag with colorByTag | "none"
+colorByTag | Specific tag to color alignment by.  |
+bamColorTag | Specifies a special tag that explicitly encodes an r,g,b color value.  Default value is "YC".  If "YC" does not encode an r,g,b color value set bamColorTag to null.  Must also set "colorBy" to "tag" to enable this option.  | "YC"
+samplingWindowSize | Window (bucket) size for alignment downsampling in base pairs | 100
+samplingDepth | Number of alignments to keep per bucket.  WARNING:  Setting this sampling depth to a high value will likely freeze the browser when viewing areas of deep coverage. | 100.
+maxRows | Maximum number of rows of alignments to display.  Note: due to a limit on canvas height the maximum value for this parameter is ~2300 at the default row height of 14.    | 1000
+alignmentRowHeight | Height in pixels of an alignment row when in expanded mode | 14
+readgroup | Readgroup ID value (tag 'RG').  |
+sort | Initial sort option.  See table b. |
+
+#### Paired-end and mate-pair coloring options.
+
+Property | Description | Default
+-------- | ----------- | -------
+pairOrientation | Expected orientation of pairs, one of ff, fr, or rf.  | Computed from data
+minFragmentLength | Minimum expected fragment size.  Pairs below this size are optionally color-coded | Computed (fragment length - 3 * standard deviation)
+maxFragmentLength | Maximum expected fragment size.   Pairs with fragment length > this value are optionally color-coded | Computed (mean fragment length + 3 * standard devation)
+
+
+#### a) Options for GA4GH alignment tracks (sourceType = "ga4gh") ####
+
+Property  | Description | Default
+------ | ------- | ------------
+url | URL to the ga4gh endpoint (e.g. https://www.googleapis.com/genomics/v1beta2). **Required**  |
+readGroupSetIds | ID of the read group set represented by this track. (e.g. 'CMvnhpKTFhCjz9_25e_lCw'). **Required** |
+
+#### b) Sort option
+
+Property | Description | Default
+-------- | ----------- | -------
+locus    | Genomic position to perform sort of the form  'chr1:1000' |
+option   | Parameter to sort by.  Currently only "NUCLEOTIDE" is supported.  |  "NUCLEOTIDE"
+direction | Sort directions.  ASC = ascending, DESC = descending | "ASC"
+
+
+#### Example
+
+```javascript
+{
+  type: "alignment",
+  format: "bam",
+  name: "NA12889",
+  url: "gs://genomics-public-data/platinum-genomes/bam/NA12889_S1.bam",
+  indexURL: "gs://genomics-public-data/platinum-genomes/bam/NA12889_S1.bam.bai",
+}
+```
