@@ -66,7 +66,7 @@ As illustrated in the track configuration examples accessToken can be a string, 
 
 For Google resources  (google cloud storage, google drive, ga4gh, htsget on google servers) the oAuth access token can 
 alternatively be set globally as shown below.  The token will be added as an Authorization header to all requests to 
-google servers.
+google servers.  The test for google server is host name matches  *googleapis* or protocol is gs://.
 
 ``` js
 igv.setGoogleOauthToken(accessToken)
