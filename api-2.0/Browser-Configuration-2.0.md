@@ -23,6 +23,7 @@ The object that configures the browser's initial state includes details for the 
 
 Option  | Description | Default
 ------ | ------- | ------------
+genomeList | **OPTIONAL.**  _Release 2.0.2._   URL to json file containing an array of genome reference definitions, _or_ inline json array.  Optional parameter.  Genome can be specified from the supplied list, or by defining a reference object (see below).  Default value is [https://s3.amazonaws.com/igv.org.genomes/genomes.json](https://s3.amazonaws.com/igv.org.genomes/genomes.json) | 
 genome | String identifier defining genome (e.g. "hg19").  See [Reference Genome](Reference-Genome-2.0) for details and list of supported identifiers.  **Note: one (but only one) of either _genome_ or _reference_ properties must be set.**
 reference | Object defining reference genome.  See [Reference Genome](Reference-Genome-2.0) for details. |
 showNavigation | If true, show basic navigation controls (search, zoom in, zoom out). | true
