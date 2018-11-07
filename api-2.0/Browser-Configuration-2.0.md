@@ -35,7 +35,7 @@ flanking  | Distance (in bp) to pad sides of gene  on successful search by gene 
 search | Object defining a web service for supporting search by gene or other annotation.  See object details below.  Optional.   Current a default service is provided for human (hg19, hg38) and mouse (mm10 assemblies. |
 apiKey | Google API key.  Optional |
 doubleClickDelay | Maximum between mouse clicks in milliseconds to trigger a double-click | 500
-supportQueryParameters | If true support initialization by query parameters. | false
+queryParametersSupported | If true support initialization by query parameters. | false
 minimumBases | Minimum window size in base pairs when zooming in | 40
 
 #### _search_ object details
