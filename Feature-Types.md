@@ -36,24 +36,38 @@
 
 ### alignment
 ```
-chr = chrNames[refID];
-start = pos;
-flags = flag;
-strand = !(flag & READ_STRAND_FLAG);
-readName = readName;
-cigar = cigar;
-lengthOnRef = lengthOnRef;
-fragmentLength = tlen;
-mq = mq;\                
+fields:
+
+readName
+chr 
+start
+strand
+mq
+lengthOnRef
+fragmentLength
 seq = seq;
 qual = qualArray;
 pairOrientation
-tagBA = new Uint8Array(ba.buffer.slice(p, blockEnd));  // decode these on demand
 blocks = blocks.blocks;
 insertions = blocks.insertions;
+
+functions:
+
+isMapped
+isPaired
+isProperPair
+isFirstOfPair
+isSecondOfPair
+isSecondary
+isSupplementary
+isFailsVendorQualityCheck
+isDuplicate
+isMateMapped
+mateStrand
+tags 
 ```
 
-### block
+### block / insertion
 ```
 start = b.start;
 len = b.len;
