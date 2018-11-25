@@ -48,6 +48,7 @@ fragmentLength
 seq = seq;
 qual = qualArray;
 pairOrientation
+tagDict
 blocks = blocks.blocks;
 insertions = blocks.insertions;
 
