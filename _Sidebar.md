@@ -15,7 +15,7 @@
         * [Alignment](Alignment-Track)
         * [Variant](Variant-Track)
         * [WIG](Wig-Track)
-        * [Copy Number](Seg-Track)
+        * [Segmented Copy Number](Seg-Track)
     * [Oauth Support](OAuth-Support)
     * [Query Parameters](Query-Parameters)
 * Developer Notes
