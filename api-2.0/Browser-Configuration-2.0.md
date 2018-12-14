@@ -29,7 +29,6 @@ reference | Object defining reference genome.  See [Reference Genome](Reference-
 showNavigation | Show basic navigation controls (search, zoom in, zoom out). | true
 showRuler | Show a genomic ruler track. | true
 showChromosomeWidget | Show a chromosome (sequence) pulldown control. | true
-
 tracks | Array of configuration objects defining tracks initially displayed when app launches. |
 trackDefaults |  Embedded object defining default settings for specific track types (see table below). |
 locus | Initial genomic location(s).  Either a string or an array of strings.  If an array a viewport is created for each location. |
