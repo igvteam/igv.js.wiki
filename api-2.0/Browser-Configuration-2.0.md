@@ -26,8 +26,10 @@ Option  | Description | Default
 genomeList | **OPTIONAL.**  _Release 2.0.2._   URL to json file containing an array of genome reference definitions, _or_ inline json array.  Optional parameter.  Genome can be specified from the supplied list, or by defining a reference object (see below).  Default value is [https://s3.amazonaws.com/igv.org.genomes/genomes.json](https://s3.amazonaws.com/igv.org.genomes/genomes.json) | 
 genome | String identifier defining genome (e.g. "hg19").  See [Reference Genome](Reference-Genome-2.0) for details and list of supported identifiers.  **Note: one (but only one) of either _genome_ or _reference_ properties must be set.**
 reference | Object defining reference genome.  See [Reference Genome](Reference-Genome-2.0) for details. |
-showNavigation | If true, show basic navigation controls (search, zoom in, zoom out). | true
-showRuler | If true, show a genomic ruler track. | true
+showNavigation | Show basic navigation controls (search, zoom in, zoom out). | true
+showRuler | Show a genomic ruler track. | true
+showChromosomeWidget | Show a chromosome (sequence) pulldown control. | true
+
 tracks | Array of configuration objects defining tracks initially displayed when app launches. |
 trackDefaults |  Embedded object defining default settings for specific track types (see table below). |
 locus | Initial genomic location(s).  Either a string or an array of strings.  If an array a viewport is created for each location. |
