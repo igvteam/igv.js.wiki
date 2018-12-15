@@ -8,7 +8,7 @@
 * API 2.0
     * [Installation](Installation)
     * [Browser Configuration](Browser-Configuration-2.0)
-        * [Reference Genome](Reference-Genome-2.0)
+        * [Reference Genome](Reference-Genome)
     * [Browser Control](Browser-Control-2.0)
     * [Tracks](Tracks-2.0)
         * [Annotation](Annotation-Track)
