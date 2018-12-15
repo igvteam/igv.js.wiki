@@ -53,7 +53,20 @@ Genomes in the hosted list below can be specified with their identifier alone in
 ```
 
 **Hosted genomes** 
-* id = "hg38"
-* id = "hg19"
-* id = "hg18"
-* id = "mm10"
+* id =  "hg38"
+* id =  "hg19"
+* id =  "hg18"
+* id =  "mm10"
+* id =  "gorGor4"
+* id =  "panTro4"
+* id =  "panPan2"
+* id =  "susScr11"
+* id =  "bosTau8"
+* id =  "canFam3"
+* id =  "rn6"
+* id =  "danRer11"
+* id =  "danRer10"
+* id =  "dm6"
+* id =  "ce11"
+* id =  "sacCer3"
+
