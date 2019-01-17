@@ -15,23 +15,24 @@ Data served over HTTP/HTTPS to igv.js, or any other JavaScript application, must
         Header set Access-Control-Allow-Origin "*"
         Header set Access-Control-Allow-Methods: "GET,POST,PUT,OPTIONS"
         Header set Access-Control-Allow-Headers: "RANGE, Cache-control, If-None-Match, Content-Type"
-        Header set Access-Control-Expose-Headers: "Content-Length"
+        Header set Access-Control-Expose-Headers: "Content-Length, Content-Range, Content-Type"
     </IfModule>
 
 If serving data from an Amazon S3 bucket, CORS headers can be figured as a property of the bucket.  See Amazon documentation for details.  For our public test data, the headers are configured as follows:
 
-    <?xml version="1.0" encoding="UTF-8"?>
-    <CORSConfiguration xmlns="http://s3.amazonaws.com/doc/2006-03-01/">
-        <CORSRule>
-            <AllowedOrigin>*</AllowedOrigin>
-            <AllowedMethod>GET</AllowedMethod>
-            <AllowedMethod>HEAD</AllowedMethod>
-            <MaxAgeSeconds>3000</MaxAgeSeconds>
-            <ExposeHeader>Content-Length</ExposeHeader>
-            <ExposeHeader>Content-Type</ExposeHeader>
-            <AllowedHeader>*</AllowedHeader>
-         </CORSRule>
-    </CORSConfiguration>
+<?xml version="1.0" encoding="UTF-8"?>
+<CORSConfiguration xmlns="http://s3.amazonaws.com/doc/2006-03-01/">
+<CORSRule>
+    <AllowedOrigin>*</AllowedOrigin>
+    <AllowedMethod>GET</AllowedMethod>
+    <AllowedMethod>HEAD</AllowedMethod>
+    <MaxAgeSeconds>3000</MaxAgeSeconds>
+    <ExposeHeader>Content-Length</ExposeHeader>
+    <ExposeHeader>Content-Type</ExposeHeader>
+    <ExposeHeader>Content-Range</ExposeHeader>
+    <AllowedHeader>*</AllowedHeader>
+</CORSRule>
+</CORSConfiguration>
 
 ## BAM Mime Type
 
