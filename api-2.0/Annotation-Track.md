@@ -5,7 +5,7 @@ type = 'annotation'
 #### File Formats
 
 * bed
-* gff  (gff3)
+* gff3
 * gtf
 * genePred
 * genePredExt
