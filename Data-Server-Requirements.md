@@ -20,6 +20,7 @@ Data served over HTTP/HTTPS to igv.js, or any other JavaScript application, must
 
 If serving data from an Amazon S3 bucket, CORS headers can be figured as a property of the bucket.  See Amazon documentation for details.  For our public test data, the headers are configured as follows:
 
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <CORSConfiguration xmlns="http://s3.amazonaws.com/doc/2006-03-01/">
 <CORSRule>
@@ -33,7 +34,7 @@ If serving data from an Amazon S3 bucket, CORS headers can be figured as a prope
     <AllowedHeader>*</AllowedHeader>
 </CORSRule>
 </CORSConfiguration>
-
+```
 ## BAM Mime Type
 
 In some cases it might be necessary to explicitly define a mime type for ".bam" files when using an Apache server. If you encounter errors such as "invalid stored block length" or "invalid block type" when accessing a .bam file check the response headers for  "Content-encoding: gzip".   If this header is present you will need to explicitly define a mime type for the .bam extension.  This can be done in httpd.conf as follows  
