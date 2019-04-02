@@ -11,7 +11,7 @@ After initialization, the browser can be controlled using the functions describe
 #### loadTrack ####
 
 Returns a promise to load and configure a track.
-See the [Tracks page](https://github.com/igvteam/igv.js/wiki/Tracks) for more detail on configuration options.
+See the [Tracks page](https://github.com/igvteam/igv.js/wiki/Tracks-2.0) for more detail on configuration options.
 
 ```
 browser.loadTrack({
