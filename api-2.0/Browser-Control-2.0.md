@@ -68,7 +68,7 @@ To target a specific igv browser instance
    
 To support integration with the host app the following browser method is provided: 
 
-* setCustomCursorGuideMouseHandler({ bp, start, end, interpolant })
+* setCustomCursorGuideMouseHandler(mouseHandler)
 
 #### setCustomCursorGuideMouseHandler ####
 
