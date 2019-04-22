@@ -64,6 +64,24 @@ To target a specific igv browser instance
 
 ```
     browser.visibilithChange();
+    
+   
+To support integration with the host app the following browser method is provided: 
+
+* setCustomCursorGuideMouseHandler({ bp, start, end, interpolant })
+
+#### setCustomCursorGuideMouseHandler ####
+
+Pass genomic location and mouse location with respect to trackContainer to host app.
+The data is transmitted as the cursor guide is manipulated across the track container.
+
 ```
+Parameters:
+bp - cursor-guide location. base-pair units.
+start - track start location. base-pair units.
+end - track end location. base-pair units.
+interpolant - cursor-guide location. 0 - 1 units.
 
-
+    browser.setCustomCursorGuideMouseHandler(({ bp, start, end, interpolant }) => {
+        
+    });
