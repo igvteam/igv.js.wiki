@@ -23,22 +23,22 @@ The object that configures the browser's initial state includes details for the 
 
 Option  | Description | Default
 ------ | ------- | ------------
-genomeList | **OPTIONAL.**  _Release 2.0.2._   URL to json file containing an array of genome reference definitions, _or_ inline json array.  Optional parameter.  Genome can be specified from the supplied list, or by defining a reference object (see below).  Default value is [https://s3.amazonaws.com/igv.org.genomes/genomes.json](https://s3.amazonaws.com/igv.org.genomes/genomes.json) | 
-genome | String identifier defining genome (e.g. "hg19").  See [Reference Genome](Reference-Genome) for details and list of supported identifiers.  **Note: one (but only one) of either _genome_ or _reference_ properties must be set.**
-reference | Object defining reference genome.  See [Reference Genome](Reference-Genome) for details. |
-showNavigation | Show basic navigation controls (search, zoom in, zoom out). | true
-showRuler | Show a genomic ruler track. | true
-showChromosomeWidget | Show a chromosome (sequence) pulldown control. | true
-showAllChromosomes | Show all chromosome (sequences) in the pulldown control irrespective of size | false
-tracks | Array of configuration objects defining tracks initially displayed when app launches. |
-trackDefaults |  Embedded object defining default settings for specific track types (see table below). |
-locus | Initial genomic location(s).  Either a string or an array of strings.  If an array a viewport is created for each location. |
-flanking  | Distance (in bp) to pad sides of gene  on successful search by gene or other annotation. | 1000
-search | Object defining a web service for supporting search by gene or other annotation.  See object details below.  Optional.   Current a default service is provided for human (hg19, hg38) and mouse (mm10 assemblies. |
+genome | String identifier defining genome (e.g. "hg19").  See [Reference Genome](Reference-Genome) for details and list of supported identifiers. **Note: One (but only one) of either _genome_ or _reference_ properties must be set.**
+reference | Object defining reference genome.  See [Reference Genome](Reference-Genome) for details. **Note: One (but only one) of either _genome_ or _reference_ properties must be set.**|
 apiKey | Google API key.  Optional |
 doubleClickDelay | Maximum between mouse clicks in milliseconds to trigger a double-click | 500
-queryParametersSupported | If true support initialization by query parameters. | false
+flanking  | Distance (in bp) to pad sides of gene  on successful search by gene or other annotation. | 1000
+genomeList | **OPTIONAL.**  _Release 2.0.2._   URL to json file containing an array of genome reference definitions, _or_ inline json array.  Optional parameter.  Genome can be specified from the supplied list, or by defining a reference object (see below).  Default value is [https://s3.amazonaws.com/igv.org.genomes/genomes.json](https://s3.amazonaws.com/igv.org.genomes/genomes.json) |
+locus | Initial genomic location(s).  Either a string or an array of strings.  If an array a viewport is created for each location. | 
 minimumBases | Minimum window size in base pairs when zooming in | 40
+queryParametersSupported | If true support initialization by query parameters. | false
+search | Object defining a web service for supporting search by gene or other annotation.  See object details below.  Optional.   Current a default service is provided for human (hg19, hg38) and mouse (mm10 assemblies. |
+showAllChromosomes | Show all chromosome (sequences) in the pulldown control irrespective of size | false
+showChromosomeWidget | Show a chromosome (sequence) pulldown control. | true
+showNavigation | Show basic navigation controls (search, zoom in, zoom out). | true
+showRuler | Show a genomic ruler track. | true
+trackDefaults |  Embedded object defining default settings for specific track types (see table below). |
+tracks | Array of configuration objects defining tracks initially displayed when app launches. |
 
 #### _search_ object details
 
@@ -62,5 +62,4 @@ The results array contain objects with chromosome, start, and end fields named a
 E.g. a search for TP53 against hg19 using the defaults should look like this:
 
     [{"chromosome":"chr17","start":7572927,"end":7579912}]
-
 
