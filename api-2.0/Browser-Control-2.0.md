@@ -3,10 +3,38 @@
 After initialization, the browser can be controlled using the functions described below. 
 
 * loadTrack(config)
+* loadGenome(config)
 * search(locusOrGene)
 * zoomIn()
 * zoomOut()
 * visibilityChange()
+
+#### loadGenome ####
+
+Returns a promise to load a reference genome.  
+See the [Reference Genome](https://github.com/igvteam/igv.js/wiki/Reference-Genome) for more detail on configuration options.
+
+Example
+
+```
+browser.loadGenome(
+{
+    "id": "hg38",
+    "name": "Human (GRCh38/hg38)",
+    "fastaURL": "https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa",
+    "indexURL": "https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa.fai",
+    "cytobandURL": "https://s3.amazonaws.com/igv.broadinstitute.org/annotations/hg38/cytoBandIdeo.txt",
+    "tracks": [
+      {
+        "name": "Refseq Genes",
+        "url": "https://s3.amazonaws.com/igv.org.genomes/hg38/refGene.txt.gz",
+        "order": 1000000,
+        "indexed": false
+      }
+    ]
+  }
+}
+```
 
 #### loadTrack ####
 
