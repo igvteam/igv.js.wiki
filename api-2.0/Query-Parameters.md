@@ -3,6 +3,7 @@ URL query parameters are supported if enabled in the browser configuration (supp
 Parameter | Description
 --------- | -----------
 genome | reference genome id.  See list of hosted genomes above.
+locus | initial locus
 file | comma-delimited list of data file URLs.
 sessionURL | URL to an IGV desktop session file.
 
