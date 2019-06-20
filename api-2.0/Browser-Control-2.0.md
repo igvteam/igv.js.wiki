@@ -8,6 +8,7 @@ After initialization, the browser can be controlled using the functions describe
 * zoomIn()
 * zoomOut()
 * visibilityChange()
+* toSVG()
 
 #### loadGenome ####
 
@@ -113,3 +114,16 @@ interpolant - cursor-guide location. 0 - 1 units.
     browser.setCustomCursorGuideMouseHandler(({ bp, start, end, interpolant }) => {
         
     });
+```
+
+#### toSVG ####
+Convert the browser contents to SVG format. This includes ideogram, ruler, and all tracks. The value returned by this function is a serialized SVG object.
+```
+    browser.toSVG();
+```
+
+#### renderSVG ####
+Save the browser contents to a file in SVG format. This includes ideogram, ruler, and all tracks.
+```
+    browser.renderSVG();
+```
