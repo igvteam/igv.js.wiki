@@ -47,7 +47,7 @@ format | File format | No default. If not specified format is inferred from file
 name | Display name (label).  **Required** |
 url | URL to the track data resource, such as a file or webservice, or a [data URI](Data-URIs).    **Required** | 
 indexURL | URL to a file index, such as a BAM .bai, Tabix .tbi, or Tribble .idx file. |
-indexed | Flag used to indicate if a file is indexed or not.  If indexURL is provided this flag is redundant.  If the indexURL is not provided and this flag is true index files will be searched by file name convention. **NOTE: This is a change from previous igv releases.**  |
+indexed | Flag used to indicate if a file is indexed or not.  If indexURL is provided this flag is redundant.  This flag can be used to load small BAM files without an index by setting to false|
 order | Integer value specifying relative order of track position on the screen.  To pin a track to the bottom use Number.MAX_VALUE.  If no order is specified, tracks appear in order of their addition.
 color | CSS color value for track features, e.g. "#ff0000" or "rgb(100,0,100)"  |
 height | Initial height of track viewport in pixels | 50
