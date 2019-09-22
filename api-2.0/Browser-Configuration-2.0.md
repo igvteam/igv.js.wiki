@@ -16,7 +16,7 @@ The example below creates an igv browser initialized with the hg19 reference gen
                });
 
 ```
-**NOTE: Use of the global object _igv.browser_ is deprecated and will be disabled in a future release.** 
+**NOTE: Use of the global object igv.browser is deprecated. ** 
 
 ## Browser configuration options ##
 The object that configures the browser's initial state includes details for the reference genome, track default settings, the initial set of loaded tracks, and the initial view locus. It also controls some aspects of the user interface.  All fields are optional except one of either **genome** or **reference**.
