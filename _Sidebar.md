@@ -7,7 +7,7 @@
     * [Dependencies 1.0](Dependencies-1.0)
 * API 2.0
     * [Installation](Installation)
-    * [Browser Configuration](Browser-Configuration-2.0)
+    * [Browser Configuration](Browser-Creation)
         * [Reference Genome](Reference-Genome)
     * [Browser Control](Browser-Control-2.0)
     * [Tracks](Tracks-2.0)
