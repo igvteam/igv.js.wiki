@@ -25,6 +25,7 @@ maxRows | Maximum number of rows of alignments to display.  Note: due to a limit
 alignmentRowHeight | Height in pixels of an alignment row when in expanded mode | 14
 readgroup | Readgroup ID value (tag 'RG').  |
 sort | Initial sort option.  See table b. |
+showSoftClips | Show soft-clipped regions | false
 
 #### Paired-end and mate-pair coloring options.
 
