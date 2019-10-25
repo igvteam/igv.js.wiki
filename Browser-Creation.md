@@ -46,6 +46,7 @@ showSVGButton | Show button that saves browser as SVG file. | false
 showRuler | Show a genomic ruler track. | true
 trackDefaults |  Embedded object defining default settings for specific track types (see table below). |
 tracks | Array of configuration objects defining tracks initially displayed when app launches. |
+roi | Array of track-like configuration objects defining regions of interest.  These regions will be overlaid on all tracks. |
 oauthToken | oauth access token |
 apiKey | Google API key.  Optional |
 
