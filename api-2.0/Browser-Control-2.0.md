@@ -2,8 +2,9 @@
 
 After initialization, the browser can be controlled using the functions described below. 
 
-* loadTrack(config)
 * loadGenome(config)
+* loadTrack(config)
+* loadROI(configOrArray)
 * search(locusOrGene)
 * zoomIn()
 * zoomOut()
@@ -54,6 +55,27 @@ browser.loadTrack({
    // Handle error
 })
  ```
+
+#### loadROI (> version 2.3.3) ####
+
+Returns a promise to load an annotation file to define regions of interest (ROIs).  Regions of interest are overlaid on 
+the genome view across all tracks.  
+
+```
+browser.loadROI([
+                        {
+                            name: 'ROI set 1',
+                            url: 'https://s3.amazonaws.com/igv.org.test/data/roi/roi_bed_1.bed',
+                            indexed: false,
+                            color: "rgba(68, 134, 247, 0.25)"
+                        },
+                        {
+                            name: 'ROI set 2',
+                            url: 'https://s3.amazonaws.com/igv.org.test/data/roi/roi_bed_2.bed',
+                            indexed: false,
+                            color: "rgba(0, 150, 50, 0.25)"
+                        }
+```
 
 #### search ####
        
