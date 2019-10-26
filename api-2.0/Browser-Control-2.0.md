@@ -58,8 +58,7 @@ browser.loadTrack({
 
 #### loadROI (> version 2.3.3) ####
 
-Returns a promise to load an annotation file to define regions of interest (ROIs).  Regions of interest are overlaid on 
-the genome view across all tracks.  
+Returns a promise to load an annotation file or array of annotation files to define regions of interest (ROIs).  Regions of interest are overlaid on the genome view across all tracks.  
 
 ```
 browser.loadROI([
