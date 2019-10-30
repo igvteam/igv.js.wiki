@@ -35,13 +35,6 @@ minFragmentLength | Minimum expected fragment size.  Pairs below this size are o
 maxFragmentLength | Maximum expected fragment size.   Pairs with fragment length > this value are optionally color-coded | Computed (mean fragment length + 3 * standard devation)
 
 
-#### a) Options for GA4GH alignment tracks (sourceType = "ga4gh") ####
-
-Property  | Description | Default
------- | ------- | ------------
-url | URL to the ga4gh endpoint (e.g. https://www.googleapis.com/genomics/v1beta2). **Required**  |
-readGroupSetIds | ID of the read group set represented by this track. (e.g. 'CMvnhpKTFhCjz9_25e_lCw'). **Required** |
-
 #### b) Sort option
 
 Property | Description | Default
