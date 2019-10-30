@@ -47,7 +47,8 @@ readGroupSetIds | ID of the read group set represented by this track. (e.g. 'CMv
 Property | Description | Default
 -------- | ----------- | -------
 locus    | Genomic position to perform sort of the form  'chr1:1000' |
-option   | Parameter to sort by.  Currently only "NUCLEOTIDE" is supported.  |  "NUCLEOTIDE"
+option   | Parameter to sort by. | 'NUCLEOTIDE' / 'STRAND' / 'INSERT_SIZE' / 'MATE_CHR' / 'MQ' / 'TAG'
+tag      | Tag name to sort by.  Include only if option = 'TAG |   
 direction | Sort directions.  ASC = ascending, DESC = descending | "ASC"
 
 
