@@ -4,6 +4,7 @@ After initialization, the browser can be controlled using the functions describe
 
 * loadGenome(config)
 * loadTrack(config)
+* removeTrackByName(name)
 * loadROI(configOrArray)
 * search(locusOrGene)
 * zoomIn()
@@ -55,6 +56,10 @@ browser.loadTrack({
    // Handle error
 })
  ```
+
+#### removeTrackByName(name) (> version 2.3.3) ####
+
+Remove track(s) whose "name" property matches the given name.  
 
 #### loadROI (> version 2.3.3) ####
 
