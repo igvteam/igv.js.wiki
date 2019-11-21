@@ -6,7 +6,7 @@ Current track types include:
 
 Track Type | Description | Associated File Types
 ---------|-------------|----------
-[annotation](Annotation-Track) | For displaying non-quantitative genome annotations such as genes. This is the most generic track type. | bed, gff, gff3, gtf
+[annotation](Annotation-Track) | For displaying non-quantitative genome annotations such as genes. This is the most generic track type. | bed, gff, gff3, gtf, bedpe, and others
 [wig](Wig-Track) | For displaying quantitative genomic data, such as ChIP peaks and alignment coverage. | wig, bigWig, bedGraph
 [alignment](Alignment-Track) | For displaying read alignments. | bam
 [variant](Variant-Track) | For displaying genome variants. | vcf
