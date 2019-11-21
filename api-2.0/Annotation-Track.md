@@ -13,7 +13,7 @@ type = 'annotation'
 * narrowPeak
 * broadPeak
 * bigBed
-
+* bedpe
 
 #### Configuration Options
 
