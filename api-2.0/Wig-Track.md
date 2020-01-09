@@ -38,14 +38,3 @@ as an "rgb(,,,)", hex string, or css color name.*
 }
 
 ```
-
-#### Object
-
-```javascript
-{
-  chr: chr,
-  start: integer,
-  end: integer,
-  value: float
-}
-```
