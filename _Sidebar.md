@@ -16,7 +16,7 @@
         * [Variant](Variant-Track)
         * [WIG](Wig-Track)
         * [Segmented Copy Number](Seg-Track)
-        * [Splice Junctions] (Splice-Junctions)
+        * [Splice Junctions](Splice-Junctions)
     * [Oauth Support](OAuth-Support)
     * [Query Parameters](Query-Parameters)
 * Developer Notes
