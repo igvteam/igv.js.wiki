@@ -13,7 +13,7 @@ chr15	92883778	92885514	motif=GT/AG;uniquely_mapped=95;multi_mapped=10;maximum_s
 ```
 Here the attributes are taken directly from the [STAR v2 aligner](https://github.com/alexdobin/STAR) *.SJ.out.tab file.
 
-config settings for this track fall into 2 categories: **Filtering Options** determine which junctions are shown, while **Display Options** change how the junctions are displayed.
+config settings for this track fall into 2 categories: **Filtering Options** determine which splice junctions are shown, while **Display Options** change how the splice junctions are displayed.
 
 
 ### Display Options
@@ -41,7 +41,7 @@ maxFractionMultiMappedReads | (uniquely-mapped reads)/(total reads) must be <= t
 minSplicedAlignmentOverhang | Mininum spliced alignment overhang in base pairs. See [STAR aligner docs](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for more details. | 0
 hideStrand | Set to "+" or "-" to hide junctions on the plus or minus strand. | null
 hideAnnotatedJunctions | If true, only novel junctions will be shown (eg. those not found in gene models passed to the aligner) | false
-hideUnannotatedJunctions | If true, only annotated junctions witll be shown (eg. those found in gene models passed to the aligner) | false
+hideUnannotatedJunctions | If true, only annotated junctions will be shown (eg. those found in gene models passed to the aligner) | false
 hideMotifs | A list of strings for motif values to hide. For example: ['GT/AT', 'non-canonical'] | []
 
 
@@ -49,7 +49,7 @@ hideMotifs | A list of strings for motif values to hide. For example: ['GT/AT', 
 
 ```javascript
 {
-    type: 'junctions',
+    type: 'spliceJunctions',
     format: 'bed',
     url: `${rootUrl}/${prefix}.SJ.out.bed.gz`,
     indexURL: `${rootUrl}/${prefix}.SJ.out.bed.gz.tbi`,
@@ -72,9 +72,9 @@ hideMotifs | A list of strings for motif values to hide. For example: ['GT/AT', 
 },
 ```
 
-#### Sashimi track: combine 'junctions' track with 'wig' track
+#### Sashimi track: combine 'spliceJunctions' track with 'wig' track
 
-The 'merged' track type allows a 'junctions' track to be rendered on top of a 'wig' track to create a full [sashimi-like](https://miso.readthedocs.io/en/fastmiso/sashimi.html) track.
+The 'merged' track type allows a 'spliceJunctions' track to be rendered on top of a 'wig' track to create a full [sashimi-like](https://miso.readthedocs.io/en/fastmiso/sashimi.html) track.
 
 Besides the .bed.gz file described above, this also requires a separate .bigWig file.
 
@@ -90,7 +90,7 @@ Besides the .bed.gz file described above, this also requires a separate .bigWig 
             url: `${rootUrl}/${prefix}.bigWig`,
           },
           {
-            type: 'junctions',
+            type: 'spliceJunctions',
             format: 'bed',
             url: `${rootUrl}/${prefix}.SJ.out.bed.gz`,
             indexURL: `${rootUrl}/${prefix}.SJ.out.bed.gz.tbi`,
