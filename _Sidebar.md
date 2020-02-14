@@ -19,7 +19,7 @@
         * [Splice Junctions](Splice-Junctions)
     * [Oauth Support](OAuth-Support)
     * [Query Parameters](Query-Parameters)
-* Developer Notes
     * [[htsget]]
+* Developer Notes
     * [[Track-Menu]]
     * [Track Menu (2.0)](Track-menus-(v-1.1))
