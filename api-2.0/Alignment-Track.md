@@ -45,7 +45,7 @@ tag      | Tag name to sort by.  Include only if option = 'TAG |
 direction | Sort directions.  ASC = ascending, DESC = descending | "ASC"
 
 
-#### Example
+#### Example - BAM file on Google Cloud Storage
 
 ```javascript
 {
@@ -54,5 +54,18 @@ direction | Sort directions.  ASC = ascending, DESC = descending | "ASC"
   name: "NA12889",
   url: "gs://genomics-public-data/platinum-genomes/bam/NA12889_S1.bam",
   indexURL: "gs://genomics-public-data/platinum-genomes/bam/NA12889_S1.bam.bai",
+}
+```
+
+#### Example - [htsget](http://samtools.github.io/hts-specs/htsget.html) resource 
+
+```javascript
+{
+   type: 'alignment',
+   sourceType: 'htsget',
+   url: 'http://35.196.212.220',
+   endpoint: '/reads/',
+   id: 'genomics-public-data/platinum-genomes/bam/NA12877_S1.bam',
+   name: 'NA12878'
 }
 ```
