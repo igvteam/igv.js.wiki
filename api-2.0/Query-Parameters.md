@@ -1,11 +1,13 @@
-URL query parameters are supported if enabled in the browser configuration (supportQueryParameters == true).   In addition to the explict parameters below, any simple valued configuration option defined for the [Browser](Browser-Configuration-2.0) object may be specified via query parameter.   All query parameter values must be URI Encoded.
+An igv.js instance can be initialized on page load with query parameters.  To enable query parameters set ```supportQueryParameters: true``` in the browser configuration.  All query parameter values must be URI Encoded.
+
+Note that by using the sessionURL query parameter in combination with ```browser.compressedSession()``` its possible to support bookmarking and sharable URLs.   See the *Share* button [https://igv.org/app](https://igv.org/app) for an example of this use.
 
 Parameter | Description
 --------- | -----------
 genome | reference genome id.  See list of hosted genomes above.
 locus | initial locus
 file | comma-delimited list of data file URLs.
-sessionURL | URL to a json  or IGV desktop session file, or a base 64 encoded blob object obtained from ```browser.compressedSession()```.   See examples below.# 
+sessionURL | URL to a json or IGV desktop session file, or a base 64 encoded blob object obtained from ```browser.compressedSession()```.  See examples below.  *Note* if sessionURL is provided genome, locus, and file parameters are ignored.
 
 
 ## Examples
