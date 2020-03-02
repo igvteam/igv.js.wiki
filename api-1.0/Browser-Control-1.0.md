@@ -50,3 +50,7 @@ Zoom in by a factor of 2
 Zoom out by a factor of 2 
 
     igv.browser.zoomOut()
+
+#### regions of interest ####
+
+See [Regions of Interest](Regions-of-Interest)
