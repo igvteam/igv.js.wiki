@@ -23,7 +23,6 @@ The object that configures the browser's initial state includes details for the 
 
 Option  | Description | Default
 ------ | ------- | ------------
-minimumBases | Zoom-in is clamped to this value. | 40
 reference | Object defining reference sequence.  See object details below. |
 showKaryo | If true, show a whole-genome karyotype view. | false
 showNavigation | If true, show basic navigation controls (search, zoom in, zoom out). | true
