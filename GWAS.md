@@ -1,5 +1,7 @@
 # GWAS Track
 
+_**New in version 1.5.0**_
+
 type = 'gwas'
 
 #### Options
