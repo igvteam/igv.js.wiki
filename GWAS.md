@@ -26,7 +26,7 @@ GWAS tracks can be loaded from either bed or gwas files.
 
 ##### gwas
 
-This is a flexible tab-delimited format.  Any number of columns are supported but must include chromosome, position (1- based), and value (p-value or probability).  A column header is required.  Position of the required columns can be specified in the header, as described here, or in the track configuration (see above and example).   Remaining columns are used for the popup text display.
+This is a flexible tab-delimited format.  Any number of columns are supported but must include chromosome, position (1- based), and value (p-value or probability).  A column header is required.  Position of the required columns can be specified in the file column header, as described [here](https://software.broadinstitute.org/software/igv/GWAS), or in the track configuration (see above and example).   Remaining columns are used for the popup text display.
 
 
 #### Example
