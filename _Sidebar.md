@@ -17,6 +17,7 @@
         * [WIG](Wig-Track)
         * [Segmented Copy Number](Seg-Track)
         * [Splice Junctions](Splice-Junctions)
+        * [GWAS](GWAS)
     * [Regions of Interest](Regions-of-Interest)
     * [Oauth Support](OAuth-Support)
     * [Query Parameters](Query-Parameters)
