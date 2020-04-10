@@ -45,7 +45,7 @@ type | Track type | No default. If not specified, type is inferred from file for
 sourceType | Type of data source.  Valid values are "file", "htsget", and "ga4gh" for the [Global Alliance API](http://ga4gh.org/#/documentation) | "file"
 format | File format | No default. If not specified format is inferred from file name extension
 name | Display name (label).  **Required** |
-url | URL to the track data resource, such as a file or webservice, or a [data URI](Data-URIs).    **Required** | 
+url | URL to the track data resource, such as a file or webservice, or a [data URI](Data-URIs).  As of release 2.5.2 the url property can be a function or promise that returns or resolves to a url string.  | 
 indexURL | URL to a file index, such as a BAM .bai, Tabix .tbi, or Tribble .idx file. |
 indexed | Flag used to indicate if a file is indexed or not.  If indexURL is provided this flag is redundant.  This flag can be used to load small BAM files without an index by setting to false|
 order | Integer value specifying relative order of track position on the screen.  To pin a track to the bottom use Number.MAX_VALUE.  If no order is specified, tracks appear in order of their addition.
