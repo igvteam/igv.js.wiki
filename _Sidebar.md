@@ -23,6 +23,4 @@
     * [Oauth Support](OAuth-Support)
     * [Query Parameters](Query-Parameters)
     * [[htsget]]
-* Developer Notes
-    * [[Track-Menu]]
-    * [Track Menu (2.0)](Track-menus-(v-1.1))
+    * [Events](Events)
