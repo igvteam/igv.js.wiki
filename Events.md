@@ -1,3 +1,5 @@
+# Events
+
 IGV provides a simple event system to listen for user interactions.  Event handlers can be attached to the "Browser" object with the ```on``` function
 
 ```
@@ -5,6 +7,7 @@ browser.on(event, handler)
 ```
 * event (String) - the event type, see below
 * handler (function) - handler function for the event.  The function may be passed data as described below
+
 
 Event type | Description | Data
 -----      | ---- | -----
@@ -14,8 +17,12 @@ trackdragend | Called upon completion of of a drag (pan) !
 locuschange ! Called when the genome locus is changed.  Note, as with trackdrag this even can trigger many calls | referenceFrame (see below)
 trackclick | Called when the user clicks on a feature in a track | popupData (see below)
 
+* referenceFrame -- Object specifying the genome range of the current view ```{chr, start, end}```
+* popupData -- Array of properties for feature clicked as name/value pairs ```[{name, value}, {name, value}, ...]```
 
-Examples
+
+
+## Examples
 
 ```
 browser.on('locuschange', function (referenceFrame, label) {
