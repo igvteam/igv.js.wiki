@@ -14,7 +14,7 @@ Event type | Description | Data
 trackremoved | Called when one or more tracks are removed, either by the user or through the API | Array of track objects removed
 trackdrag | Called repeatedly while the user pans the genome view.  Warning this event can trigger many calls | 
 trackdragend | Called upon completion of of a drag (pan) !
-locuschange ! Called when the genome locus is changed.  Note, as with trackdrag this even can trigger many calls | referenceFrame (see below)
+locuschange | Called when the genome locus is changed.  Note, as with trackdrag this even can trigger many calls | referenceFrame (see below)
 trackclick | Called when the user clicks on a feature in a track | popupData (see below)
 
 * referenceFrame -- Object specifying the genome range of the current view ```{chr, start, end}```
