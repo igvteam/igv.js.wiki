@@ -3,7 +3,7 @@ This section describes support for OAuth access tokens.  Special thanks to @vroc
 significant contributions here. 
 
 Files provided behind an OAuth secured endpoint need a bearer access token to be accessed. The  access token can 
-be provided as a string, a function, or a promise, within the track definition, or globally per host.
+be provided as a string, a function, a promise, or a function that returns a promise.
 
 ## Setting the token in the track configuration
 
@@ -42,10 +42,6 @@ function myOauthTokenFn() {
   return $http.get(myOauthEndpointURL).then(parseAccessToken);      
 }
 ```
-
-Please be aware the token definition is shared between all the files within a single track. If the main files and index 
-files are hosted in different locations, this approach may not work.   In that situation its is better to use the
-per-host global setting described below.
 
 ## Setting the token globally
 
