@@ -115,7 +115,7 @@ Signal a change in visibility, typically from hidden  (e.g. display:none) to sho
 ```
 To target a specific igv browser instance
 ```
-    browser.visibilithChange();
+    browser.visibilityChange();
 ```     
 To support integration with the host app the following browser method is provided: 
 ```
