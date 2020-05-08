@@ -102,46 +102,38 @@ The search function can also be passed an explicit location,  for example
 Zoom in by a factor of 2 
 ```
     browser.zoomIn();
-``
+```
 Zoom out by a factor of 2 
 ```
     browser.zoomOut();
 ```
-
 #### visibilityChange ####
 
 Signal a change in visibility, typically from hidden  (e.g. display:none) to shown  (e.g. display:block).  This is necessary because changes in display attribute do not trigger events.
 ```
     igv.visibilityChange();
 ```
-   
 To target a specific igv browser instance
-
 ```
     browser.visibilithChange();
-    
-   
+```     
 To support integration with the host app the following browser method is provided: 
-
-* setCustomCursorGuideMouseHandler(mouseHandler)
-
+```
+   setCustomCursorGuideMouseHandler(mouseHandler)
+```
 #### setCustomCursorGuideMouseHandler ####
 
 Pass genomic location and mouse location with respect to trackContainer to host app.
 The data is transmitted as the cursor guide is manipulated across the track container.
 
-```
 Parameters:
 bp - cursor-guide location. base-pair units.
 start - track start location. base-pair units.
 end - track end location. base-pair units.
 interpolant - cursor-guide location. 0 - 1 units.
-
-    browser.setCustomCursorGuideMouseHandler(({ bp, start, end, interpolant }) => {
-        
-    });
 ```
-
+    browser.setCustomCursorGuideMouseHandler(({ bp, start, end, interpolant }) => {  });
+```
 #### toSVG ####
 Convert the browser contents to SVG format. This includes ideogram, ruler, and all tracks. The value returned by this function is a serialized SVG object.
 ```
