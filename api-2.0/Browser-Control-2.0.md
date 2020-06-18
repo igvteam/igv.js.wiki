@@ -11,6 +11,7 @@ After initialization, the browser can be controlled using the functions describe
 * zoomOut()
 * visibilityChange()
 * toSVG()
+* findTracks(property, value)
 
 #### loadGenome ####
 
