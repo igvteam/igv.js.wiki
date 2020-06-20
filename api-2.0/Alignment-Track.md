@@ -25,6 +25,7 @@ alignmentRowHeight | Height in pixels of an alignment row when in expanded mode 
 readgroup | Readgroup ID value (tag 'RG').  |
 sort | Initial sort option.  See table b. |
 showSoftClips | Show soft-clipped regions | false
+showMismatches | Highlight alignment bases which do not match the reference | true
 
 #### Paired-end and mate-pair coloring options.
 
