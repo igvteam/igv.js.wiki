@@ -13,6 +13,11 @@ After initialization, the browser can be controlled using the functions describe
 * toSVG()
 * findTracks(property, value)
 
+**_NEW_**
+
+* clearROIs()
+* currentLoci()
+
 #### loadGenome ####
 
 Returns a promise to load a reference genome.  
