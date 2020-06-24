@@ -39,7 +39,7 @@ locus | Initial genomic location(s).  Either a string or an array of strings.  I
 minimumBases | Minimum window size in base pairs when zooming in | 40
 queryParametersSupported | If true support initialization by query parameters. | false
 search | Object defining a web service for supporting search by gene or other annotation.  See object details below.  Optional.   Current a default service is provided for human (hg19, hg38) and mouse (mm10 assemblies. |
-showAllChromosomes | Show all chromosome (sequences) in the pulldown control irrespective of size | false
+showAllChromosomes | Show all chromosome (sequences) in the pulldown control irrespective of size.  Set to false to filter sequences < 1/50 the mean length. | true
 showChromosomeWidget | Show a chromosome (sequence) pulldown control. | true
 showNavigation | Show basic navigation controls (search, zoom in, zoom out). | true
 showSVGButton | Show button that saves browser as SVG file. | false
