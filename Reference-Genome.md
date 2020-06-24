@@ -41,6 +41,7 @@ indexed | Flag indicating if the FASTA is indexed.  Ignored if indexURL is suppl
 tracks | A list of tracks to be loaded with the genome.  See the [tracks](Tracks-2.0) description for details.  _Optional_
 chromosomeOrder | **Release 2.2** A comma delimited string of chromosome names defining the order in the whole genome view and chromosome pulldown selector, if used.   _Optional_
 headers | http headers to include with each request. For example {"foo": "fooValue", "bar": "barValue"} |
+wholeGenomeView | Construct a "whole genome" view from the individual sequences.  This is useful for finished assemblies with a few (< 50) large chromosomes.  Its not useful for assemblies with a single or conversely thousands of sequences.  |  true
 
 ### _genome_ property
 
