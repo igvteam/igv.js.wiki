@@ -5,6 +5,7 @@ After initialization, the browser can be controlled using the functions describe
 * loadGenome(config)
 * loadTrack(config)
 * removeTrackByName(name)
+* removeTrack(track)
 * loadROI(configOrArray)
 * search(locusOrGene)
 * zoomIn()
