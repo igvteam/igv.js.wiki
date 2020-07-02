@@ -44,6 +44,7 @@ showChromosomeWidget | Show a chromosome (sequence) pulldown control. | true
 showNavigation | Show basic navigation controls (search, zoom in, zoom out). | true
 showSVGButton | Show button that saves browser as SVG file. | false
 showRuler | Show a genomic ruler track. | true
+showCenterGuide | Show a pair of vertical lines, or single line when zoomed out, framing the base position at the center of view | false
 trackDefaults |  Embedded object defining default settings for specific track types (see table below). |
 tracks | Array of configuration objects defining tracks initially displayed when app launches. |
 roi | Array of track-like configuration objects defining regions of interest.  These regions will be overlaid on all tracks. |
