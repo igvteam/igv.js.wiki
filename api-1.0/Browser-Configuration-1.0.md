@@ -27,6 +27,12 @@ reference | Object defining reference sequence.  See object details below. |
 showKaryo | If true, show a whole-genome karyotype view. | false
 showNavigation | If true, show basic navigation controls (search, zoom in, zoom out). | true
 showRuler | If true, show a genomic ruler track. | true
+showCenterGuideButton | If true, show center guide toggle button. | true 
+showCenterGuide | If true, show center guide. | true 
+showCursorTrackingGuideButton | If true, show cursor tracking guide toggle button. | true 
+showCursorTrackingGuide | If true, show cursor tracking guide. | true 
+showTrackLabelButton | If true, show track label toggle button. | true 
+showTrackLabels | If true, show track labels. | true 
 tracks | Array of configuration objects defining tracks initially displayed when app launches. |
 trackDefaults |  Embedded object defining default settings for specific track types (see table below). |
 locus | Initial genomic location |
