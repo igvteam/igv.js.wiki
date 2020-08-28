@@ -4,6 +4,8 @@ After initialization, the browser can be controlled using the functions describe
 
 * loadGenome(config)
 * loadTrack(config)
+* loadSessionObject(session)
+* loadSession({url})
 * removeTrackByName(name)
 * removeTrack(track)
 * loadROI(configOrArray)
