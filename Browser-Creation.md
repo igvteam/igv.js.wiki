@@ -64,6 +64,7 @@ tracks | Array of configuration objects defining tracks initially displayed when
 roi | Array of track-like configuration objects defining regions of interest.  These regions will be overlaid on all tracks. |
 oauthToken | oauth access token |
 apiKey | Google API key.  Optional |
+clientId | Google client ID.  Optional.  |
 
 #### _search_ object details
 
