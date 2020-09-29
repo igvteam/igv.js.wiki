@@ -6,7 +6,6 @@
 
 Property  | Description | Default
 ------ | ------- | ------------
-sourceType | One of 'file', 'ga4gh'
 displayMode | Display option.  'COLLAPSED' => show variants only,  'SQUISHED' and 'EXPANDED' => show calls. | 'EXPANDED'
 noCallColor | CSS color for no-calls | "rgb(250, 250, 250)"
 homvarColor | CSS color for homozygous non-reference calls.  | "rgb(17,248,254)"
