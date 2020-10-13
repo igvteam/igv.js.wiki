@@ -13,13 +13,9 @@ autoscale | Autoscale track to maximum value in view |
 autoscaleGroup | Identifier for an autoscale group.  Tracks with the same identifier are autoscaled together. |
 min | Sets the minimum value for the data (y-axis) scale.  Usually zero.  | 0
 max | Sets the  maximum value for the data (y-axis) scale. This value is ignored if autoscale = true | No default |
-color | Track color. |"rgb(150,150,150)"
+color | Track color as as an "rgb(,,,)" string, a hex string, or css color name.  Alternatively a function can be supplied which takes value as a parameter and returns a color. |"rgb(150,150,150)"
 guideLines | Draws a horizontal line for each object in the given array: ```guideLines: [ {color: [color], y: [number], dotted: [bool]} ]```  Note: y value should be between min and max or it will not show.
 
-
-*_Note:_  Color can be specified as a function.  The function will be
-called with a track value, and should return a color string
-as an "rgb(,,,)", hex string, or css color name.*
 
 #### Example
 
