@@ -40,11 +40,12 @@ maxFragmentLength | Maximum expected fragment size.   Pairs with fragment length
 
 Property | Description | Default
 -------- | ----------- | -------
-locus    | Genomic position to perform sort of the form  'chr1:1000' |
-option   | Parameter to sort by.  One of 'NUCLEOTIDE', 'STRAND', 'INSERT_SIZE', 'MATE_CHR', 'MQ', 'TAG' | 
+position    | Genomic position to perform sort of the form  'chr1:1000' |
+option   | Parameter to sort by.  One of 'BASE', 'STRAND', 'INSERT_SIZE', 'MATE_CHR', 'MQ', 'TAG' | 
 tag      | Tag name to sort by.  Include only if option = 'TAG |   
 direction | Sort directions.  ASC = ascending, DESC = descending | "ASC"
 
+_Note: prior to release 2.7.0 position == locus, 'BASE' == 'NUCELOTIDE'_
 
 #### Example - BAM file on Google Cloud Storage
 
@@ -53,10 +54,17 @@ direction | Sort directions.  ASC = ascending, DESC = descending | "ASC"
   type: "alignment",
   format: "bam",
   name: "NA12889",
-  url: "gs://genomics-public-data/platinum-genomes/bam/NA12889_S1.bam",
-  indexURL: "gs://genomics-public-data/platinum-genomes/bam/NA12889_S1.bam.bai",
+  url: "gs://genomics-public-data/platinum-genomes/bam/NA12878_S1.bam",
+  indexURL: "gs://genomics-public-data/platinum-genomes/bam/NA12878_S1.bam.bai",
+  sort: {
+    locus: "chr1:155155358",
+    option": "NUCLEOTIDE",
+    direction: "ASC"
+  }
 }
 ```
+
+
 
 #### Example - [htsget](http://samtools.github.io/hts-specs/htsget.html) resource 
 
