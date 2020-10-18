@@ -58,7 +58,7 @@ _Note: prior to release 2.7.0 position == locus, 'BASE' == 'NUCELOTIDE'_
   url: "gs://genomics-public-data/platinum-genomes/bam/NA12878_S1.bam",
   indexURL: "gs://genomics-public-data/platinum-genomes/bam/NA12878_S1.bam.bai",
   sort: {
-    locus: "chr1",
+    chr: "chr1",
     position: 155155358
     option": "BASE",
     direction: "ASC"
