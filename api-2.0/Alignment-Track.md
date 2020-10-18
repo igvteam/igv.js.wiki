@@ -40,7 +40,8 @@ maxFragmentLength | Maximum expected fragment size.   Pairs with fragment length
 
 Property | Description | Default
 -------- | ----------- | -------
-position    | Genomic position to perform sort of the form  'chr1:1000' |
+chr  | Sequence (chromosome) name  |
+position    | Genomic position (integer) |
 option   | Parameter to sort by.  One of 'BASE', 'STRAND', 'INSERT_SIZE', 'MATE_CHR', 'MQ', 'TAG' | 
 tag      | Tag name to sort by.  Include only if option = 'TAG |   
 direction | Sort directions.  ASC = ascending, DESC = descending | "ASC"
@@ -57,8 +58,9 @@ _Note: prior to release 2.7.0 position == locus, 'BASE' == 'NUCELOTIDE'_
   url: "gs://genomics-public-data/platinum-genomes/bam/NA12878_S1.bam",
   indexURL: "gs://genomics-public-data/platinum-genomes/bam/NA12878_S1.bam.bai",
   sort: {
-    locus: "chr1:155155358",
-    option": "NUCLEOTIDE",
+    locus: "chr1",
+    position: 155155358
+    option": "BASE",
     direction: "ASC"
   }
 }
