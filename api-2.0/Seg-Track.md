@@ -33,7 +33,7 @@ sort | An object specifying initial sort order. Optional See below |
   isLog: true,
   name: "GBM Copy # (TCGA Broad GDAC)",
   sort: {
-     direction: "DESC",
+     direction: "DESC",     // ASC | DESC
      chr : "chr7",
      start: 55174641,
      end: 55175252
