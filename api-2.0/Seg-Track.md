@@ -19,15 +19,25 @@ Property | Type | Description | Default
 -------- | ---- | ----------- | -------
 isLog    | boolean | True if values are  2 * log2(copyNumber / 2). | _computed_
 displayMode | string | One of "EXPANDED", "SQUISHED", or "FILL".  The value affects the sample height (height of each row).  The "FILL" value will result in all samples visible in the track view.  | "EXPANDED"
+sort | An object specifying initial sort order. Optional See below |
+
+
+
 
 ```javascript
 {
   type: "seg",
   format: "seg",
-  url: "https://data.broadinstitute.org/igvdata/test/igv-web/segmented_data_080520.seg.gz",
+  url: "https://s3.amazonaws.com/igv.org.demo/GBM-TP.seg.gz",
   indexed: false,
   isLog: true,
-  name: "GBM Copy # (TCGA Broad GDAC)"
+  name: "GBM Copy # (TCGA Broad GDAC)",
+  sort: {
+     direction: "DESC",
+     chr : "chr7",
+     start: 55174641,
+     end: 55175252
+  }
 }
 
 ```
