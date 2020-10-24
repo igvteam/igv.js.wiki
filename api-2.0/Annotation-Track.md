@@ -26,6 +26,25 @@ nameField | For GFF/GTF file formats.  Name of column 9 property to be used for 
 maxRows | Maximum number of rows of features to display | 500
 searchable | If true, feature names for this track can be searched for.  Use this option with caution, it is memory intensive.  This option should **will not work** with indexed tracks. | false
 filterTypes | Array of gff feature types to filter from display. | ['chromosome, 'gene']
+color | | |
+altColor | | |
+colorBy | | |
+
+
+#### colorBy option
+
+The coloryBy property takes an object specifying the name of the field to color by, and look table of value to color string.  Fields are defined in GFF column 9.
+
+```
+{
+  field: <property name>
+  palette: {
+       value1: "rgb(0,100,0)",
+       value2: "rgb(100,0, 0",
+       ...
+  }
+}
+```
 
 #### Example
 
@@ -43,7 +62,12 @@ filterTypes | Array of gff feature types to filter from display. | ['chromosome,
 
 ```
 
-#### Object
+
+
+
+#### Feature
+
+
 
 ```javascript
 
