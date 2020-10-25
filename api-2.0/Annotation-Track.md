@@ -26,9 +26,8 @@ nameField | For GFF/GTF file formats.  Name of column 9 property to be used for 
 maxRows | Maximum number of rows of features to display | 500
 searchable | If true, feature names for this track can be searched for.  Use this option with caution, it is memory intensive.  This option should **will not work** with indexed tracks. | false
 filterTypes | Array of gff feature types to filter from display. | ['chromosome, 'gene']
-color | | |
-altColor | | |
-colorBy | | |
+color | CSS color value for track features, e.g. "#ff0000" or "rgb(100,0,100)".  |  rgb(0,0,150)
+altColor | If supplied, used for features on negative strand | 
 
 
 #### colorBy option
