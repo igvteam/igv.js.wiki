@@ -65,6 +65,8 @@ roi | Array of track-like configuration objects defining regions of interest.  T
 oauthToken | oauth access token |
 apiKey | Google API key.  Optional |
 clientId | Google client ID.  Optional.  |
+genomeList | An array of genome json objects, or url to an array of genome json objects.  If present genomes can be specified by id with the ```genome``` field above.  This list is added to the igv.js default list unless ```loadDefaultGenomes: false``` |
+loadDefaultGenomes | Boolean indicating whether or not the igv.js default genome list should be loaded.  | true 
 
 #### _search_ object details
 
