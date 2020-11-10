@@ -82,7 +82,7 @@ Remove track(s) whose "name" property matches the given name.
 
 ### removeTrack(track) ###
 
-### loadROI(arrayOfConfigs) ###
+### loadROI(configOrArray) ###
 
 Returns a promise to load an annotation file or array of annotation files to define regions of interest (ROIs).  Regions of interest are overlaid on the genome view across all tracks.  
 
