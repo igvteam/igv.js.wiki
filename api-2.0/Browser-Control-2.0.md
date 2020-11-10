@@ -10,13 +10,15 @@ After initialization, the browser can be controlled using the functions describe
 * removeTrackByName(name)
 * removeTrack(track)
 * loadROI(configOrArray)
+* clearROIs()
 * search(locusOrGene)
 * zoomIn()
 * zoomOut()
-* visibilityChange()
-* toSVG()
 * currentLoci()
-* clearROIs()
+* visibilityChange()
+* toJSON()
+* compressedSession()
+* toSVG()
 * setCustomCursorGuideMouseHandler(mouseHandler)
 
 ### loadGenome ###
@@ -46,7 +48,15 @@ browser.loadGenome(
 }
 ```
 
-### loadTrack ###
+### loadSessionObject(session) ###
+
+Load a session object, also referred to as a browser configuration object.   See [Browser Creation](Browser-Creation) for more details.   Loading a session will clear the current reference genome and all tracks.
+
+### loadSession(url) ###
+
+Load a session by url, which should point to a valid session json object.  The json is a representation of a browser configuration object described in the [Browser Creation](Browser-Creation) section, but does not support parameter values not representable as json such as functions and promises.
+
+### loadTrack() ###
 
 Returns a promise to load and configure a track.
 See the [Tracks page](https://github.com/igvteam/igv.js/wiki/Tracks-2.0) for more detail on configuration options.
@@ -63,19 +73,16 @@ browser.loadTrack({
    // Handle error
 })
  ```
-### loadSessionObject(session) ###
 
-Load a session object, also referred to as a browser configuration object.   See [Browser Creation](Browser-Creation) for more details.   Loading a session will clear the current reference genome and all tracks.
-
-### loadSession(url) ###
-
-Load a session by url, which should point to a valid session json object.  The json is a representation of a browser configuration object described in the [Browser Creation](Browser-Creation) section, but does not support parameter values not representable as json such as functions and promises.
+### findTracks(propertyOrFunction, value) ###
 
 ### removeTrackByName(name)  ###
 
 Remove track(s) whose "name" property matches the given name.  
 
-### loadROI ###
+### removeTrack(track) ###
+
+### loadROI(arrayOfConfigs) ###
 
 Returns a promise to load an annotation file or array of annotation files to define regions of interest (ROIs).  Regions of interest are overlaid on the genome view across all tracks.  
 
@@ -94,8 +101,11 @@ browser.loadROI([
                             color: "rgba(0, 150, 50, 0.25)"
                         }
 ```
+### clearROIs() ###
 
-### search ###
+Remove all regions of interest.
+
+### search(symbol) ###
        
 Search by annotation symbol or locus string.
 
@@ -111,18 +121,25 @@ The search function can also be passed an explicit location,  for example
    browser.search('chr10:1000-2000')
 ```
 
-
-### zoom ###
+### zoomIn() ###
 
 Zoom in by a factor of 2 
 ```
     browser.zoomIn();
 ```
+
+### zoomOut() ###
+
 Zoom out by a factor of 2 
 ```
     browser.zoomOut();
 ```
-### visibilityChange ###
+
+### currentLoci()
+
+Return the current genomic region as a locus string, or multiple regions if in multi-locus view
+
+### visibilityChange() ###
 
 Signal a change in visibility, typically from hidden  (e.g. display:none) to shown  (e.g. display:block).  This is necessary because changes in display attribute do not trigger events.
 ```
@@ -133,19 +150,37 @@ To target a specific igv browser instance
     browser.visibilityChange();
 ```     
 
-### toSVG ###
+### toJSON() ###
+
+Return the current state of the browser as a JSON object.  This object can be loaded with loadSessionObject.
+
+```
+   const json = browser.toJSON();
+
+   browser.loadSessionObject(json)
+
+```
+
+### compressedSession() ###
+
+Return a compressed, encoded, string representing the current browser state.   This string can be used to load the session on any page hosting an igv.js instance with a url of the form
+
+```
+https://myhost/mypage?sessionURL=blob:<compressed session string>
+```
+
+Note to reinstate the session ```queryParametersSupported``` must be set to true in the igv.js configuration.
+
+### toSVG() ###
+
 Convert the browser contents to SVG format. This includes ideogram, ruler, and all tracks. The value returned by this function is a serialized SVG object.
 ```
     browser.toSVG();
 ```
 
-#### renderSVG ####
-Save the browser contents to a file in SVG format. This includes ideogram, ruler, and all tracks.
-```
-    browser.renderSVG();
-```
 
-### setCustomCursorGuideMouseHandler ###
+
+### setCustomCursorGuideMouseHandler(handler) ###
 
 Pass genomic location and mouse location with respect to trackContainer to the provided handler.
 The data is transmitted as the cursor guide is manipulated across the track container.
