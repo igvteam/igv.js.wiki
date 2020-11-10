@@ -9,7 +9,7 @@
     * [Installation](Installation)
     * [Browser Creation](Browser-Creation)
         * [Reference Genome](Reference-Genome)
-    * [Browser Control](Browser-Control-2.0)
+    * [Browser API](Browser-API-2.0)
     * [Tracks](Tracks-2.0)
         * [Annotation](Annotation-Track)
         * [Alignment](Alignment-Track)
