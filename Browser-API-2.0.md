@@ -2,7 +2,7 @@
 
 After initialization, the browser can be controlled using the functions described below. 
 
-* [loadGenome(config)](https://github.com/igvteam/igv.js/wiki/Browser-API-2.0#loadgenome)
+* [loadGenome(config)](#loadgenome)
 * loadSessionObject(session)
 * loadSession({url})
 * loadTrack(config)
