@@ -11,7 +11,7 @@ After initialization, the browser can be controlled using the functions describe
 * [removeTrack(track)](#removetracktrack)
 * [loadROI(configOrArray)](#loadroiconfigorarray)
 * [clearROIs()](#clearrois)
-* [search(locusOrGene)](#searchlocusorgene)
+* [search(symbol)](#searchsymbol)
 * [zoomIn()](#zoomin)
 * [zoomOut()](#zoomout)
 * [currentLoci()](#currentloci)
