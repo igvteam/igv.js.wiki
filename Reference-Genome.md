@@ -1,7 +1,7 @@
 The reference genome must be defined by specifying either the _reference_ object or _genome_ identifier for hosted genomes.
 
 Notes:  
-* IGV supports many references by ID,  see the *Hosted genomes* list at the bottom of this page for the current list.
+* IGV supports a number of references by ID,  see the *Hosted genomes* list at the bottom of this page for the current list.  To use these specify ```genome: <id>``` as noted above, a ```reference``` object is not required.
 * See the helper scripts [here](https://github.com/refinery-platform/get-reference-genomes) for preparing UCSC reference fasta.
 
 ### _reference_ object  (json)
@@ -56,20 +56,6 @@ Genomes in the hosted list below can be specified with their identifier alone in
 ```
 
 **Hosted genomes** 
-*  "hg38"
-*  "hg19"
-*  "hg18"
-*  "mm10"
-*  "gorGor4"
-*  "panTro4"
-*  "panPan2"
-*  "susScr11"
-*  "bosTau8"
-*  "canFam3"
-*  "rn6"
-*  "danRer11"
-*  "danRer10"
-*  "dm6"
-*  "ce11"
-*  "sacCer3"
+
+The current list of pre-defined reference genomes is available [here](https://s3.amazonaws.com/igv.org.genomes/genomes.json)
 
