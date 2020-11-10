@@ -56,10 +56,10 @@ Load a session object, also referred to as a browser configuration object.   See
 
 Load a session by url, which should point to a valid session json object.  The json is a representation of a browser configuration object described in the [Browser Creation](Browser-Creation) section, but does not support parameter values not representable as json such as functions and promises.
 
-### loadTrack() ###
+### loadTrack(config) ###
 
 Returns a promise to load and configure a track.
-See the [Tracks page](https://github.com/igvteam/igv.js/wiki/Tracks-2.0) for more detail on configuration options.
+See the [Tracks page](Tracks-2.0) for more detail on configuration options.
 
 ```
 browser.loadTrack({
