@@ -3,9 +3,10 @@
 After initialization, the browser can be controlled using the functions described below. 
 
 * loadGenome(config)
-* loadTrack(config)
 * loadSessionObject(session)
 * loadSession({url})
+* loadTrack(config)
+* findTracks(propertyOrFunction, value)
 * removeTrackByName(name)
 * removeTrack(track)
 * loadROI(configOrArray)
@@ -14,15 +15,11 @@ After initialization, the browser can be controlled using the functions describe
 * zoomOut()
 * visibilityChange()
 * toSVG()
-* findTracks(propertyOrFunction, value)
 * currentLoci()
-
-**_NEW_**
-
 * clearROIs()
-* currentLoci()
+* setCustomCursorGuideMouseHandler(mouseHandler)
 
-#### loadGenome ####
+### loadGenome ###
 
 Returns a promise to load a reference genome.  
 See the [Reference Genome](https://github.com/igvteam/igv.js/wiki/Reference-Genome) for more detail on configuration options.
@@ -49,7 +46,7 @@ browser.loadGenome(
 }
 ```
 
-#### loadTrack ####
+### loadTrack ###
 
 Returns a promise to load and configure a track.
 See the [Tracks page](https://github.com/igvteam/igv.js/wiki/Tracks-2.0) for more detail on configuration options.
@@ -66,12 +63,19 @@ browser.loadTrack({
    // Handle error
 })
  ```
+### loadSessionObject(session) ###
 
-#### removeTrackByName(name) (> version 2.3.3) ####
+Load a session object, also referred to as a browser configuration object.   See [Browser Creation](Browser-Creation) for more details.   Loading a session will clear the current reference genome and all tracks.
+
+### loadSession(url) ###
+
+Load a session by url, which should point to a valid session json object.  The json is a representation of a browser configuration object described in the [Browser Creation](Browser-Creation) section, but does not support parameter values not representable as json such as functions and promises.
+
+### removeTrackByName(name)  ###
 
 Remove track(s) whose "name" property matches the given name.  
 
-#### loadROI (> version 2.3.3) ####
+### loadROI ###
 
 Returns a promise to load an annotation file or array of annotation files to define regions of interest (ROIs).  Regions of interest are overlaid on the genome view across all tracks.  
 
@@ -91,9 +95,10 @@ browser.loadROI([
                         }
 ```
 
-#### search ####
+### search ###
        
-Search by annotation symbol
+Search by annotation symbol or locus string.
+
 ```
    browser.search('EGFR');
 ```
@@ -107,7 +112,7 @@ The search function can also be passed an explicit location,  for example
 ```
 
 
-#### zoom ####
+### zoom ###
 
 Zoom in by a factor of 2 
 ```
@@ -117,7 +122,7 @@ Zoom out by a factor of 2
 ```
     browser.zoomOut();
 ```
-#### visibilityChange ####
+### visibilityChange ###
 
 Signal a change in visibility, typically from hidden  (e.g. display:none) to shown  (e.g. display:block).  This is necessary because changes in display attribute do not trigger events.
 ```
@@ -127,24 +132,8 @@ To target a specific igv browser instance
 ```
     browser.visibilityChange();
 ```     
-To support integration with the host app the following browser method is provided: 
-```
-   setCustomCursorGuideMouseHandler(mouseHandler)
-```
-#### setCustomCursorGuideMouseHandler ####
 
-Pass genomic location and mouse location with respect to trackContainer to host app.
-The data is transmitted as the cursor guide is manipulated across the track container.
-
-Parameters:
-bp - cursor-guide location. base-pair units.
-start - track start location. base-pair units.
-end - track end location. base-pair units.
-interpolant - cursor-guide location. 0 - 1 units.
-```
-    browser.setCustomCursorGuideMouseHandler(({ bp, start, end, interpolant }) => {  });
-```
-#### toSVG ####
+### toSVG ###
 Convert the browser contents to SVG format. This includes ideogram, ruler, and all tracks. The value returned by this function is a serialized SVG object.
 ```
     browser.toSVG();
@@ -154,4 +143,18 @@ Convert the browser contents to SVG format. This includes ideogram, ruler, and a
 Save the browser contents to a file in SVG format. This includes ideogram, ruler, and all tracks.
 ```
     browser.renderSVG();
+```
+
+### setCustomCursorGuideMouseHandler ###
+
+Pass genomic location and mouse location with respect to trackContainer to the provided handler.
+The data is transmitted as the cursor guide is manipulated across the track container.
+
+Parameters:
+bp - cursor-guide location. base-pair units.
+start - track start location. base-pair units.
+end - track end location. base-pair units.
+interpolant - cursor-guide location. 0 - 1 units.
+```
+    browser.setCustomCursorGuideMouseHandler(({ bp, start, end, interpolant }) => {  });
 ```
