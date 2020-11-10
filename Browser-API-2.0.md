@@ -19,7 +19,7 @@ After initialization, the browser can be controlled using the functions describe
 * [toJSON()](#tojson)
 * [compressedSession()](#compressedsession)
 * [toSVG()](#tosvg)
-* [setCustomCursorGuideMouseHandler(mouseHandler)](#setcustomcursorguideMousehandlermousehandler)
+* [setCustomCursorGuideMouseHandler(handler)](#setcustomcursorguidemousehandlerhandler)
 
 ### loadGenome ###
 
