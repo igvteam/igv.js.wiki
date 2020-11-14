@@ -67,6 +67,7 @@ apiKey | Google API key.  Optional |
 clientId | Google client ID.  Optional.  |
 genomeList | An array of genome json objects, or url to an array of genome json objects.  If present genomes can be specified by id with the ```genome``` field above.  This list is added to the igv.js default list unless ```loadDefaultGenomes: false``` |
 loadDefaultGenomes | Boolean indicating whether or not the igv.js default genome list should be loaded.  | true 
+nucleotideColors | Color table for nucleotides in sequence an bam tracks.  Object with keys "A", "C", "T", "G", and "N" | 
 
 #### _search_ object details
 
