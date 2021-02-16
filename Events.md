@@ -1,4 +1,3 @@
-# Events
 
 IGV provides a simple event system to listen for user interactions.  Event handlers can be attached to the "Browser" object with the ```on``` function
 
