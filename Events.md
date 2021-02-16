@@ -23,7 +23,7 @@ trackorderchanged | Called when the track order changes | ordered array of track
 
 
 
-## Examples
+## Example
 
 ```
 browser.on('locuschange', function (referenceFrame, label) {
@@ -31,14 +31,6 @@ browser.on('locuschange', function (referenceFrame, label) {
                     });
 ```
 
-```
-browser.on('trackclick', function (track, popoverData) {
-
-})
-```
-
-```
-browser.on('trackclick', function (track, popoverData) {
 
 
 ```
