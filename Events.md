@@ -16,6 +16,7 @@ trackdrag | Called repeatedly while the user pans the genome view.  Warning this
 trackdragend | Called upon completion of of a drag (pan) !
 locuschange | Called when the genome locus is changed.  Note, as with trackdrag this event can trigger many calls | referenceFrame (see below)
 trackclick | Called when the user clicks on a feature in a track | popupData (see below)
+trackorderchanged | Called when the track order changes | ordered array of track names
 
 * referenceFrame -- Object specifying the genome range of the current view ```{chr, start, end}```
 * popupData -- Array of properties for feature clicked as name/value pairs ```[{name, value}, {name, value}, ...]```
