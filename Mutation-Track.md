@@ -1,4 +1,3 @@
-# Mutation Track
 
 ```
 type = 'mut'
