@@ -16,7 +16,7 @@ The example below creates an igv browser initialized with the hg19 reference gen
                });
 
 ```
-**NOTE: The global singleton instance "igv.browser" is no longer created in the createBrowser object.  If needed this object can be created as follows. **
+**NOTE: The global singleton instance "igv.browser" is no longer created by the createBrowser function.  If needed this object can be created as follows. **
 
 ```js
 igv.createBrowser(div, options).
@@ -68,6 +68,7 @@ clientId | Google client ID.  Optional.  |
 genomeList | An array of genome json objects, or url to an array of genome json objects.  If present genomes can be specified by id with the ```genome``` field above.  This list is added to the igv.js default list unless ```loadDefaultGenomes: false``` |
 loadDefaultGenomes | Boolean indicating whether or not the igv.js default genome list should be loaded.  | true 
 nucleotideColors | Color table for nucleotides in sequence an bam tracks.  Object with keys "A", "C", "T", "G", and "N" | 
+showSampleNames | Controls display of sample names for track types that support them (VCF with genotypes, SEG, and MUT) |
 
 #### _search_ object details
 

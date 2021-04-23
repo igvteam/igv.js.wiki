@@ -1,7 +1,8 @@
 # Segmented Copy Number Track
 
+```
 type = 'seg'
-format = 'seg'
+```
 
 Displays segmented copy number values as a heatmap, red = amplifications, blue = deletions.
 There are 2 common conventions for values in segmented copy number
