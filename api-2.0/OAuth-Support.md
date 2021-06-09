@@ -45,11 +45,11 @@ function myOauthTokenFn() {
 
 ## Setting the token globally
 
-To set a token for all requests to a particular host or hosts 
+To set a token for all requests to a particular host or hosts (versions 2.8.5 and later) 
 
 ```javascript
 
-igv.oauth.setToken(accessToken, "*foobar*");
+igv.setOauthToken(accessToken, "*foobar*");
 
 ```
 
