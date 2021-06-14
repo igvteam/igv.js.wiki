@@ -68,7 +68,24 @@ _Note: prior to release 2.7.0 position == locus, 'BASE' == 'NUCELOTIDE'_
 
 
 
-#### Example - [htsget](http://samtools.github.io/hts-specs/htsget.html) resource 
+#### Example - [htsget](http://samtools.github.io/hts-specs/htsget.html) resource.
+
+igv.js versions > 2.8.6
+
+```javascript
+{
+   type: 'alignment',
+   sourceType: 'htsget',
+   format: 'bam',
+   url: 'https://htsget.ga4gh.org/reads/',
+   id: 'giab.NA12878.NIST7086.1,
+   name: 'NA12878'
+}
+```
+
+earlier versions
+
+
 
 ```javascript
 {
