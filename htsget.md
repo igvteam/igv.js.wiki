@@ -5,8 +5,7 @@ Note CRAM is not currently supported for htsget.  To configure an alignment trac
 {
    type: 'alignment',
    sourceType: 'htsget',
-   url: 'http://35.196.212.220',
-   endpoint: '/reads/',
+   endpoint: 'http://35.196.212.220/reads/',
    id: 'genomics-public-data/platinum-genomes/bam/NA12877_S1.bam',
    name: 'NA12878'
 }
