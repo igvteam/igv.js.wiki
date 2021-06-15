@@ -90,7 +90,7 @@ or
    sourceType: 'htsget',
    format: 'bam',
    endpoint: 'https://htsget.ga4gh.org/reads/',
-   datasetID: 'giab.NA12878.NIST7086.1',
+   id: 'giab.NA12878.NIST7086.1',
    name: 'NA12878'
 }
 
