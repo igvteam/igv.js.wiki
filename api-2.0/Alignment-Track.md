@@ -77,11 +77,27 @@ igv.js versions > 2.8.6
    type: 'alignment',
    sourceType: 'htsget',
    format: 'bam',
-   url: 'https://htsget.ga4gh.org/reads/',
-   id: 'giab.NA12878.NIST7086.1,
+   url: 'https://htsget.ga4gh.org/reads/giab.NA12878.NIST7086.1',
    name: 'NA12878'
 }
 ```
+
+or
+
+```javascript
+{
+   type: 'alignment',
+   sourceType: 'htsget',
+   format: 'bam',
+   endpoint: 'https://htsget.ga4gh.org/reads/',
+   datasetID: 'giab.NA12878.NIST7086.1',
+   name: 'NA12878'
+}
+
+
+```
+
+
 
 earlier versions
 
