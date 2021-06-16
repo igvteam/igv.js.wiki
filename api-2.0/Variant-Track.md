@@ -34,5 +34,17 @@ expandedCallHeight | Height of genotype call rows in EXPANDED mode | 10
 
  ```
 
+htsget (version 2.9)
 
+
+```javascript
+{
+  type: 'variant',
+  name: 'Variants - NA12878',
+  sourceType: 'htsget',
+  format: "VCF",
+  endpoint: 'https://htsget.ga4gh.org/variants/',
+  id: 'giab.NA12878',
+  height: 50
+}
 ```
