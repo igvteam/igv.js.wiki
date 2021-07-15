@@ -1,4 +1,4 @@
-igv.js supports the [htsget protocol](http://samtools.github.io/hts-specs/htsget.html) for alignments in BAM format, and variants in VCF format (version 2.9).   Note CRAM is not currently supported for htsget.  To configure an alignment track for a htsget endpoint set sourceType to 'htsget', example:
+igv.js supports the [htsget protocol](http://samtools.github.io/hts-specs/htsget.html) for alignments in BAM format, and variants in VCF format (version 2.9).   Note CRAM and BCF formats are not currently supported for htsget.  To configure an alignment track for a htsget server set sourceType to 'htsget', example:
 
 ```
 {
