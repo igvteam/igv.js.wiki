@@ -70,7 +70,7 @@ _Note: prior to release 2.7.0 position == locus, 'BASE' == 'NUCELOTIDE'_
 
 #### Example - [htsget](http://samtools.github.io/hts-specs/htsget.html) resource.
 
-igv.js versions > 2.8.6
+igv.js versions > 2.9.0
 
 ```javascript
 {
@@ -78,38 +78,6 @@ igv.js versions > 2.8.6
    sourceType: 'htsget',
    format: 'bam',
    url: 'https://htsget.ga4gh.org/reads/giab.NA12878.NIST7086.1',
-   name: 'NA12878'
-}
-```
-
-or
-
-```javascript
-{
-   type: 'alignment',
-   sourceType: 'htsget',
-   format: 'bam',
-   endpoint: 'https://htsget.ga4gh.org/reads/',
-   id: 'giab.NA12878.NIST7086.1',
-   name: 'NA12878'
-}
-
-
-```
-
-
-
-earlier versions
-
-
-
-```javascript
-{
-   type: 'alignment',
-   sourceType: 'htsget',
-   url: 'http://35.196.212.220',
-   endpoint: '/reads/',
-   id: 'genomics-public-data/platinum-genomes/bam/NA12877_S1.bam',
    name: 'NA12878'
 }
 ```
