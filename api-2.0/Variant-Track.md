@@ -16,7 +16,7 @@ squishedCallHeight | Height of genotype call rows in SQUISHED mode.  | 1
 expandedCallHeight | Height of genotype call rows in EXPANDED mode | 10
 
 
-#### Example
+#### Tabix indexed file example
 
 
 ```javascript
@@ -34,7 +34,7 @@ expandedCallHeight | Height of genotype call rows in EXPANDED mode | 10
 
  ```
 
-htsget (version 2.9)
+#### htsget example (version 2.9.0)
 
 
 ```javascript
