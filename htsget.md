@@ -17,7 +17,7 @@ To configure a variant track (version 2.9)
   type: 'variant',
   name: 'Variants - NA12878',
   sourceType: 'htsget',
-  format: "VCF",
+  format: 'vcf,
   url: 'https://htsget.ga4gh.org/variants/giab.NA12878',
   height: 50
 }
