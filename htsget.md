@@ -6,8 +6,7 @@ igv.js supports the [htsget protocol](http://samtools.github.io/hts-specs/htsget
   name: 'Alignments - NA12878',
   sourceType: 'htsget',
   format: 'bam',
-  endpoint: 'https://htsget.ga4gh.org/reads/',
-  id: 'giab.NA12878.NIST7086.1'
+  url: 'https://htsget.ga4gh.org/reads/giab.NA12878.NIST7086.1'
 }
 ```
 
@@ -19,8 +18,7 @@ To configure a variant track (version 2.9)
   name: 'Variants - NA12878',
   sourceType: 'htsget',
   format: "VCF",
-  endpoint: 'https://htsget.ga4gh.org/variants/',
-  id: 'giab.NA12878',
+  url: 'https://htsget.ga4gh.org/variants/giab.NA12878',
   height: 50
 }
 ```
