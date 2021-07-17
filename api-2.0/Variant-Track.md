@@ -8,12 +8,24 @@ The variant track displays variant records from "VCF" files or equivalents.
 Property  | Description | Default
 ------ | ------- | ------------
 displayMode | Display option.  'COLLAPSED' => show variants only,  'SQUISHED' and 'EXPANDED' => show calls. | 'EXPANDED'
-noCallColor | CSS color for no-calls | "rgb(250, 250, 250)"
+squishedCallHeight | Height of genotype call rows in SQUISHED mode.  | 1
+expandedCallHeight | Height of genotype call rows in EXPANDED mode | 10
+
+#### Variant color options. (igv.js version 2.9.2)
+
+Property  | Description | Default
+------ | ------- | ------------
+color | Specify a variant color, or function that takes a variant object and returns a color. |
+variantColorBy | Specify an INFO field to color variants by.  Optional, if specified takes precedence over ```color``` property |
+variantColorTable | Color table mapping INFO field values to colors.  Use in conjunction with variantColorBy.  Optional, if not specified a color table will be generated. |
+
+#### Genotype color options
+Property  | Description | Default
+------ | ------- | ------------
+noCallColor | Color for no-calls | "rgb(250, 250, 250)"
 homvarColor | CSS color for homozygous non-reference calls.  | "rgb(17,248,254)"
 hetvarColor | CSS color for heterozygous calls. | "rgb(34,12,253)"
 homrefColor | CSS color for homozygous reference calls. | "rgb(200, 200, 200)"
-squishedCallHeight | Height of genotype call rows in SQUISHED mode.  | 1
-expandedCallHeight | Height of genotype call rows in EXPANDED mode | 10
 
 
 #### Tabix indexed file example
