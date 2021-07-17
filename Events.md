@@ -17,7 +17,7 @@ locuschange | Called when the genome locus is changed.  Note, as with trackdrag 
 trackclick | Called when the user clicks on a feature in a track | popupData (see below)
 trackorderchanged | Called when the track order changes | ordered array of track names
 
-* referenceFrame -- Object specifying the genome range of the current view ```{chr, start, end}```
+* referenceFrame -- Object specifying the genome range of the current view ```{chr, start, end, label}```
 * popupData -- Array of properties for feature clicked as name/value pairs ```[{name, value}, {name, value}, ...]```
 
 
@@ -25,8 +25,8 @@ trackorderchanged | Called when the track order changes | ordered array of track
 ## Example
 
 ```
-browser.on('locuschange', function (referenceFrame, label) {
-                        window.location.replace(HASH_PREFIX + label);
+browser.on('locuschange', function (referenceFrame) {
+                        window.location.replace(HASH_PREFIX + referenceFrame.label);
                     });
 ```
 
