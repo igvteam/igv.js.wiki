@@ -59,3 +59,57 @@ homrefColor | CSS color for homozygous reference calls. | "rgb(200, 200, 200)"
   height: 50
 }
 ```
+
+#### Variant color options. (igv.js 2.9.2)
+
+##### Color-by info field with color table
+
+```javascript
+{
+    url: "https://s3.amazonaws.com/igv.org.demo/nstd186.GRCh38.variant_call.vcf.gz",
+    indexURL: "https://s3.amazonaws.com/igv.org.demo/nstd186.GRCh38.variant_call.vcf.gz.tbi",
+    name: "Color by table, SVTYPE",
+    visibilityWindow: -1,
+    colorBy: "SVTYPE",
+    colorTable: {
+        "DEL": "#ff2101",
+        "INS": "#001888",
+        "DUP": "#028401",
+        "INV": "#008688",
+        "CNV": "#8931ff",
+        "BND": "#891100",
+        "*": "#002eff"
+     }
+}
+
+```
+
+##### Color-by function.  NOTE: functions cannot be saved in session files.
+
+```javascript
+{
+    url: "https://s3.amazonaws.com/igv.org.demo/nstd186.GRCh38.variant_call.vcf.gz",
+    indexURL: "https://s3.amazonaws.com/igv.org.demo/nstd186.GRCh38.variant_call.vcf.gz.tbi",
+    name: "Color by function, SVTYPE",
+    visibilityWindow: -1,
+    color: function (variant) {
+        const svtype = variant.info["SVTYPE"];
+        switch (svtype) {
+            case 'DEL':
+                return "#ff2101";
+            case 'INS':
+                return "#001888";
+            case 'DUP':
+                return "#028401";
+            case 'INV':
+                return "#008688";
+            case 'CNV':
+                return "#8931ff";
+            case 'BND':
+                return "#891100";
+             default:
+                return "#002eff";
+         }
+     }
+}
+```
