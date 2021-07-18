@@ -1,4 +1,3 @@
-# Variant Track
 
 The variant track displays variant records from "VCF" files or equivalents. 
 
