@@ -16,8 +16,8 @@ expandedCallHeight | Height of genotype call rows in EXPANDED mode | 10
 Property  | Description | Default
 ------ | ------- | ------------
 color | Specify a variant color, or function that takes a variant object and returns a color. |
-variantColorBy | Specify an INFO field to color variants by.  Optional, if specified takes precedence over ```color``` property |
-variantColorTable | Color table mapping INFO field values to colors.  Use in conjunction with variantColorBy.  Optional, if not specified a color table will be generated. |
+colorBy | Specify an INFO field to color variants by.  Optional, if specified takes precedence over ```color``` property |
+colorTable | Color table mapping INFO field values to colors.  Use in conjunction with colorBy.  Optional, if not specified a color table will be generated. |
 
 #### Genotype color options
 Property  | Description | Default
