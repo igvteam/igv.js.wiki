@@ -11,7 +11,7 @@ Property  | Description | Default
 min | Sets the minimum value for the data (y-axis) scale.    | 0
 max | Sets the  maximum value for the data (y-axis) scale.  | 25 for p-value (-log10(pvalue)),  1 for posterior probability |
 format | File format, either "bed" or "gwas" | 
-posteriorProbability | If true values are interpreted as probabilities.  By default values are treated as p-values and plotted as -log10(P-value). | false
+posteriorProbability | If true values are interpreted as probabilities with a range 0-1.  By default values are treated as p-values and plotted as -log10(P-value). | false
 dotSize | Diameter of dots in pixels | 3
 columns | For ```gwas``` format only.  Declaration of column number for chromosome, position, and value. Optional, if specified all must be provided.  See example below. | |
 
