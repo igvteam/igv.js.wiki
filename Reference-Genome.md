@@ -39,7 +39,7 @@ cytobandURL | URL to a cytoband ideogram file in UCSC format.  _Optional_  |
 aliasURL | URL to a tab-delimited file defining aliases for chromosome names  (e.g. "1" <-> "chr1",  "MT" <-> "chrM", etc).  File should have 1 line per chromosome with all names for the chromosome listed, in arbitrary order.   _Optional_ |
 indexed | Flag indicating if the FASTA is indexed.  Ignored if indexURL is supplied.  The primary purpose of this property is to indicate that the fasta is not indexed.  _Optional_ |
 tracks | A list of tracks to be loaded with the genome.  See the [tracks](Tracks-2.0) description for details.  _Optional_
-chromosomeOrder | **Release 2.2** A comma delimited string of chromosome names defining the order in the whole genome view and chromosome pulldown selector, if used.   _Optional_
+chromosomeOrder | **Release 2.2** An array of chromosome names defining the order in the whole genome view and chromosome pulldown selector, if used.   _Optional_
 headers | http headers to include with each request. For example {"foo": "fooValue", "bar": "barValue"} |
 wholeGenomeView | Construct a "whole genome" view from the individual sequences.  This is useful for finished assemblies with a few (< 50) large chromosomes.  Its not useful for assemblies with a single or conversely thousands of sequences.  |  true
 
