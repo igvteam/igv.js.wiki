@@ -121,6 +121,8 @@ The search function can also be passed an explicit location,  for example
    browser.search('chr10:1000-2000')
 ```
 
+This function returns ```true``` if the symbol was found, ```false``` otherwise.
+
 ### zoomIn() ###
 
 Zoom in by a factor of 2 
