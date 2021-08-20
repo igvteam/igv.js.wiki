@@ -10,7 +10,7 @@ browser.on(event, handler)
 
 Event type | Description | Data
 -----      | ---- | -----
-trackremoved | Called when one or more tracks are removed, either by the user or through the API | Array of track objects removed
+trackremoved | Called when one or more tracks are removed, either by the user or through the API.  See [track-reorder.html](https://github.com/igvteam/igv.js/blob/master/examples/events/track-reorder.html). | Array of track objects removed
 trackdrag | Called repeatedly while the user pans the genome view.  Warning this event can trigger many calls | 
 trackdragend | Called upon completion of of a drag (pan) !
 locuschange | Called when the genome locus is changed.  Note, as with trackdrag this event can trigger many calls.  See [locus-change.html](https://github.com/igvteam/igv.js/blob/master/examples/events/locus-change.html)  | referenceFrame (see below). 
