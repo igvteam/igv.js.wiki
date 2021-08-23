@@ -56,7 +56,7 @@ search | Object defining a web service for supporting search by gene or other an
 showAllChromosomes | Show all chromosome (sequences) in the pulldown control irrespective of size.  Set to false to filter sequences < 1/50 the mean length. | true
 showChromosomeWidget | Show a chromosome (sequence) pulldown control. | true
 showNavigation | Show basic navigation controls (search, zoom in, zoom out). | true
-showSVGButton | Show button that saves browser as SVG file. | false
+showSVGButton | Show button that saves browser as SVG file. | true
 showRuler | Show a genomic ruler track. | true
 showCenterGuide | Show a pair of vertical lines, or single line when zoomed out, framing the base position at the center of view | false
 trackDefaults |  Embedded object defining default settings for specific track types (see table below). |
