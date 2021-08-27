@@ -18,7 +18,7 @@
         * [Segmented Copy Number](Seg-Track)
         * [Splice Junctions](Splice-Junctions)
         * [GWAS](GWAS)
-        * [Interaction](Interaction)
+        * [Interact](Interact)
         * [Mutation](Mutation-Track)
     * [Regions of Interest](Regions-of-Interest)
     * [Oauth Support](OAuth-Support)
