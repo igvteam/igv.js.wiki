@@ -4,13 +4,19 @@ Tracks in igv.js are categorized by type.  Each type is designed to display a
 particular class of genomic data, such as read alignments or annotations.
 Current track types include:
 
-Track Type | Description | Associated File Types
+Track Type | Description | Associated File Formats
 ---------|-------------|----------
-[annotation](Annotation-Track) | For displaying non-quantitative genome annotations such as genes. This is the most generic track type. | bed, gff, gff3, gtf, bedpe, and others
-[wig](Wig-Track) | For displaying quantitative genomic data, such as ChIP peaks and alignment coverage. | wig, bigWig, bedGraph
-[alignment](Alignment-Track) | For displaying read alignments. | bam
-[variant](Variant-Track) | For displaying genome variants. | vcf
-[seg](Seg-Track) | For displaying segmented copy number data. | seg
+[annotation](Annotation-Track) | Non-quantitative genome annotations such as genes. This is the most generic track type. | bed, gff, gff3, gtf, bedpe, and others
+[wig](Wig-Track) | Quantitative genomic data, such as ChIP peaks and alignment coverage. | wig, bigWig, bedGraph
+[alignment](Alignment-Track) | Sequencing ead alignments. | bam, cram
+[variant](Variant-Track) | Genomic variants. | vcf
+[seg](Seg-Track) | Segmented copy number data. | seg
+mut | Mutation data, primarily from cancer studies. | [maf](https://docs.gdc.cancer.gov/Data/File_Formats/MAF_Format/), mut
+interact | Arcs representing associations or interactions between 2 genomic loci.  | bedpe, [interact](https://genome.ucsc.edu/goldenPath/help/interact.html), bigInteract
+gwas | Genome wide association data (manhattan plots) | [gwas](https://software.broadinstitute.org/software/igv/GWAS), bed
+arc | RNA structure | [bp](), bed
+gcnv | | bed
+spliceJunctions | RNA splice junctions | bed
 
 ### Configuring Tracks ###
 
