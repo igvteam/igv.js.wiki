@@ -12,9 +12,9 @@ Track Type | Description | Associated File Formats
 [variant](Variant-Track) | Genomic variants. | vcf
 [seg](Seg-Track) | Segmented copy number data. | seg
 mut | Mutation data, primarily from cancer studies. | [maf](https://docs.gdc.cancer.gov/Data/File_Formats/MAF_Format/), mut
-interact | Arcs representing associations or interactions between 2 genomic loci.  | bedpe, [interact](https://genome.ucsc.edu/goldenPath/help/interact.html), bigInteract
+[interact](https://github.com/igvteam/igv.js/wiki/Interact) | Arcs representing associations or interactions between 2 genomic loci.  | bedpe, [interact](https://genome.ucsc.edu/goldenPath/help/interact.html), bigInteract
 gwas | Genome wide association data (manhattan plots) | [gwas](https://software.broadinstitute.org/software/igv/GWAS), bed
-arc | RNA structure | [bp](), bed
+arc | RNA secondary structure | [bp](https://software.broadinstitute.org/software/igv/RNAsecStructure), [bed](https://software.broadinstitute.org/software/igv/node/284)
 [spliceJunctions](https://github.com/igvteam/igv.js/wiki/Splice-Junctions) | RNA splice junctions | bed
 
 ### Configuring Tracks ###
