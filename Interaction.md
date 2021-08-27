@@ -1,8 +1,10 @@
-# Interaction Track  (bedpe)
+# Interact Track  
 
-_**New in version 1.5.0**_
+type = 'interact'
 
-type = 'interaction'
+#### File formats
+
+bedpe, interact, bigInteract
 
 #### Options
 
