@@ -1,6 +1,7 @@
 # Splice Junctions Track
 
-type = 'spliceJunctions'
+type = 'junction'
+
 format = 'bed'
 
 The source file for this track is a .bed file (or .bed.gz with a .tbi tabix index).
