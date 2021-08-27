@@ -15,8 +15,7 @@ mut | Mutation data, primarily from cancer studies. | [maf](https://docs.gdc.can
 interact | Arcs representing associations or interactions between 2 genomic loci.  | bedpe, [interact](https://genome.ucsc.edu/goldenPath/help/interact.html), bigInteract
 gwas | Genome wide association data (manhattan plots) | [gwas](https://software.broadinstitute.org/software/igv/GWAS), bed
 arc | RNA structure | [bp](), bed
-gcnv | | bed
-spliceJunctions | RNA splice junctions | bed
+[spliceJunctions](https://github.com/igvteam/igv.js/wiki/Splice-Junctions) | RNA splice junctions | bed
 
 ### Configuring Tracks ###
 
