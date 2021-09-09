@@ -40,12 +40,12 @@ aliasURL | URL to a tab-delimited file defining aliases for chromosome names  (e
 indexed | Flag indicating if the FASTA is indexed.  Ignored if indexURL is supplied.  The primary purpose of this property is to indicate that the fasta is not indexed.  _Optional_ |
 tracks | A list of tracks to be loaded with the genome.  See the [tracks](Tracks-2.0) description for details.  _Optional_
 chromosomeOrder | **Release 2.2** An array of chromosome names defining the order in the whole genome view and chromosome pulldown selector, if used.   _Optional_
-headers | http headers to include with each request. For example {"foo": "fooValue", "bar": "barValue"} |
-wholeGenomeView | Construct a "whole genome" view from the individual sequences.  This is useful for finished assemblies with a few (< 50) large chromosomes.  Its not useful for assemblies with a single or conversely thousands of sequences.  |  true
+headers | http headers to include with each request. For example {"authorization": "bearer: token"}.  _Optional_ |
+wholeGenomeView | Construct a "whole genome" view from the individual sequences.  This is useful for finished assemblies with a few (< 50) large chromosomes.  Its not useful for assemblies with a single or conversely thousands of sequences. _Optional_ |  true
 
 ### _genome_ property
 
-Genomes in the hosted list below can be specified with their identifier alone in the "genome" property.  For example
+Genomes in the hosted list below can be specified by identifier with the genome property, in lieu of a reference object.  For example
  
 ``` javascript
 {
