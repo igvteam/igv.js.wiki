@@ -36,7 +36,7 @@ colorTable | Used in conjunction with colorBy property.  Maps attribute values t
 
 #### colorBy example
 
-The coloryBy property takes an object specifying the name of the field to color by, and look table of value to color string.  Fields are defined in GFF column 9.
+The ```coloryBy``` property takes an object specifying the name of the field to color by, used in conjunction with the ```colorTable``` property.  Fields are defined in GFF column 9.
 
 ```
 {
