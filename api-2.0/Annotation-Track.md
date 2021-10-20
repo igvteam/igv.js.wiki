@@ -27,6 +27,7 @@ squishedRowHeight | Height of each row of features in "SQUISHED" mode | 15
 nameField | For GFF/GTF file formats.  Name of column 9 property to be used for feature label. | 
 maxRows | Maximum number of rows of features to display | 500
 searchable | If true, feature names for this track can be searched for.  Use this option with caution, it is memory intensive.  This option **will not work** with indexed tracks. | false
+searchableFields | For use with the ```searchable``` option in conjunction with GFF files.  An array of field (column 9) names to be included in feature searches.  When searching for feature attributes spaces need to be escaped with a "+" sign or percent encoded ("%20). |
 filterTypes | Array of gff feature types to filter from display. | ['chromosome, 'gene']
 color | CSS color value for track features, e.g. "#ff0000" or "rgb(100,0,100)".  |  rgb(0,0,150)
 altColor | If supplied, used for features on negative strand | 
