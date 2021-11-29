@@ -4,6 +4,7 @@ IGV provides a simple event system to listen for user interactions.  Event handl
 
 ```
 browser.on(event, handler)
+browser.off(event)
 ```
 * event (String) - the event type, see below
 * handler (function) - handler function for the event.  The function may be passed data as described below
