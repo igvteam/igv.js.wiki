@@ -1,3 +1,4 @@
+# Browser events
 
 IGV provides a simple event system to listen for user interactions.  Event handlers can be attached to the "Browser" object with the ```on``` function
 
@@ -48,5 +49,28 @@ browser.on('locuschange', function (referenceFrame) {
 ```
 
 
+# Track events
+
+## _Experimental -- not released and subject to change or removal_
 
 ```
+track.on(event, handler)
+```
+
+* event (String) - the event type, see below
+* handler (function) - handler function for the event.  The function may be passed data as described below
+
+
+
+Event type | Description | Data
+-----      | ---- | -----
+action | Triggered on an explicit user action, usually from a menu.  Only a subset of actions are supported, see table below.  | See user action table below |
+
+
+
+
+#### User actions
+
+Action | Description | Data
+-----      | ---- | -----
+
