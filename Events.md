@@ -73,4 +73,7 @@ action | Triggered on an explicit user action, usually from a menu.  Only a subs
 
 Action | Description | Data
 -----      | ---- | -----
+sort | Sort track data.  Supported by _alignment_ and _seg_ tracks, no-op for other track types | sortObject
+setcolor | Set the track color | color-string (e.g. ```rgb(0,0,150)```
+setAltColor | Set the "alt" color.  Interpretation of alt color depends on the track type.  | color-string
 
