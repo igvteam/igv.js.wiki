@@ -33,7 +33,7 @@ Property | Description | Default
 -------- | ----------- | -------
 pairOrientation | Expected orientation of pairs, one of ff, fr, or rf.  | Computed from data
 minFragmentLength | Minimum expected fragment size.  Pairs below this size are optionally color-coded | Computed (fragment length - 3 * standard deviation)
-maxFragmentLength | Maximum expected fragment size.   Pairs with fragment length > this value are optionally color-coded | Computed (mean fragment length + 3 * standard devation)
+maxFragmentLength | Maximum expected fragment size.   Pairs with fragment length > this value are optionally color-coded | Computed (mean fragment length + 3 * standard deviation)
 
 
 #### b) Sort option
