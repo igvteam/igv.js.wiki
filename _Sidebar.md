@@ -20,6 +20,7 @@
         * [GWAS](GWAS)
         * [Interact](Interact)
         * [Mutation](Mutation-Track)
+        * [Merged](Merged)
     * [Regions of Interest](Regions-of-Interest)
     * [Oauth Support](OAuth-Support)
     * [Query Parameters](Query-Parameters)
