@@ -59,6 +59,7 @@ showNavigation | Show basic navigation controls (search, zoom in, zoom out). | t
 showSVGButton | Show button that saves browser as SVG file. | true
 showRuler | Show a genomic ruler track. | true
 showCenterGuide | Show a pair of vertical lines, or single line when zoomed out, framing the base position at the center of view | false
+showCursorTrackGuide | Show a vertical line that follows the cursor | false
 trackDefaults |  Embedded object defining default settings for specific track types (see table below). |
 tracks | Array of configuration objects defining tracks initially displayed when app launches. |
 roi | Array of track-like configuration objects defining regions of interest.  These regions will be overlaid on all tracks. |
