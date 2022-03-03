@@ -1,15 +1,29 @@
-The reference genome must be defined by specifying either the _reference_ object or _genome_ identifier for hosted genomes.
+The reference genome must be defined by specifying either the _reference_ object or _genome_ identifier for hosted genomes.  These are mutually exclusive options, do not specify both.
 
-Notes:  
-* IGV supports a number of references by ID,  see [genomes.json](https://s3.amazonaws.com/igv.org.genomes/genomes.json)
- for the current list.  To use these specify ```genome: <id>``` as noted below, a ```reference``` object is not required.
-* See the helper scripts [here](https://github.com/refinery-platform/get-reference-genomes) for preparing UCSC reference fasta.
+### _genome_ property
 
-### _reference_ object  (json)
+igv.js supports a number of genome references,  see [genomes.json](https://s3.amazonaws.com/igv.org.genomes/genomes.json)
+for the current list.  To use these specify ```genome: <id>``` as noted below, a ```reference``` object is not required.
+
+Genomes in the hosted list below can be specified by identifier with the genome property, in lieu of a reference object.  For example
+ 
+``` javascript
+{
+  ...
+  genome: "hg19",
+  ...
+}
+```
+
+
+### _reference_ object 
+
+To define or customize a reference genome the reference property can be used.  
+
 #### example
 
 ```javascript
-{
+reference: {
     "id": "hg38",
     "name": "Human (GRCh38/hg38)",
     "fastaURL": "https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa",
@@ -44,19 +58,5 @@ chromosomeOrder | **Release 2.2** An array of chromosome names defining the orde
 headers | http headers to include with each request. For example {"authorization": "bearer: token"}.  _Optional_ |
 wholeGenomeView | Construct a "whole genome" view from the individual sequences.  This is useful for finished assemblies with a few (< 50) large chromosomes.  Its not useful for assemblies with a single or conversely thousands of sequences. _Optional_ |  true
 
-### _genome_ property
 
-Genomes in the hosted list below can be specified by identifier with the genome property, in lieu of a reference object.  For example
- 
-``` javascript
-{
-  ...
-  genome: "hg19",
-  ...
-}
-```
-
-**Hosted genomes** 
-
-The current list of pre-defined reference genomes is available [here](https://s3.amazonaws.com/igv.org.genomes/genomes.json)
 
