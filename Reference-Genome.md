@@ -3,9 +3,7 @@ The reference genome must be defined by specifying either the _reference_ object
 ### _genome_ property
 
 igv.js supports a number of genome references,  see [genomes.json](https://s3.amazonaws.com/igv.org.genomes/genomes.json)
-for the current list.  To use these specify ```genome: <id>``` as noted below, a ```reference``` object is not required.
-
-Genomes in the hosted list below can be specified by identifier with the genome property, in lieu of a reference object.  For example
+for the current list. 
  
 ``` javascript
 {
@@ -23,7 +21,11 @@ To define or customize a reference genome the reference property can be used.
 #### example
 
 ```javascript
-reference: {
+
+{
+  ...
+
+  reference: {
     "id": "hg38",
     "name": "Human (GRCh38/hg38)",
     "fastaURL": "https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa",
@@ -38,6 +40,9 @@ reference: {
       }
     ]
   }
+  ...
+
+}
 ```
 
 #### details
