@@ -31,7 +31,7 @@ showMismatches | Highlight alignment bases which do not match the reference | tr
 
 Property | Description | Default
 -------- | ----------- | -------
-pairOrientation | Expected orientation of pairs, one of ff, fr, or rf.  | Computed from data
+pairOrientation | Expected orientation of pairs, one of ff, fr, or rf.  | Computed
 minTLEN | Minimum expected absolute "TLEN" value.  Pairs below this value are colored blue if colorBy == "tlen" or "unexpectedPair" | 
 maxTLEN | Maximum expected absolute "TLEN" value.   Pairs above this value are colored red if colorBy == "tlen" or "unexpectedPair" | Computed
 minPercentile 
