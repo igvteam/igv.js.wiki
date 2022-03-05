@@ -16,7 +16,7 @@ insertionColor | Color of marker for insertions |  rgb(138, 94, 161)
 negStrandColor | Color of alignment on negative strand.  Applicable if colorBy = "strand" | rgba(150, 150, 230, 0.75)
 posStrandColor  | Color of alignment or position strand.  Applicable if colorBy = "strand" | rgba(230, 150, 150, 0.75)
 pairConnectorColor | Color of connector line between read pairs ("view as pairs" mode).  Optional. | alignment color
-colorBy | Alignment color option:  one of "none", "strand", "firstOfPairStrand", or "tag". Specify tag with colorByTag | "none"
+colorBy | Alignment color option:  one of "none", "strand", "firstOfPairStrand", "pairOrientation", "tlen", "unexpectedPair", or "tag".  If colorBy = "tag" specify tag with colorByTag | "unexpectedPair"
 colorByTag | Specific tag to color alignment by.  |
 bamColorTag | Specifies a special tag that explicitly encodes an r,g,b color value.  Default value is "YC".  If "YC" does not encode an r,g,b color value set bamColorTag to null.  Must also set "colorBy" to "tag" to enable this option.  | "YC"
 samplingWindowSize | Window (bucket) size for alignment downsampling in base pairs | 100
