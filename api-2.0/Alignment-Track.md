@@ -32,9 +32,12 @@ showMismatches | Highlight alignment bases which do not match the reference | tr
 Property | Description | Default
 -------- | ----------- | -------
 pairOrientation | Expected orientation of pairs, one of ff, fr, or rf.  | Computed from data
-minFragmentLength | Minimum expected fragment size.  Pairs below this size are optionally color-coded | Computed (fragment length - 3 * standard deviation)
-maxFragmentLength | Maximum expected fragment size.   Pairs with fragment length > this value are optionally color-coded | Computed (mean fragment length + 3 * standard deviation)
+minTLEN | Minimum expected absolute "TLEN" value.  Pairs below this value are colored blue if colorBy == "tlen" or "unexpectedPair" | 
+maxTLEN | Maximum expected absolute "TLEN" value.   Pairs above this value are colored red if colorBy == "tlen" or "unexpectedPair" | Computed
+minPercentile 
+minPercentile | The 
 
+**Note on TLEN:** This refers to column 9 of an alignment record from the SAM specification. It has variously been called "template length", "insert size", and "fragment length". There is no agreement on a precise definition, and aligner interpretations differ, but generally it can be thought of as the distance between start and end of an aligned pair.   Pairs with TLEN outside the expected range can be indicative of a deletion, or more rarely and insertion.
 
 #### b) Sort option
 
