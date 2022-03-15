@@ -17,6 +17,7 @@ color | Track color as as an "rgb(,,,)" string, a hex string, or css color name.
 altColor | If supplied, used for negative values.  See description of color field above. ||
 guideLines | Draws a horizontal line for each object in the given array: ```guideLines: [ {color: [color], y: [number], dotted: [bool]} ]```  Note: y value should be between min and max or it will not show.
 graphType | Type of graph, either "bar" or "points" | bar
+flipAxis | If true, track is drawn "upside down" with zero at top | false
 
 
 #### Example
