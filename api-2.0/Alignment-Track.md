@@ -6,7 +6,7 @@ type = 'alignment'
 
 Property  | Description | Default
 ------ | ------- | ------------
-viewAsPairs | If true, paired reads are drawn as a single alignment.  | false
+viewAsPairs | If true, paired reads are drawn connected with a line.  | false
 pairsSupported | If false, mate information in paired reads is ignored during downsampling and the 'View as Pairs' option is removed from the alignment track menu. | true
 coverageColor | Color of coverage track | rgb(150, 150, 150)
 color | Default color of alignment blocks | rgb(170, 170, 170)
