@@ -30,9 +30,7 @@ open initially in "expanded" mode.
       name: "Genes",
       type: "annotation",
       format: "bed",
-      sourceType: "file",
-      url: "//igv.broadinstitute.org/annotations/hg19/genes/gencode.v18.collapsed.bed",
-      indexURL: "//igv.broadinstitute.org/annotations/hg19/genes/gencode.v18.collapsed.bed.idx",
+      url: "<url to your bed file>",
       displayMode: "EXPANDED"
     }
 ``` 
