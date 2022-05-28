@@ -76,6 +76,25 @@ browser.loadTrack({
 
 ### findTracks(propertyOrFunction, value) ###
 
+```
+            console.log("Find tracks by ID 'T2':");
+            const tracksById = browser.findTracks("id", "T2");
+            for(let t of tracksById) {
+                console.log(`  id=${t.id}   name=${t.name}`);
+            }
+
+            console.log("Find tracks by type 'wig'");
+            const tracksByType = browser.findTracks("type", "wig");
+            for(let t of tracksByType) {
+                console.log(`  id=${t.id}   name=${t.name}`);
+            }
+
+            console.log("Find tracks by function function(track) {return track.name && track.name.startsWith('GM128')}");
+            const tracksByFunction = browser.findTracks(function(track) {
+                return track.name && track.name.startsWith('GM128');
+            });
+```
+
 ### removeTrackByName(name)  ###
 
 Remove track(s) whose "name" property matches the given name.  
