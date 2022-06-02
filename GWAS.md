@@ -36,7 +36,7 @@ This is a flexible tab-delimited format.  Any number of columns are supported bu
    type: "gwas",
    format: "gwas",
    name: "GWAS sample",
-   url: "https://www.dropbox.com/s/7ex70zwt1o4n8d8/gwas_sample.tsv.gz?dl=0",
+   url: "https://s3.amazonaws.com/igv.org.demo/gwas_sample.tsv.gz",
    indexed: false,
    columns: {
       chromosome: 12,
