@@ -6,6 +6,8 @@ type = 'alignment'
 
 Property  | Description | Default
 ------ | ------- | ------------
+showCoverage | Show coverage depth track. | true
+showAlignments | Show individual alignments. | true
 viewAsPairs | If true, paired reads are drawn connected with a line.  | false
 pairsSupported | If false, mate information in paired reads is ignored during downsampling and the 'View as Pairs' option is removed from the alignment track menu. | true
 coverageColor | Color of coverage track | rgb(150, 150, 150)
