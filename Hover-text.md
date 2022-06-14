@@ -1,6 +1,6 @@
 Customizing Hover Text
 
-igv.js version 2.13.0 and later implements mouseover hover text for many feature track types.   
+igv.js version 2.13.0 and later implements mouseover hover text for many feature track types.   This text can be customized as described below.  Note that hover text is used in the "title" HTML attribute, and must be a plain string.  HTML or other markup is not supported.
 
 * Track configuration
 
