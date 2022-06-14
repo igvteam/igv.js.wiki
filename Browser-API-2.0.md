@@ -11,6 +11,7 @@ After initialization, the browser can be controlled using the functions describe
 * [removeTrack(track)](#removetracktrack)
 * [loadROI(configOrArray)](#loadroiconfigorarray)
 * [clearROIs()](#clearrois)
+* [getUserDefinedROIs()](#getuserdefinedrois)
 * [search(symbol)](#searchsymbol)
 * [zoomIn()](#zoomin)
 * [zoomOut()](#zoomout)
@@ -123,6 +124,10 @@ browser.loadROI([
 ### clearROIs() ###
 
 Remove all regions of interest.
+
+### getUserDefinedROIs() ###
+
+Returns a promise to return an array of user defined features.
 
 ### search(symbol) ###
        
