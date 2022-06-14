@@ -19,4 +19,3 @@ Track configuration
 
 
 
-User override --  hoverText(feature)
