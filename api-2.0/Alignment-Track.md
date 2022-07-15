@@ -27,7 +27,12 @@ alignmentRowHeight | Height in pixels of an alignment row when in expanded mode 
 readgroup | Readgroup ID value (tag 'RG').  |
 sort | Initial sort option.  See table b. |
 showSoftClips | Show soft-clipped regions | false
-showMismatches | Highlight alignment bases which do not match the reference | true
+showMismatches | Highlight alignment bases which do not match the reference. | true
+showInsertionText | Show number of bases for insertions inline when zoomed in. | false
+insertionTextColor | Color for insertion count text.  | white
+showDeletionText | Show number of bases deleted inline when zoomed in. | false
+deletionTextColor | Color for deletion count text. | black
+
 
 #### Paired-end and mate-pair coloring options.
 
