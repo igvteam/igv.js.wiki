@@ -2,8 +2,8 @@
 
 A Region of Interest (ROI) is a specified genomic extent that can be configured to highlight a region displayed in the browser in one of two ways:
 
-1. A **track** is configured with one or more ROIs that highlight regions in the track.
-2. One or more ROIs are positioned **globally** atop all tracks and highlight genomic extents across all tracks.
+1. A **track** is configured with one or more ROI sets to highlight regions in the track.
+2. The IGV **browser** is configured with one or more ROI sets  to highlight regions across all tracks.
 
 An ROI appears visually as a translucent color overlay. It is configured using an `roi` property either (1) on the `track` property of the browser configuration, or (2) on the browser configuration. The `roi` property refers to an array of objects, each of which specifies a set of ROIs. Each object (set) is in a format identical to the annotation track configuration object format.
 
