@@ -11,9 +11,9 @@ An ROI appears visually as a translucent color overlay. It is configured using a
 
 The following example defines both global and track-specific ROI sets.  Full example is available here [examples/roi/roi.html](https://github.com/igv.js/examples/roi/roi.html)
 
-* An `roi` property on the configuration specifies an array of two global ROI sets. The first set derives its ROIs from a URL, the send set from a feature list.
+* An ```roi``` property on the configuration specifies an array of two global ROI sets. The first set derives its ROIs from a URL, the send set from a feature list.
 
-* An 'roi' property on a track configuration specifies a track-specific ROI set.
+* An ```roi``` property on a track configuration specifies a track-specific ROI set.
 
 * ROI sets can be defined from either 
     * features in an annotation file, such as a BED or GFF file, or
