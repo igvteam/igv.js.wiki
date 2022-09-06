@@ -145,6 +145,12 @@ The search function can also be passed an explicit location,  for example
    browser.search('chr10:1000-2000')
 ```
 
+Multiple loci can be passed as a space delimited list.  This will result in a multi-locus view.
+
+```
+browser.search('chr10:1000-2000' 'EGFR')
+```
+
 This function returns ```true``` if the symbol was found, ```false``` otherwise.
 
 ### zoomIn() ###
