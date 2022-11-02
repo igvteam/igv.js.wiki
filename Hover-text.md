@@ -10,13 +10,13 @@ igv.js version 2.13.0 and later implements mouseover hover text for many track t
 
 * TrackBase subclasses
 
+
+
     * Implement the function ```hoverText(feature)``` -- return hover text for the provided feature. 
 
 
 
-* ```hoverTextFields``` -- Array of string fields, which can be the name of a feature property ("hasOwnProperty"),  or attribute (e.g. from GFF column 9)
 
-* ```hoverText(feature)``` -- Function, takes a feature and returns hover text for that feature.   This will override (take precedence) over the track's ```hoverText``` function
 
 
 
