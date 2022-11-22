@@ -24,5 +24,4 @@
     * [Regions of Interest](Regions-of-Interest)
     * [Oauth Support](OAuth-Support)
     * [Query Parameters](Query-Parameters)
-    * [[htsget]]
     * [Events](Events)
