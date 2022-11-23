@@ -8,7 +8,7 @@ for the current list.
 ``` javascript
 {
   ...
-  genome: "hg19",
+  genome: "hg38",
   ...
 }
 ```
