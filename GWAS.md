@@ -13,8 +13,8 @@ max | Sets the  maximum value for the data (y-axis) scale.  | 25 for p-value (-l
 format | File format, either "bed" or "gwas" | 
 posteriorProbability | If true values are interpreted as probabilities with a range 0-1.  By default values are treated as p-values and plotted as -log10(P-value). | false
 dotSize | Diameter of dots in pixels | 3
-columns | For ```gwas``` format only.  Declaration of column number for chromosome, position, and value. Optional, if specified all must be provided.  See example below. | |
-colorTable | Object mapping chromosome names -> colors.  If supplied all chromosomes in data should be included.  See below for the default color table | |
+columns | For ```gwas``` format only.  Declaration of column number for chromosome, position, and value. Optional, if specified all must be provided.  See example below. | ``` {chromosome: 2, position: 3, value: 4} ``` |
+colorTable | Object mapping chromosome names -> colors.  If supplied all chromosomes in data should be included.  See below for the default color table | See https://github.com/igvteam/igv.js/wiki/GWAS/_edit#default-color-table |
 
 
 #### File formats
