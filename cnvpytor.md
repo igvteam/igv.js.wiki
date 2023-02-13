@@ -2,7 +2,9 @@
 
 type = 'cnvpytor'
 
+CNVpytor is tool for copy number analysis from read depth and B-allele frequency (BAF) of inherited variants. As input, it takes BAM and/or VCF files. The analyzed data is stored in pytor file and can be viewed using `cnvpytor` track in igv. One can also use a whole genome VCF file as an input to the `cnvpytor` track. In such a case  read depth and BAF information are calculated on-fly.
 
+For details: https://github.com/abyzovlab/CNVpytor
 
 #### Options
 
@@ -10,20 +12,29 @@ type = 'cnvpytor'
 
 Property  | Description | Default
 ------ | ------- | ------------
-signal_name | Signal name <ul><li>rd_snp : Read depth and BAF Likelihood</li><li>rd : Read depth</li><li> snp : BAF likelihood</li></ul> | rd_snp
-cnv_caller | Name of caller. Shows data based on available caller data. <br>Options<ul><li>MeanShift : Uses Read depth information</li><li>Combined : Uses both Read depth and BAF information</li></ul>  | Combined
-bin_size | bin size. <ul> <li>pytor file: Bin size should be avialable in the pytor file</li><li>vcf: Bin size should be multiple of 10,000</li></ul> | 100000
-colors | Color of the signals. Signal names are in order: <ul><li>Raw Read depth signal</li> <li>GC correct Read depth signal</li><li>CNV call signal</li><li>BAF 1</li><li>BAF 2</li></ul> | ['gray', 'black', 'green', 'blue', 'blue']
+signal_name | Available Signal names <ul><li>rd_snp : Read Depth and BAF Likelihood</li><li>rd : Read depth</li><li> snp : BAF likelihood</li></ul> | rd_snp
+cnv_caller | Name of CNV caller <br>Options<ul><li> ReadDepth: Uses Read depth information only</li><li>2D: Uses both Read depth and BAF information</li></ul>  Shows data based on available caller data.| 2D
+bin_size | Bin size <ul> <li>pytor file: Bin size should be avialable in the pytor file</li><li>vcf: Bin size should be multiple of 10,000</li></ul> | 100000
+colors | Color of the signals. Signal details are in file format section. | ['gray', 'black', 'green', 'blue']
 
 #### File formats
-cnvpytor track can be loaded from either pytor or vcf files. 
+`cnvpytor` track can be loaded from either pytor or VCF files. 
 
-#### pytor
-[CNVpytor](https://github.com/abyzovlab/CNVpytor) produced file. 
+- pytor
+    *    [CNVpytor](https://github.com/abyzovlab/CNVpytor)-produced pytor file.
+    *    Option to switch among available bin sizes.
+    *    Option to switch among available CNV callers.
+    *    Signals: <ul><li>Raw Read Depth</li> <li>GC Corrected Read depth</li><li>CNV call </li><li>Maximum of BAF likelihood</li></ul>
 
-#### vcf
-VCF file with minimal information. Both  AD (for read depth information) and GT(Genotype information) fields are needed in the VCF file. The takes a while to load the track, as it process the entire vcf file.
+- vcf
+    *    Whole genome VCF file with minimal information. Both  AD (Read Depth information) and GT (Genotype information) fields are needed in the VCF file. Loading the data may take time, as it reads the whole VCF file and calculates the signals.
+    *    Currently, only ReadDepth CNV caller is available.
+    *    Signals: <ul><li>Raw Read Depth</li> <li>Partition</li><li>CNV call </li><li>Maximum of BAF likelihood</li></ul>
+
+
 #### Example
+
+
 
 ```javascript
 {
@@ -34,9 +45,6 @@ VCF file with minimal information. Both  AD (for read depth information) and GT(
 }
 ```
 
-#### example view
+#### Example View
 
 ![](https://user-images.githubusercontent.com/21196859/216502565-0df04471-6e04-48e1-98a9-a8f8df287a27.png)
-
-
-
