@@ -18,7 +18,7 @@ bin_size | Bin size <ul> <li>pytor file: Bin size should be avialable in the pyt
 colors | Color of the signals. Signal details are in file format section. | ['gray', 'black', 'green', 'blue']
 
 #### File formats
-`cnvpytor` track can be loaded from either pytor or VCF files. 
+`cnvpytor` track can be loaded from either `pytor` or VCF files. 
 
 - pytor
     *    [CNVpytor](https://github.com/abyzovlab/CNVpytor)-produced pytor file.
