@@ -1,6 +1,6 @@
 ## NOTE:
 
-**The information below is for historical purposes.   The public endpoints used to htsget have fell out of maintenance and no longer work.  Without a test server known to be correct its not possible for us to support htsget.   The code has not been removed, and it may or may not work, but it is no longer supported.**
+**The information below is for historical purposes.   The public endpoints used to test htsget have fallen out of maintenance and no longer work.  Without a test server known to be correct its not possible for us to support htsget.   The code has not been removed, and it may or may not work, but it is no longer supported.**
 
 
 
