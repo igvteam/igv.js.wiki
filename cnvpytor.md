@@ -1,6 +1,6 @@
 # cnvpytor Track  
 
-_**New in release 2.15.0.**_
+_**Available in igv.js release 2.15.0.**_
 
 type = 'cnvpytor'
 
