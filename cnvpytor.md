@@ -1,5 +1,7 @@
 # cnvpytor Track  
 
+_**New in release 2.15.0.**_
+
 type = 'cnvpytor'
 
 CNVpytor is tool for copy number analysis from read depth and B-allele frequency (BAF) of inherited variants. As input, it takes BAM and/or VCF files. The analyzed data is stored in pytor file and can be viewed using `cnvpytor` track in igv. One can also use a whole genome VCF file as an input to the `cnvpytor` track. In such a case  read depth and BAF information are calculated on-fly.
