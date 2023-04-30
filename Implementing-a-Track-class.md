@@ -1,6 +1,21 @@
 This page contains some notes on developing a new track class.  
 
+Steps
+
+Implement track class
+Register track with IGV
+
 Implementation
+
+Properties - Required
+
+height
+
+Properties - Optional
+
+maxHeight
+supportsWholeGenome
+
 
 Functions - Required
 
@@ -25,7 +40,6 @@ menuItemList
 
 popupData
 
-supportsWholeGenome
 
 dispose
 
