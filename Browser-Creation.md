@@ -82,7 +82,7 @@ The search object defines a webservice for fetching genomic location given a gen
 
 Option  | Description | Default
 ------ | ------- | ------------
-url | URL to search service.  The URL must include the string $FEATURE$.  This string will be replaced by the symbol being queried.  if the URL contains the string $GENOME$ is will be replaced by the current genome ID. |
+url | URL to search service.  The URL must include the string `$FEATURE$`.  This string will be replaced by the symbol being queried.  if the URL contains the string `$GENOME$` is will be replaced by the current genome ID. |
 resultsField | JSON field name for property containing the array of results.  | Treats the response as an array of results.
 coords | Indicates genomic coordinate convention used. Possible values are 0 and 1 | 1
 chromosomeField | JSON field name for the chromosome property | chromosome
