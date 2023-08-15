@@ -50,7 +50,7 @@ format | File format | No default. If not specified format is inferred from file
 name | Display name (label).  **Required** |
 url | URL to the track data resource, such as a file or webservice, or a [data URI](Data-URIs).  As of release 2.5.2 the url property can be a function or promise that returns or resolves to a url string.  | 
 indexURL | URL to a file index, such as a BAM .bai, tabix .tbi, or tribble .idx file.  **Notes:** For indexed file access the index URL is required, if absent the entire file will be read.  As of release 2.5.2 the indexURL property can be a function or promise that resolves to a URL string.|
-indexed | Flag used to indicate if a file is indexed or not.  If indexURL is provided this flag is redundant.  This flag can be used to load small BAM files without an index by setting to false|
+indexed | Flag provided to explicitly indicate the resource is not indexed. If a resource is indexed the indexURL should be provided in which case this flag is redundant.  This flag can be used to load small BAM files without an index by setting to false|
 order | Integer value specifying relative order of track position on the screen.  To pin a track to the bottom use Number.MAX_VALUE.  If no order is specified, tracks appear in order of their addition.
 color | CSS color value for track features, e.g. "#ff0000" or "rgb(100,0,100)". |
 height | Initial height of track viewport in pixels | 50
