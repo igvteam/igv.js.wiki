@@ -48,8 +48,8 @@ genome | String identifier defining genome (e.g. "hg19").  See [Reference Genome
 reference | Object defining reference genome.  See [Reference Genome](Reference-Genome) for details. **Note: One (but only one) of either _genome_ or _reference_ properties must be set.**|
 doubleClickDelay | Maximum between mouse clicks in milliseconds to trigger a double-click | 500
 flanking  | Distance (in bp) to pad sides of gene  on successful search by gene or other annotation. | 1000
-genomeList | URL to a json file containing an array of genome reference definitions, _or_ an inline json array.  Genomes can be specified from the list by ID with the "genome" property.  Default value is [https://igv.org/genomes/genomes.json](https://igv.org/genomes/genomes.json) **NOTE: the genomeList is globally shared by all igv browser instances on a page.** |
-loadDefaultGenomes | Load the default genome list specified in `genomeList` on startup. | true
+genomeList | URL to a json file containing an array of genome reference definitions, _or_ an inline json array.  These genome definitions are appended to the default list unless `loadDefaultGenomes` is false.  Genomes can be specified from the list by ID with the "genome" property.  **NOTE: the genomeList is globally shared by all igv browser instances on a page.** |
+loadDefaultGenomes | Load the default genome list specified in `genomeList` on startup from [https://igv.org/genomes/genomes.json](https://igv.org/genomes/genomes.json)  | true
 locus | Initial genomic location(s).  Either a string or an array of strings.  If an array a viewport is created for each location. | 
 minimumBases | Minimum window size in base pairs when zooming in | 40
 queryParametersSupported | If true support initialization by query parameters. | false
@@ -69,7 +69,7 @@ oauthToken | oauth access token |
 apiKey | Google API key.  Optional |
 clientId | Google client ID.  Optional.  |
 genomeList | An array of genome json objects, or url to an array of genome json objects.  If present genomes can be specified by id with the ```genome``` field above.  This list is added to the igv.js default list unless ```loadDefaultGenomes: false``` |
-loadDefaultGenomes | Boolean indicating whether or not the igv.js default genome list should be loaded.  | true 
+loadDefaultGenomes | Boolean indicating whether or not the igv.js default genome list should be loaded.   Currently this list is loaded from  | true 
 nucleotideColors | Color table for nucleotides in sequence an bam tracks.  Object with keys "A", "C", "T", "G", and "N" | 
 showSampleNames | Controls display of sample names for track types that support them (VCF with genotypes, SEG, and MUT) |
 
