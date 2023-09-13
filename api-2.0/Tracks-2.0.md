@@ -45,7 +45,7 @@ take fuctions.
 Property | Description | Default
 ---------|-------------|----------
 type | Track type | No default. If not specified, type is inferred from file format
-sourceType | Type of data source.  Valid values are "file" and "htsget" | file
+sourceType | Type of data source.  Valid values are "file", "htsget", and "custom" | file
 format | File format | No default. If not specified format is inferred from file name extension
 name | Display name (label).  **Required** |
 url | URL to the track data resource, such as a file or webservice, or a [data URI](Data-URIs).  As of release 2.5.2 the url property can be a function or promise that returns or resolves to a url string.  | 
