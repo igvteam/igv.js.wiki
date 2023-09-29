@@ -26,3 +26,4 @@
     * [Oauth Support](OAuth-Support)
     * [Query Parameters](Query-Parameters)
     * [Events](Events)
+    * [htsget](htsget)
