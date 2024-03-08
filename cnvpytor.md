@@ -30,6 +30,7 @@ colors | Color of the signals. Signal details are in file format section. | ['gr
 
 - vcf
     *    Whole genome VCF file with minimal information. Both  AD (Read Depth information) and GT (Genotype information) fields are needed in the VCF file. Loading the data may take time, as it reads the whole VCF file and calculates the signals.
+    *    Currently only a single genotype field is supported.   Multi-sample VCFs are not supported.
     *    Currently, only ReadDepth CNV caller is available.
     *    Signals: <ul><li>Raw Read Depth</li> <li>Partition</li><li>CNV call </li><li>Maximum of BAF likelihood</li></ul>
 
