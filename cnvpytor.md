@@ -35,19 +35,35 @@ colors | Color of the signals. Signal details are in file format section. | ['gr
     *    Signals: <ul><li>Raw Read Depth</li> <li>Partition</li><li>CNV call </li><li>Maximum of BAF likelihood</li></ul>
 
 
-#### Example
+#### Examples
 
-
+##### pytor file as input
 
 ```javascript
 {
     id: "pytor_track",
     type: "cnvpytor",
-    name: "HepG2",
+    name: "HepG2 pytor",
     url: "https://storage.googleapis.com/cnvpytor_data/HepG2_WGS.pytor",
 }
 ```
 
-#### Example View
+######  View
 
-![](https://user-images.githubusercontent.com/21196859/216502565-0df04471-6e04-48e1-98a9-a8f8df287a27.png)
+
+![](https://github.com/arpanda/igv.js/assets/21196859/8a18f9c0-6dc9-4e21-af66-77d2b2de7e29)
+
+
+##### VCF file as input
+
+```javascript
+{
+    id: "cnvpytor_track_vcf",
+    type: "cnvpytor",
+    name: "HepG2 VCF",
+    url: "https://storage.googleapis.com/cnvpytor_data/HepG2.vcf.gz",
+}
+```
+
+######  View
+![](https://github.com/arpanda/igv.js/assets/21196859/b90ebd48-eebd-4d98-af9d-888c365d6e4d)
