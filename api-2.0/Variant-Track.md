@@ -45,19 +45,6 @@ homrefColor | CSS color for homozygous reference calls. | "rgb(200, 200, 200)"
 
  ```
 
-#### htsget example (version 2.9.0)
-
-
-```javascript
-{
-  type: 'variant',
-  name: 'Variants - NA12878',
-  sourceType: 'htsget',
-  format: "VCF",
-  url: 'https://htsget.ga4gh.org/variants/giab.NA12878',
-  height: 50
-}
-```
 
 #### Variant color options. (igv.js 2.9.2)
 
