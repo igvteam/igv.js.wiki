@@ -11,7 +11,7 @@ Note that by using the sessionURL query parameter in combination with ```browser
 Parameter | Description
 --------- | -----------
 genome | reference genome id.  See list of hosted genomes above.
-locus | initial locus
+locus | initial locus, e.g. chr1:100-200.  For multi-locus view use percent encoding for space, (%20) to separate loci,  e.g. chr1%20chr2.
 file | comma-delimited list of data file URLs.
 sessionURL | URL to a json or IGV desktop session file, or a base 64 encoded blob object obtained from ```browser.compressedSession()```.  See examples below.  *Note* if sessionURL is provided genome, locus, and file parameters are ignored.
 
