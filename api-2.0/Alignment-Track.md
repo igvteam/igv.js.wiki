@@ -58,7 +58,18 @@ option   | Parameter to sort by.  One of 'BASE', 'STRAND', 'INSERT_SIZE', 'MATE_
 tag      | Tag name to sort by.  Include only if option = 'TAG |   
 direction | Sort directions.  ASC = ascending, DESC = descending | "ASC"
 
-_Note: prior to release 2.7.0 position == locus, 'BASE' == 'NUCELOTIDE'_
+
+## Functions
+
+* setHighlightedReads(<array of read names>, <highlight color>)
+
+Highlights alignments with specified read names by drawing an outline in the specified color.
+
+```
+bamTrack.setHighlightedReads(["SRR099953.99059361", "SRR099953.79101554"], "#0000ff")
+```
+
+
 
 #### Example - BAM file on Google Cloud Storage
 
