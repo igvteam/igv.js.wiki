@@ -61,7 +61,7 @@ direction | Sort directions.  ASC = ascending, DESC = descending | "ASC"
 
 ## Functions
 
-* setHighlightedReads(<array of read names>, <highlight color>)
+* setHighlightedReads(arrayOfReadNames, color)
 
 Highlights alignments with specified read names by drawing an outline in the specified color.
 
