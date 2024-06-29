@@ -69,6 +69,18 @@ Highlights alignments with specified read names by drawing an outline in the spe
 bamTrack.setHighlightedReads(["SRR099953.99059361", "SRR099953.79101554"], "#0000ff")
 ```
 
+* sort(sortOptions)
+
+Sort the alignment track.  See above for sort options
+
+```
+                bamTrack.sort({
+                    chr: "chr1",
+                    position: 155155361,
+                    option: "BASE",
+                    direction: "ASC"
+                })
+```
 
 
 #### Example - BAM file on Google Cloud Storage
