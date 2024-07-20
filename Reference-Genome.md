@@ -53,10 +53,12 @@ Option  | Description | Default
 ------ | ------- | ------------
 id | UCSC or other id string.  _Optional_ |
 name | A descriptive name.  _Optional_ |
-fastaURL | URL to a FASTA file. **Required**. |
+fastaURL | URL to a FASTA file. **Either fastaURL or twoBitURL is required**. |
 indexURL | URL to a FASTA index (.fai file).  An index file is optional, but if not supplied the entire fasta is read. | 
+twoBitURL | URL to a UCSC two-bit sequence file (Version 3.0).  Required if fastaURL is not defined.  If both fastaURL and twoBitURL are defined twoBitURL will be used for igv.js version >= 3.0, fastaURL for earlier igv.js versions.
 cytobandURL | URL to a cytoband ideogram file in UCSC format.  _Optional_  |
 aliasURL | URL to a tab-delimited file defining aliases for chromosome names.  File should have 1 line per chromosome with all names for the chromosome, separated by tabs, in arbitrary order.  See the example below.   _Optional_ |
+chromSizesURL | URL to a UCSC .chrom.sizes file.   This can be used in combination with twoBitURL to support the whole genome view.  |
 indexed | Flag indicating if the FASTA is indexed.  Ignored if indexURL is supplied.  The primary purpose of this property is to indicate that the fasta is not indexed.  _**Deprecated as of Version 3.0**_ |
 tracks | A list of tracks to be loaded with the genome.  See the [tracks](Tracks-2.0) description for details.  _Optional_
 chromosomeOrder | **Release 2.2** An array of chromosome names defining the order in the whole genome view and chromosome pulldown selector, if used.   _Optional_
