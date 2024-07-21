@@ -1,10 +1,15 @@
-The reference genome must be defined by specifying either the _reference_ object or _genome_ identifier for hosted genomes.  These are mutually exclusive options, do not specify both.
+In igv.js a _genome_ refers to a reference sequence and, optionally, one or more associated tracks and metadata such
+as chromosome aliases and chromosome cytobands. The reference genome can be defined with either they _genome_ identifier or 
+a _reference_ object properties.   One of these options is required.   
+
 
 ### _genome_ property
 
-igv.js supports a number of genome references,  see [genomes.json](https://s3.amazonaws.com/igv.org.genomes/genomes.json)
-for the current list. 
- 
+The _genome_ property specifies a reference genome by  an identifier for either (1) an IGV hosted genome definition,
+or (2) a UCSC GenArk assembly.   
+
+Example - IGV hosted genome
+
 ``` javascript
 {
   ...
@@ -12,6 +17,69 @@ for the current list.
   ...
 }
 ```
+
+Example - UCSC GenArk assembly
+
+``` javascript
+{
+  ...
+  genome: "GCA_000002305.1"
+  ...
+}
+
+```
+
+IGV hosts limited number of genome assemblies, which are listed in the table below.   The UCSC GenArk site hosts
+an extensive list of assembly hubs, currenlty numbering 4,247.  The complete listing can be 
+found [here](https://hgdownload.soe.ucsc.edu/hubs/UCSC_GI.assemblyHubList.txt).
+
+
+**IGV Hosted Genomes**
+
+id | name
+--- | ---
+hs1  |   Human (T2T CHM13-v2.0/hs1)
+chm13v1.1  |   Human (T2T CHM13-v1.1)
+hg38  |   Human (GRCh38/hg38)
+hg38_1kg  |   Human (hg38 1kg/GATK)
+hg19  |   Human (GRCh37/hg19)
+hg18  |   Human (hg18)
+mm39  |   Mouse (GRCm39/mm39)
+mm10  |   Mouse (GRCm38/mm10)
+mm9  |   Mouse (NCBI37/mm9)
+rn7  |   Rat (rn7)
+rn6  |   Rat (RGCS 6.0/rn6)
+gorGor6  |   Gorilla (Kamilah_GGO_v0/gorGor6)
+gorGor4  |   Gorilla (gorGor4.1/gorGor4)
+panTro6  |   Chimp (panTro6) (panTro6)
+panTro5  |   Chimp (panTro5) (panTro5)
+panTro4  |    Chimp (SAC 2.1.4/panTro4)
+macFas5  |   Macaca fascicularis (macFas5)
+GCA_011100615.1  |   Macaca fascicularis 6.0 (GCA_011100615.1)
+panPan2  |   Bonobo (MPI-EVA panpan1.1/panPan2)
+canFam3  |   Dog (Broad CanFam3.1/canFam3)
+canFam4  |   Dog (UU_Cfam_GSD_1.0/canFam4)
+canFam5  |   Dog (canFam5)
+bosTau9  |   Cow (ARS-UCD1.2/bosTau9)
+bosTau8  |   Cow (UMD_3.1.1/bosTau8)
+susScr11  |   Pig (SGSC Sscrofa11.1/susScr11)
+galGal6  |    Chicken (galGal6)
+GCF_016699485.2  |   Gallus gallus (GCF_016699485.2)
+danRer11  |   Zebrafish (GRCZ11/danRer11)
+danRer10  |   Zebrafish (GRCZ10/danRer10)
+ce11  |   C. elegans (ce11)
+dm6  |   D. melanogaster (dm6)
+dm3  |   D. melanogaster (dm3)
+dmel_r5.9  |   D. melanogaster (dmel_r5.9)
+sacCer3  |   S. cerevisiae (sacCer3)
+ASM294v2  |   S. pombe (ASM294v2)
+ASM985889v3  |   Sars-CoV-2 (ASM985889v3)
+tair10  |   A. thaliana (TAIR 10)
+GCA_003086295.2  |   Peanut (GCA_003086295.2)
+GCF_001433935.1  |   O. sativa IRGSP-1.0 (GCF_001433935.1)
+NC_016856.1  |   Salmonella enterica subsp. enterica serovar Typhimurium str. 14028S
+GCA_000182895.1  |   Coprinopsis cinerea okayama7#130 (GCA_000182895.1)
+
 
 
 ### _reference_ object 
@@ -23,8 +91,6 @@ To define or customize a reference genome the reference property can be used.
 ```javascript
 
 {
-  ...
-
   reference: {
     "id": "hg38",
     "name": "Human (GRCh38/hg38)",
@@ -40,7 +106,6 @@ To define or customize a reference genome the reference property can be used.
       }
     ]
   }
-  ...
 
 }
 ```

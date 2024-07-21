@@ -1,43 +1,31 @@
-The `igv.createBrowser` function is used to create an igv Browser object and insert it into your dom.  The function takes two arguments: (1) The parent element (usually a div); the browser object will be inserted into the DOM as a child of this element, and (2) A configuration object that defines the browser's initial state. 'igv.createBrowser' returns a promise which resolves with the browser upon completion.  The browser object should be saved by the client program for future calls to the API.  
+The `igv.createBrowser` function is used to create an igv Browser object and insert it into your dom.  
+The function takes two arguments: (1) The parent element (usually a div); the browser object will be inserted into 
+the DOM as a child of this element, and (2) A configuration object that defines the browser's initial state. 
+'igv.createBrowser' returns a promise which resolves to the browser object upon completion.  The browser object should be 
+saved by the client program for future calls to the API.  
 
-The configuration object can be JSON, or a literal object.   In most cases these are equivalent, however configuration options which accept a function can only be specified with an object.
 
 The example below creates an igv browser initialized with the hg19 reference genome.  
 
-```JavaScript
+```html
 
-    const options = {
-            genome: "hg19";
-        };
+<div id="igv_div"
 
-         igv.createBrowser(div, options) 
-              .then(function (browser) {
-                   // browser is initialized and can now be used
-               });
+<script type="module">
 
-```
-**NOTE: The global singleton instance "igv.browser" is no longer created by the createBrowser function.  If needed this object can be created as follows. **
+    import igv from "https://cdn.jsdelivr.net/npm/igv@2.15.13/dist/igv.esm.min.js"
 
-```js
-igv.createBrowser(div, options).
-    then(function (browser) {
-        igv.browser = browser;
-   });
-``` 
+    const div = document.getElementById("igv_div")
+    
+    const config = {
+            genome: "hg19"
+    }
 
-#### Browser removal
-
-To remove an igv browser instance call
+    const browser = await igv.createBrowser(div, config) 
+    
+</script>    
 
 ```
-igv.removeBrowser(browser)
-```
-To remove all igv browsers
-
-```
-igv.removeAllBrowsers()
-```
-
 
 ## Browser configuration options ##
 The object that configures the browser's initial state includes details for the reference genome, track default settings, the initial set of loaded tracks, and the initial view locus. It also controls some aspects of the user interface.  All fields are optional except one of either **genome** or **reference**.
@@ -96,3 +84,18 @@ E.g. a search for TP53 against hg19 using the defaults should look like this:
 
     [{"chromosome":"chr17","start":7572927,"end":7579912}]
 
+
+
+
+#### Browser removal
+
+To remove an igv browser instance call
+
+```
+igv.removeBrowser(browser)
+```
+To remove all igv browsers
+
+```
+igv.removeAllBrowsers()
+```
