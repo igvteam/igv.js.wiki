@@ -2,10 +2,10 @@ In general, servers hosting data for use by igv.js must support HTTP Range heade
 
 ## Range requests
 
-For indexed files, the data are retrieved on demand as needed for display. To support this, the data web server must support HTTP _Range_ requests in order to allow retrieval of a subset of the data in the file. Many production web servers support Range headers by default. Some servers, e.g. Flask, require configuration settings to add support.  Some simple web servers, notably the built-in Jupyter server, do not support Range headers at all.  
+For indexed files, the data are retrieved on demand as needed for display. To support this, the data web server must 
+support HTTP _Range_ requests in order to allow retrieval of a subset of the data in the file. Many production web 
+servers support Range headers by default. Some servers, e.g. Flask, may require configuration settings to add support.  
 
-Servers that do not support Range headers will not be able to host indexed files for use by IGV. Note that BAM and FASTA files require an index, and BigWIG and BigBED files include an embedded index. Index files are optional for annotation formats, such as BED and GTF.  
- 
 
 ## Cross-Origin Resource Sharing (CORS)
 
@@ -37,7 +37,10 @@ If serving data from an Amazon S3 bucket, CORS headers can be figured as a prope
 ```
 ## BAM Mime Type
 
-In some cases it might be necessary to explicitly define a mime type for ".bam" files when using an Apache server. If you encounter errors such as "invalid stored block length" or "invalid block type" when accessing a .bam file check the response headers for  "Content-encoding: gzip".   If this header is present you will need to explicitly define a mime type for the .bam extension.  This can be done in httpd.conf as follows  
+In some cases it might be necessary to explicitly define a mime type for ".bam" files when using an Apache server. 
+If you encounter errors such as "invalid stored block length" or "invalid block type" when accessing a .bam file 
+check the response headers for  "Content-encoding: gzip".   If this header is present you will need to explicitly 
+define a mime type for the .bam extension.  This can be done in httpd.conf as follows  
 
 AddType application/octet-stream .bam
 

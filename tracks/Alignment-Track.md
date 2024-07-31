@@ -1,6 +1,8 @@
 # Alignment Track
 
-type = 'alignment'
+The alignment track (`type = 'alignment'`) is used to display views of read alignments from BAM or CRAM files.
+
+
 
 ### Options
 

@@ -1,6 +1,6 @@
 # Annotation Track
 
-type = 'annotation'
+The annotation track (`type = 'annotation'`) display views of genomic annotations from a variety of file formats.
 
 #### File Formats
 
@@ -13,7 +13,6 @@ type = 'annotation'
 * narrowPeak
 * broadPeak
 * bigBed
-* bedpe
 
 #### Configuration Options
 

@@ -112,14 +112,22 @@ To define or customize a reference genome the reference property can be used.
 
 #### details
 
-All properties except fastaURL are optional.   An index is highly recommended if the fasta is > a few mb in size.   Loading a large fasta file without an index is likely to freeze the browser.
+All properties except a reference sequence URL (fastaURL or twoBitURL) are optional.   An index is highly recommended 
+for fasta files if the sequence is > a few mb in size.   Loading a large fasta file without an index is likely to 
+freeze the browser.  In total there are 4 options for defining the reference sequence:
+
+1. Fasta file without index, useful for small (< 10 MB) sequences.  __fastaURL__
+2. Indexed fasta file.  __fastaURL, indexURL__
+3. BGZIPPED compressed fasta file.  __fastaURL, indexURL, compressedIndexURL__
+4. UCSC two bit sequence file (see [twobit]). (https://genome.ucsc.edu/goldenPath/help/twoBit.html).  __twoBitURL__
 
 Option  | Description | Default
 ------ | ------- | ------------
 id | UCSC or other id string.  _Optional_ |
 name | A descriptive name.  _Optional_ |
 fastaURL | URL to a FASTA file. **Either fastaURL or twoBitURL is required**. |
-indexURL | URL to a FASTA index (.fai file).  An index file is optional, but if not supplied the entire fasta is read. | 
+indexURL | URL to a FASTA index (.fai file).  An index file is optional, but if not supplied the entire fasta is read. |
+compressedIndexURL | URL to a BGZIPPED compressed fasta file (.gzi index).  Note this is in addition, not in place, of the .fai index.
 twoBitURL | URL to a UCSC two-bit sequence file (Version 3.0).  Required if fastaURL is not defined.  If both fastaURL and twoBitURL are defined twoBitURL will be used for igv.js version >= 3.0, fastaURL for earlier igv.js versions.
 cytobandURL | URL to a cytoband ideogram file in UCSC format.  _Optional_  |
 aliasURL | URL to a tab-delimited file defining aliases for chromosome names.  File should have 1 line per chromosome with all names for the chromosome, separated by tabs, in arbitrary order.  See the example below.   _Optional_ |
