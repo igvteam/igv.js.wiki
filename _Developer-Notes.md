@@ -1,1 +1,0 @@
-Developer notes -- subject to change, not part of the API
